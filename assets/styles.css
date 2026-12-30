@@ -19,12 +19,29 @@
   --muted: #98a0b6;
   --line: rgba(217, 178, 95, 0.18);
   --line-strong: rgba(217, 178, 95, 0.42);
-  --font-display: "Cormorant Garamond", "Noto Serif KR", "Noto Serif CJK KR", Georgia, "Times New Roman", serif;
-  --font-serif-ko: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", "Apple SD Gothic Neo", Georgia, serif;
-  --font-sans: "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Cormorant Garamond", "Noto Serif KR", "Noto Serif JP", "Noto Serif SC", "Noto Serif CJK KR", Georgia, "Times New Roman", serif;
+  --font-serif-ko: "Noto Serif KR", "Noto Serif JP", "Noto Serif SC", "Noto Serif CJK KR", "Nanum Myeongjo", "Apple SD Gothic Neo", Georgia, serif;
+  --font-sans: "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --container: 1180px;
   --header-h: 72px;
   color-scheme: dark;
+}
+
+/* 日本語・簡体字のフォント優先順位と禁則 */
+html[lang="ja"] {
+  --font-display: "Cormorant Garamond", "Noto Serif JP", Georgia, serif;
+  --font-serif-ko: "Noto Serif JP", "Noto Serif CJK JP", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-sans: "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Yu Gothic", Meiryo, system-ui, sans-serif;
+}
+html[lang="zh"] {
+  --font-display: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  --font-serif-ko: "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  --font-sans: "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+html[lang="ja"] body,
+html[lang="zh"] body {
+  word-break: normal;
+  letter-spacing: 0;
 }
 
 *,
@@ -319,7 +336,8 @@ button { font: inherit; }
   -webkit-text-fill-color: transparent;
   text-shadow: 0 0 60px rgba(217, 178, 95, 0.12);
 }
-html[lang="en"] .hero-en { display: none; }
+html[lang="en"] .hero-en,
+html[lang="zh"] .hero-en { display: none; }
 .hero-en {
   margin: 12px 0 0;
   font-family: var(--font-display);
@@ -500,6 +518,7 @@ html[lang="en"] .hero-en { display: none; }
 .section-head .eyebrow .dia { margin: 0 4px; }
 .section-head h2 {
   margin: 0;
+  text-wrap: balance;
   font-family: var(--font-serif-ko);
   font-weight: 700;
   font-size: clamp(1.85rem, 3.4vw, 2.65rem);
@@ -680,6 +699,7 @@ html[lang="en"] .hero-en { display: none; }
 
 .game-title {
   margin: 18px 0 0;
+  text-wrap: balance;
   font-family: var(--font-serif-ko);
   font-weight: 700;
   font-size: clamp(1.75rem, 2.9vw, 2.3rem);
@@ -854,6 +874,7 @@ html[lang="en"] .hero-en { display: none; }
 .support-card .eyebrow .dia { color: var(--gold-bright); font-size: 0.6rem; letter-spacing: 0; }
 .support-card h2 {
   margin: 0;
+  text-wrap: balance;
   font-family: var(--font-serif-ko);
   font-weight: 700;
   font-size: clamp(1.7rem, 3vw, 2.2rem);
@@ -1026,9 +1047,12 @@ html[lang="en"] .hero-en { display: none; }
   :root { --header-h: 64px; }
   .container { width: min(100% - 36px, var(--container)); }
   body { font-size: 15.5px; }
+  .header-inner { gap: 10px; }
   .brand-mark { width: 32px; height: 32px; }
   .brand-ko { font-size: 0.98rem; }
   .brand-en { font-size: 0.58rem; }
+  .nav-wrap { gap: 7px; }
+  .lang-switch button { padding: 4px 8px; font-size: 0.68rem; letter-spacing: 0.03em; }
   .hero { padding-top: 44px; }
   .hero-stats { gap: 14px 0; }
   .hero-stats li { padding: 0 16px; }
@@ -1070,6 +1094,7 @@ html[lang="en"] .hero-en { display: none; }
 }
 .doc-hero h1 {
   margin: 0;
+  text-wrap: balance;
   font-family: var(--font-serif-ko);
   font-weight: 700;
   font-size: clamp(1.9rem, 3.6vw, 2.8rem);
@@ -1230,6 +1255,33 @@ html[lang="en"] .hero-en { display: none; }
   text-decoration: none;
 }
 .doc-back:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* --------------------------------------------------------------------------
+   다국어 문서 본문 (privacy.html · terms.html)
+   html[lang] 값에 해당하는 .lang-block 만 표시
+   -------------------------------------------------------------------------- */
+.lang-block { display: block; }
+html[lang="ko"] .lang-block:not([lang="ko"]),
+html[lang="en"] .lang-block:not([lang="en"]),
+html[lang="ja"] .lang-block:not([lang="ja"]),
+html[lang="zh"] .lang-block:not([lang="zh"]) { display: none !important; }
+.bi .lang-block { color: var(--cream-dim); }
+.bi .lang-block p,
+.bi .lang-block li { font-size: 0.95rem; line-height: 1.78; }
+.bi .lang-block ul { padding-left: 18px; margin: 4px 0 0; }
+
+/* 문서 페이지: 모바일에서는 헤더 내 문서 링크를 숨겨 언어 전환 4버튼과 겹치지 않게 함
+   (홈·이용약관·개인정보처리방침 링크는 푸터와 본문 하단에 그대로 유지) */
+@media (max-width: 720px) {
+  .nav-links.nav-links--plain { display: none !important; }
+}
+
+@media (max-width: 420px) {
+  .brand { gap: 8px; }
+  .brand-ko { font-size: 0.93rem; }
+  .brand-en { font-size: 0.54rem; letter-spacing: 0.2em; }
+  .lang-switch button { padding: 4px 6px; font-size: 0.64rem; }
+}
 
 @media (max-width: 900px) {
   .doc-layout { grid-template-columns: 1fr; }

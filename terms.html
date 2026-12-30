@@ -3,15 +3,16 @@
 <head>
 <!--
   ============================================================================
-  진구니 스튜디오 (Jinguni Studio) — 이용약관 (한국어)
+  진구니 스튜디오 (Jinguni Studio) — 이용약관 (KO/EN/JA/ZH)
   · 고객지원 이메일(확정): jingunistudio@gmail.com — site.js SUPPORT_EMAIL 상수 + 본문 문자열
   · 시행일: 2026-12-30
+  · 언어 전환: 헤더 KO / EN / JA / ZH 버튼 → html[lang] 에 맞는 .lang-block 만 표시
   ============================================================================
 -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>이용약관 — 진구니 스튜디오</title>
-  <meta name="description" content="진구니 스튜디오(진구니 스튜디오) Android 게임 이용약관.">
+  <title data-i18n="terms.metaTitle">이용약관 — 진구니 스튜디오</title>
+  <meta name="description" content="진구니 스튜디오(진구니 스튜디오) Android 게임 이용약관." data-i18n-meta="terms.metaDesc">
   <meta name="theme-color" content="#070c1c">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="index, follow">
@@ -19,15 +20,15 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#doc">본문으로 바로가기</a>
+  <a class="skip-link" href="#doc" data-i18n="doc.skip">본문으로 바로가기</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="진구니 스튜디오 홈">
+      <a class="brand" href="index.html" aria-label="진구니 스튜디오 홈" data-i18n-aria="brand.home">
         <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="tg-gold" x1="0" y1="0" x2="1" y2="1">
@@ -49,12 +50,18 @@
         </span>
       </a>
       <div class="nav-wrap">
-        <nav aria-label="문서 메뉴">
+        <nav aria-label="문서 메뉴" data-i18n-aria="doc.nav.label">
           <ul class="nav-links nav-links--plain">
-            <li><a href="index.html">홈</a></li>
-            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="index.html" data-i18n="doc.nav.home">홈</a></li>
+            <li><a href="privacy.html" data-i18n="doc.nav.privacy">개인정보처리방침</a></li>
           </ul>
         </nav>
+        <div class="lang-switch" role="group" aria-label="언어 선택" data-i18n-aria="lang.group">
+          <button type="button" data-lang-btn="ko" aria-pressed="true" lang="ko">KO</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+          <button type="button" data-lang-btn="ja" aria-pressed="false" lang="ja">JA</button>
+          <button type="button" data-lang-btn="zh" aria-pressed="false" lang="zh">ZH</button>
+        </div>
       </div>
     </div>
   </header>
@@ -62,12 +69,12 @@
   <section class="doc-hero">
     <div class="container">
       <p class="eyebrow"><span>LEGAL</span></p>
-      <h1>이용약관</h1>
-      <p class="doc-en">Terms of Service</p>
+      <h1 data-i18n="terms.title">이용약관</h1>
+      <p class="doc-en" data-i18n="terms.sub">Terms of Service</p>
       <ul class="doc-meta">
-        <li>시행일 2026-12-30</li>
-        <li>진구니 스튜디오 · Jinguni Studio</li>
-        <li>Android 게임 4종 및 관련 서비스</li>
+        <li data-i18n="terms.meta.effective">시행일 2026-12-30</li>
+        <li data-i18n="doc.meta.studio">진구니 스튜디오 · Jinguni Studio</li>
+        <li data-i18n="doc.meta.applies">Android 게임 4종 및 관련 서비스</li>
       </ul>
     </div>
   </section>
@@ -76,119 +83,298 @@
     <div class="container doc-layout">
       <div class="doc-main">
         <div class="doc-intro">
-          <p>본 약관은 진구니 스튜디오(이하 “스튜디오”)가 Google Play 등을 통해 제공하는 Android 게임과 관련 서비스(이하 “게임”)를 이용함에 있어 스튜디오와 이용자 간의 권리, 의무 및 책임 사항을 정합니다. 게임을 설치하거나 이용함으로써 본 약관에 동의하는 것으로 봅니다.</p>
+          <p class="lang-block" lang="ko">본 약관은 진구니 스튜디오(이하 “스튜디오”)가 Google Play 등을 통해 제공하는 Android 게임과 관련 서비스(이하 “게임”)를 이용함에 있어 스튜디오와 이용자 간의 권리, 의무 및 책임 사항을 정합니다. 게임을 설치하거나 이용함으로써 본 약관에 동의하는 것으로 봅니다.</p>
+          <p class="lang-block" lang="en">These Terms of Service set out the rights, obligations and responsibilities between Jinguni Studio (“the Studio”) and users of the Android games and related services provided by the Studio through Google Play and other channels (“the Games”). Installing or using a Game is deemed to constitute acceptance of these Terms.</p>
+          <p class="lang-block" lang="ja">本規約は、ジングニスタジオ（以下「当スタジオ」）がGoogle Playなどを通じて提供するAndroidゲームおよび関連サービス（以下「本ゲーム」）のご利用に関し、当スタジオと利用者との間の権利、義務および責任事項を定めるものです。本ゲームをインストールまたは利用することにより、本規約に同意したものとみなします。</p>
+          <p class="lang-block" lang="zh">本条款为 Jinguni Studio（以下简称“工作室”）通过 Google Play 等渠道提供的 Android 游戏及相关服务（以下简称“游戏”）之使用，规定工作室与用户之间的权利、义务与责任事项。安装或使用游戏即视为同意本条款。</p>
         </div>
 
         <section class="policy-sec" id="t1">
-          <h2>제1조 (목적)</h2>
-          <p>본 약관은 스튜디오가 제공하는 게임의 이용 조건과 절차, 그리고 스튜디오와 이용자의 권리와 의무를 정하는 것을 목적으로 합니다.</p>
+          <h2 data-i18n="terms.s1.h">제1조 (목적)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>본 약관은 스튜디오가 제공하는 게임의 이용 조건과 절차, 그리고 스튜디오와 이용자의 권리와 의무를 정하는 것을 목적으로 합니다.</p></div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>These Terms set out the conditions and procedures for using the Games provided by the Studio, and the rights and obligations of the Studio and users.</p></div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本規約は、当スタジオが提供する本ゲームの利用条件および手続き、ならびに当スタジオと利用者の権利・義務を定めることを目的とします。</p></div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>本条款旨在规定工作室所提供游戏的使用条件与程序，以及工作室与用户之间的权利与义务。</p></div>
+          </div>
         </section>
 
         <section class="policy-sec" id="t2">
-          <h2>제2조 (정의)</h2>
-          <ul>
-            <li>“게임”이란 스튜디오가 Google Play 등을 통해 제공하는 모든 게임 앱과 관련 서비스(《벨라노어 연대기》, 《바람결 기사단》, 《던전 블레이즈》, 《스타디움 나이트 카드 베이스볼》 등)를 말합니다.</li>
-            <li>“이용자”란 본 약관에 따라 게임을 설치하거나 이용하는 분을 말합니다.</li>
-            <li>“콘텐츠”란 게임의 코드, 그래픽, 음악·음향, 스토리, 캐릭터, UI 등 게임에 포함된 모든 요소를 말합니다.</li>
-          </ul>
-        </section>
-
-        <section class="policy-sec" id="t3">
-          <h2>제3조 (이용 허락)</h2>
-          <ul>
-            <li>스튜디오는 이용자에게 게임을 개인적·비상업적 목적으로 이용할 수 있는 비독점적이고 양도할 수 없는 권리를 허락합니다.</li>
-            <li>이용자는 스튜디오의 사전 허락 없이 게임이나 콘텐츠를 복제·배포·판매·대여·방송하거나, 역설계(리버스 엔지니어링)·개조·변형할 수 없습니다.</li>
-            <li>게임은 이용자의 개인 기기에서만 이용할 수 있으며, 관련 법령과 Google Play의 이용 약관을 함께 준수해야 합니다.</li>
-          </ul>
-        </section>
-
-        <section class="policy-sec" id="t4">
-          <h2>제4조 (유료 게임의 구매 및 환불)</h2>
-          <ul>
-            <li>패키지 유료 게임(《벨라노어 연대기》, 《바람결 기사단》)의 구매와 결제는 Google Play를 통해 이루어집니다.</li>
-            <li>유료 게임의 환불 요청은 Google Play의 결제·환불 정책과 절차에 따르며, Google Play 고객센터를 통해 접수할 수 있습니다.</li>
-            <li>스튜디오는 Google Play의 환불 정책에 따라 필요한 범위에서 협조합니다. 환불이 확정되면 해당 계정의 게임 이용 권한이 종료될 수 있습니다.</li>
-          </ul>
-        </section>
-
-        <section class="policy-sec" id="t5">
-          <h2>제5조 (무료 게임의 인앱 결제와 광고)</h2>
-          <ul>
-            <li>무료 게임(《던전 블레이즈》, 《스타디움 나이트 카드 베이스볼》)은 인앱 결제와 광고를 포함하며, 그렇지 않은 경우 게임 내 또는 스토어 페이지에 표시합니다.</li>
-            <li>인앱 결제는 Google Play를 통해 처리되며, 결제 취소와 환불은 Google Play 정책에 따릅니다.</li>
-            <li>광고는 Google AdMob을 통해 표시될 수 있으며, 이용자는 기기 설정에서 맞춤 광고를 제한할 수 있습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 참고해 주세요.</li>
-            <li>인앱 결제로 구매한 게임 내 아이템은 해당 게임 또는 계정 안에서만 사용할 수 있으며, 현금으로 환급되거나 다른 계정으로 양도되지 않습니다.</li>
-          </ul>
-        </section>
-
-        <section class="policy-sec" id="t6">
-          <h2>제6조 (이용자의 의무)</h2>
-          <ul>
-            <li>이용자는 게임을 불법·부정한 목적으로 이용하거나, 게임의 정상적인 운영을 방해해서는 안 됩니다.</li>
-            <li>이용자는 게임을 개조하거나 비공식 프로그램을 사용하여 게임 데이터를 변경·조작해서는 안 됩니다.</li>
-            <li>미성년자가 유료 결제를 하는 경우 법정대리인의 동의가 필요하며, 미성년자의 결제 취소는 관계 법령과 Google Play 정책에 따릅니다.</li>
-          </ul>
-        </section>
-
-        <section class="policy-sec" id="t7">
-          <h2>제7조 (지식재산권)</h2>
-          <p>게임과 콘텐츠에 대한 저작권, 상표권 등 모든 지식재산권은 스튜디오 또는 정당한 권리자에게 있습니다. 본 약관은 이용자에게 게임을 이용할 권리만을 허락하며, 콘텐츠에 대한 소유권을 이전하지 않습니다.</p>
-        </section>
-
-        <section class="policy-sec" id="t8">
-          <h2>제8조 (서비스의 변경·중단)</h2>
-          <ul>
-            <li>스튜디오는 게임의 업데이트, 점검, 기능 변경 또는 서비스 종료를 할 수 있습니다.</li>
-            <li>중요한 변경이나 서비스 종료는 스토어 페이지나 본 페이지를 통해 미리 안내하며, 유료 게임의 서비스가 종료되는 경우 관계 법령과 Google Play 정책에 따라 필요한 조치를 안내합니다.</li>
-            <li>기기 변경, 앱 삭제, 데이터 초기화 등으로 로컬 저장 데이터가 사라질 수 있으며, 스튜디오는 별도의 서버 백업을 제공하지 않습니다.</li>
-          </ul>
-        </section>
-
-        <section class="policy-sec" id="t9">
-          <h2>제9조 (책임의 제한)</h2>
-          <p>스튜디오는 천재지변, 기기·통신 장애, 운영체제 변경, Google Play 정책 변경 등 스튜디오가 합리적으로 통제할 수 없는 사유로 발생한 손해에 대해 책임을 지지 않습니다. 다만 스튜디오의 고의 또는 과실로 인한 손해에 대한 책임은 관계 법령에 따릅니다.</p>
-        </section>
-
-        <section class="policy-sec" id="t10">
-          <h2>제10조 (준거법 및 분쟁 해결)</h2>
-          <p>본 약관은 대한민국 법률에 따라 해석됩니다. 게임 이용과 관련하여 분쟁이 발생한 경우 당사자는 성실히 협의하며, 협의가 이루어지지 않으면 관계 법령에 따른 관할 법원에서 해결합니다.</p>
-        </section>
-
-        <section class="policy-sec" id="t11">
-          <h2>제11조 (문의처)</h2>
-          <p>게임 또는 본 약관에 관한 문의는 아래 고객지원 이메일로 보내 주세요.</p>
-          <p>이메일: <a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p>
-        </section>
-
-        <section class="policy-sec" id="t12">
-          <h2>부칙</h2>
-          <p>본 약관은 2026년 12월 30일부터 시행합니다.</p>
+          <h2 data-i18n="terms.s2.h">제2조 (정의)</h2>
           <div class="bi">
-            <div class="en" lang="en">
-              <span class="lang-tag">EN</span>
-              <p>This Terms of Service is provided in Korean. For English-language questions about these terms, contact <a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a>.</p>
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
+              <ul>
+                <li>“게임”이란 스튜디오가 Google Play 등을 통해 제공하는 모든 게임 앱과 관련 서비스(《벨라노어 연대기》, 《바람결 기사단》, 《던전 블레이즈》, 《스타디움 나이트 카드 베이스볼》 등)를 말합니다.</li>
+                <li>“이용자”란 본 약관에 따라 게임을 설치하거나 이용하는 분을 말합니다.</li>
+                <li>“콘텐츠”란 게임의 코드, 그래픽, 음악·음향, 스토리, 캐릭터, UI 등 게임에 포함된 모든 요소를 말합니다.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
+              <ul>
+                <li>“Game” means all game apps and related services provided by the Studio through Google Play and other channels (including Vellanore, Knights of the Wind, Dungeon Blaze and Stadium Night Card Baseball).</li>
+                <li>“User” means anyone who installs or uses a Game under these Terms.</li>
+                <li>“Content” means all elements included in the Games, such as code, graphics, music and sound, stories, characters and UI.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
+              <ul>
+                <li>「本ゲーム」とは、当スタジオがGoogle Playなどを通じて提供するすべてのゲームアプリおよび関連サービス（『ヴェラノア年代記』『風わたる騎士団』『ダンジョンブレイズ』『スタジアムナイト・カードベースボール』など）をいいます。</li>
+                <li>「利用者」とは、本規約に従って本ゲームをインストールまたは利用する方をいいます。</li>
+                <li>「コンテンツ」とは、本ゲームのコード、グラフィック、音楽・音響、ストーリー、キャラクター、UIなど、本ゲームに含まれるすべての要素をいいます。</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
+              <ul>
+                <li>“游戏”指工作室通过 Google Play 等渠道提供的所有游戏应用及相关服务（《维拉诺尔编年史》《风之骑士团》《地下城烈焰》《球场之夜卡牌棒球》等）。</li>
+                <li>“用户”指依据本条款安装或使用游戏的人。</li>
+                <li>“内容”指游戏代码、画面、音乐与音效、剧情、角色、UI 等游戏所含的一切要素。</li>
+              </ul>
             </div>
           </div>
         </section>
 
-        <a class="doc-back" href="index.html">← 진구니 스튜디오 홈으로</a>
+        <section class="policy-sec" id="t3">
+          <h2 data-i18n="terms.s3.h">제3조 (이용 허락)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
+              <ul>
+                <li>스튜디오는 이용자에게 게임을 개인적·비상업적 목적으로 이용할 수 있는 비독점적이고 양도할 수 없는 권리를 허락합니다.</li>
+                <li>이용자는 스튜디오의 사전 허락 없이 게임이나 콘텐츠를 복제·배포·판매·대여·방송하거나, 역설계(리버스 엔지니어링)·개조·변형할 수 없습니다.</li>
+                <li>게임은 이용자의 개인 기기에서만 이용할 수 있으며, 관련 법령과 Google Play의 이용 약관을 함께 준수해야 합니다.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
+              <ul>
+                <li>The Studio grants the User a non-exclusive, non-transferable right to use the Games for personal, non-commercial purposes.</li>
+                <li>Without the Studio’s prior permission, the User may not reproduce, distribute, sell, rent or broadcast the Games or Content, nor reverse engineer, modify or alter them.</li>
+                <li>The Games may be used only on the User’s personal device, and users must also comply with applicable laws and the Google Play Terms of Service.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
+              <ul>
+                <li>当スタジオは利用者に対し、本ゲームを個人的・非商業的な目的で利用できる、非独占的かつ譲渡不能の権利を許諾します。</li>
+                <li>利用者は、当スタジオの事前の許諾なく、本ゲームやコンテンツを複製・配布・販売・貸与・放送したり、リバースエンジニアリング・改変・変形したりすることはできません。</li>
+                <li>本ゲームは利用者ご自身の端末でのみ利用でき、関連法令およびGoogle Playの利用規約もあわせて遵守する必要があります。</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
+              <ul>
+                <li>工作室授予用户为个人、非商业目的使用游戏的非独占且不可转让的权利。</li>
+                <li>未经工作室事先许可，用户不得复制、分发、出售、出租或广播游戏及内容，也不得进行反向工程、改造或变形。</li>
+                <li>游戏仅可在用户本人的设备上使用，并应同时遵守相关法律法规与 Google Play 服务条款。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t4">
+          <h2 data-i18n="terms.s4.h">제4조 (유료 게임의 구매 및 환불)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
+              <ul>
+                <li>패키지 유료 게임(《벨라노어 연대기》, 《바람결 기사단》)의 구매와 결제는 Google Play를 통해 이루어집니다.</li>
+                <li>유료 게임의 환불 요청은 Google Play의 결제·환불 정책과 절차에 따르며, Google Play 고객센터를 통해 접수할 수 있습니다.</li>
+                <li>스튜디오는 Google Play의 환불 정책에 따라 필요한 범위에서 협조합니다. 환불이 확정되면 해당 계정의 게임 이용 권한이 종료될 수 있습니다.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
+              <ul>
+                <li>Purchases and payments for paid package games (Vellanore, Knights of the Wind) are made through Google Play.</li>
+                <li>Refund requests for paid games follow Google Play’s payment and refund policies and procedures, and may be submitted through Google Play Help.</li>
+                <li>The Studio cooperates to the extent necessary under Google Play’s refund policy. Once a refund is confirmed, access to the Game on that account may end.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
+              <ul>
+                <li>買い切り有料ゲーム（『ヴェラノア年代記』『風わたる騎士団』）の購入と決済はGoogle Playを通じて行われます。</li>
+                <li>有料ゲームの返金依頼はGoogle Playの決済・返金ポリシーおよび手続きに従い、Google Play ヘルプから申請できます。</li>
+                <li>当スタジオはGoogle Playの返金ポリシーに従い、必要な範囲で協力します。返金が確定した場合、当該アカウントの本ゲームの利用権限が終了することがあります。</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
+              <ul>
+                <li>买断制付费游戏（《维拉诺尔编年史》《风之骑士团》）的购买与支付通过 Google Play 进行。</li>
+                <li>付费游戏的退款请求依据 Google Play 的支付与退款政策及程序，可通过 Google Play 帮助中心提交。</li>
+                <li>工作室将依据 Google Play 退款政策在必要范围内予以配合。退款确认后，该账号的游戏使用权限可能终止。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t5">
+          <h2 data-i18n="terms.s5.h">제5조 (무료 게임의 인앱 결제와 광고)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
+              <ul>
+                <li>무료 게임(《던전 블레이즈》, 《스타디움 나이트 카드 베이스볼》)은 인앱 결제와 광고를 포함하며, 그렇지 않은 경우 게임 내 또는 스토어 페이지에 표시합니다.</li>
+                <li>인앱 결제는 Google Play를 통해 처리되며, 결제 취소와 환불은 Google Play 정책에 따릅니다.</li>
+                <li>광고는 Google AdMob을 통해 표시될 수 있으며, 이용자는 기기 설정에서 맞춤 광고를 제한할 수 있습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 참고해 주세요.</li>
+                <li>인앱 결제로 구매한 게임 내 아이템은 해당 게임 또는 계정 안에서만 사용할 수 있으며, 현금으로 환급되거나 다른 계정으로 양도되지 않습니다.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
+              <ul>
+                <li>Free games (Dungeon Blaze, Stadium Night Card Baseball) include in-app purchases and ads; if a game does not, this will be indicated in the game or on its store page.</li>
+                <li>In-app purchases are processed by Google Play, and cancellations and refunds follow Google Play policy.</li>
+                <li>Ads may be shown through Google AdMob; users can limit personalized ads in device settings. For details, see the <a href="privacy.html">Privacy Policy</a>.</li>
+                <li>Items bought through in-app purchases may be used only within the relevant Game or account, and cannot be redeemed for cash or transferred to another account.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
+              <ul>
+                <li>無料ゲーム（『ダンジョンブレイズ』『スタジアムナイト・カードベースボール』）にはアプリ内課金と広告が含まれ、そうでない場合はゲーム内またはストアページに表示します。</li>
+                <li>アプリ内課金はGoogle Playを通じて処理され、決済のキャンセルと返金はGoogle Playのポリシーに従います。</li>
+                <li>広告はGoogle AdMobを通じて表示される場合があり、利用者は端末の設定からパーソナライズ広告を制限できます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご参照ください。</li>
+                <li>アプリ内課金で購入したゲーム内アイテムは、当該ゲームまたはアカウント内でのみ使用でき、現金への換金や他のアカウントへの譲渡はできません。</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
+              <ul>
+                <li>免费游戏（《地下城烈焰》《球场之夜卡牌棒球》）包含应用内购买与广告；如不包含，将在游戏内或商店页面标明。</li>
+                <li>应用内购买通过 Google Play 处理，取消与退款依据 Google Play 政策。</li>
+                <li>广告可能通过 Google AdMob 展示，用户可在设备设置中限制个性化广告。详情请参阅<a href="privacy.html">《隐私政策》</a>。</li>
+                <li>通过应用内购买获得的游戏内道具仅可在相应游戏或账号内使用，不可兑换现金或转让至其他账号。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t6">
+          <h2 data-i18n="terms.s6.h">제6조 (이용자의 의무)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
+              <ul>
+                <li>이용자는 게임을 불법·부정한 목적으로 이용하거나, 게임의 정상적인 운영을 방해해서는 안 됩니다.</li>
+                <li>이용자는 게임을 개조하거나 비공식 프로그램을 사용하여 게임 데이터를 변경·조작해서는 안 됩니다.</li>
+                <li>미성년자가 유료 결제를 하는 경우 법정대리인의 동의가 필요하며, 미성년자의 결제 취소는 관계 법령과 Google Play 정책에 따릅니다.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
+              <ul>
+                <li>Users must not use the Games for unlawful or fraudulent purposes, or interfere with the normal operation of the Games.</li>
+                <li>Users must not modify the Games or use unofficial programs to alter or manipulate game data.</li>
+                <li>Where a minor makes a paid purchase, the consent of a legal representative is required, and cancellation of a minor’s purchase is governed by applicable laws and Google Play policy.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
+              <ul>
+                <li>利用者は、本ゲームを違法・不正な目的で利用したり、本ゲームの正常な運営を妨げたりしてはなりません。</li>
+                <li>利用者は、本ゲームを改造したり、非公式プログラムを使用してゲームデータを変更・操作したりしてはなりません。</li>
+                <li>未成年者が有料決済を行う場合、法定代理人の同意が必要であり、未成年者の決済のキャンセルは関係法令とGoogle Playのポリシーに従います。</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
+              <ul>
+                <li>用户不得将游戏用于违法或不正当目的，也不得妨碍游戏的正常运营。</li>
+                <li>用户不得改造游戏或使用非官方程序修改、操控游戏数据。</li>
+                <li>未成年人进行付费购买时须取得法定代理人的同意，未成年人购买的取消依据相关法律法规与 Google Play 政策。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t7">
+          <h2 data-i18n="terms.s7.h">제7조 (지식재산권)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>게임과 콘텐츠에 대한 저작권, 상표권 등 모든 지식재산권은 스튜디오 또는 정당한 권리자에게 있습니다. 본 약관은 이용자에게 게임을 이용할 권리만을 허락하며, 콘텐츠에 대한 소유권을 이전하지 않습니다.</p></div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>All intellectual property rights, including copyrights and trademarks in the Games and Content, belong to the Studio or their rightful owners. These Terms grant the User only the right to use the Games and do not transfer ownership of the Content.</p></div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本ゲームおよびコンテンツに関する著作権、商標権などのすべての知的財産権は、当スタジオまたは正当な権利者に帰属します。本規約は利用者に本ゲームの利用権のみを許諾するものであり、コンテンツの所有権を移転するものではありません。</p></div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>游戏与内容的著作权、商标权等一切知识产权归工作室或正当权利人所有。本条款仅授予用户使用游戏的权利，不转移内容的所有权。</p></div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t8">
+          <h2 data-i18n="terms.s8.h">제8조 (서비스의 변경·중단)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
+              <ul>
+                <li>스튜디오는 게임의 업데이트, 점검, 기능 변경 또는 서비스 종료를 할 수 있습니다.</li>
+                <li>중요한 변경이나 서비스 종료는 스토어 페이지나 본 페이지를 통해 미리 안내하며, 유료 게임의 서비스가 종료되는 경우 관계 법령과 Google Play 정책에 따라 필요한 조치를 안내합니다.</li>
+                <li>기기 변경, 앱 삭제, 데이터 초기화 등으로 로컬 저장 데이터가 사라질 수 있으며, 스튜디오는 별도의 서버 백업을 제공하지 않습니다.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
+              <ul>
+                <li>The Studio may update, maintain, change features of, or terminate the Games.</li>
+                <li>Material changes or termination will be announced in advance on the store page or this page; if a paid game’s service ends, the Studio will announce the necessary measures under applicable laws and Google Play policy.</li>
+                <li>Locally saved data may be lost when changing devices, deleting the app or resetting data, and the Studio does not provide separate server backups.</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
+              <ul>
+                <li>当スタジオは、本ゲームのアップデート、メンテナンス、機能変更またはサービス終了を行うことがあります。</li>
+                <li>重要な変更やサービス終了は、ストアページまたはこのページを通じて事前にお知らせし、有料ゲームのサービス終了の場合は関係法令とGoogle Playのポリシーに従い必要な対応をお知らせします。</li>
+                <li>端末の変更、アプリの削除、データの初期化などによりローカル保存データが失われることがあり、当スタジオは別途のサーバーバックアップを提供しません。</li>
+              </ul>
+            </div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
+              <ul>
+                <li>工作室可对游戏进行更新、维护、功能变更或终止服务。</li>
+                <li>重大变更或服务终止将通过商店页面或本页面事先通知；付费游戏服务终止时，将依据相关法律法规与 Google Play 政策告知必要措施。</li>
+                <li>更换设备、删除应用、重置数据等可能导致本地存档数据丢失，工作室不提供单独的服务器备份。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t9">
+          <h2 data-i18n="terms.s9.h">제9조 (책임의 제한)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>스튜디오는 천재지변, 기기·통신 장애, 운영체제 변경, Google Play 정책 변경 등 스튜디오가 합리적으로 통제할 수 없는 사유로 발생한 손해에 대해 책임을 지지 않습니다. 다만 스튜디오의 고의 또는 과실로 인한 손해에 대한 책임은 관계 법령에 따릅니다.</p></div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>The Studio is not liable for damages caused by events beyond its reasonable control, such as natural disasters, device or network failures, operating system changes, or changes to Google Play policy. Liability for damages caused by the Studio’s intent or negligence is governed by applicable law.</p></div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>当スタジオは、天災地変、端末・通信の障害、OSの変更、Google Playのポリシー変更など、当スタジオが合理的に制御できない事由により生じた損害について責任を負いません。ただし、当スタジオの故意または過失による損害については、関係法令に従います。</p></div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>对于因自然灾害、设备或通信故障、操作系统变更、Google Play 政策变更等工作室无法合理控制的事由造成的损害，工作室不承担责任。但因工作室故意或过失造成的损害，其责任依据相关法律法规。</p></div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t10">
+          <h2 data-i18n="terms.s10.h">제10조 (준거법 및 분쟁 해결)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>본 약관은 대한민국 법률에 따라 해석됩니다. 게임 이용과 관련하여 분쟁이 발생한 경우 당사자는 성실히 협의하며, 협의가 이루어지지 않으면 관계 법령에 따른 관할 법원에서 해결합니다.</p></div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>These Terms are governed by and construed under the laws of the Republic of Korea. If a dispute arises in connection with use of the Games, the parties will negotiate in good faith, and if no agreement is reached, the dispute will be resolved by a court with jurisdiction under applicable law.</p></div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本規約は大韓民国の法律により解釈されます。本ゲームの利用に関して紛争が生じた場合、当事者は誠実に協議し、協議が整わないときは関係法令に定める管轄裁判所で解決します。</p></div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>本条款依据大韩民国法律解释。因使用游戏发生争议时，双方应诚信协商；协商不成的，由相关法律法规规定的管辖法院解决。</p></div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t11">
+          <h2 data-i18n="terms.s11.h">제11조 (문의처)</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>게임 또는 본 약관에 관한 문의는 아래 고객지원 이메일로 보내 주세요.</p><p>이메일: <a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p></div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>For questions about the Games or these Terms, please email the support address below.</p><p>Email: <a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p></div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本ゲームまたは本規約に関するお問い合わせは、下記のサポートメールまでお送りください。</p><p>メール: <a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p></div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>有关游戏或本条款的咨询，请发送至下方客服邮箱。</p><p>邮箱：<a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p></div>
+          </div>
+        </section>
+
+        <section class="policy-sec" id="t12">
+          <h2 data-i18n="terms.s12.h">부칙</h2>
+          <div class="bi">
+            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>본 약관은 2026년 12월 30일부터 시행합니다.</p></div>
+            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>These Terms take effect on December 30, 2026.</p></div>
+            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本規約は2026年12月30日から施行します。</p></div>
+            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>本条款自 2026 年 12 月 30 日起施行。</p></div>
+          </div>
+        </section>
+
+        <a class="doc-back" href="index.html" data-i18n="doc.back">← 진구니 스튜디오 홈으로</a>
       </div>
 
-      <aside class="doc-toc" aria-label="목차">
-        <h2>목차</h2>
+      <aside class="doc-toc" aria-label="목차" data-i18n-aria="doc.toc.label">
+        <h2 data-i18n="doc.toc.title">목차</h2>
         <ol>
-          <li><a href="#t1">목적</a></li>
-          <li><a href="#t2">정의</a></li>
-          <li><a href="#t3">이용 허락</a></li>
-          <li><a href="#t4">유료 게임·환불</a></li>
-          <li><a href="#t5">인앱 결제·광고</a></li>
-          <li><a href="#t6">이용자의 의무</a></li>
-          <li><a href="#t7">지식재산권</a></li>
-          <li><a href="#t8">서비스 변경·중단</a></li>
-          <li><a href="#t9">책임의 제한</a></li>
-          <li><a href="#t10">준거법·분쟁</a></li>
-          <li><a href="#t11">문의처</a></li>
-          <li><a href="#t12">부칙</a></li>
+          <li><a href="#t1" data-i18n="terms.toc1">목적</a></li>
+          <li><a href="#t2" data-i18n="terms.toc2">정의</a></li>
+          <li><a href="#t3" data-i18n="terms.toc3">이용 허락</a></li>
+          <li><a href="#t4" data-i18n="terms.toc4">유료 게임·환불</a></li>
+          <li><a href="#t5" data-i18n="terms.toc5">인앱 결제·광고</a></li>
+          <li><a href="#t6" data-i18n="terms.toc6">이용자의 의무</a></li>
+          <li><a href="#t7" data-i18n="terms.toc7">지식재산권</a></li>
+          <li><a href="#t8" data-i18n="terms.toc8">서비스 변경·중단</a></li>
+          <li><a href="#t9" data-i18n="terms.toc9">책임의 제한</a></li>
+          <li><a href="#t10" data-i18n="terms.toc10">준거법·분쟁</a></li>
+          <li><a href="#t11" data-i18n="terms.toc11">문의처</a></li>
+          <li><a href="#t12" data-i18n="terms.toc12">부칙</a></li>
         </ol>
       </aside>
     </div>
@@ -196,7 +382,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand footer-brand" href="index.html" aria-label="진구니 스튜디오 홈">
+      <a class="brand footer-brand" href="index.html" aria-label="진구니 스튜디오 홈" data-i18n-aria="brand.home">
         <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="tf-gold" x1="0" y1="0" x2="1" y2="1">
@@ -218,9 +404,9 @@
         </span>
       </a>
       <ul class="footer-links">
-        <li><a href="index.html">홈</a></li>
-        <li><a href="privacy.html">개인정보처리방침</a></li>
-        <li><a href="terms.html">이용약관</a></li>
+        <li><a href="index.html" data-i18n="footer.home">홈</a></li>
+        <li><a href="privacy.html" data-i18n="footer.privacy">개인정보처리방침</a></li>
+        <li><a href="terms.html" data-i18n="footer.terms">이용약관</a></li>
         <li><a class="js-email footer-email" href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></li>
       </ul>
       <p class="copyright">© 2026 Jinguni Studio. All rights reserved.</p>
