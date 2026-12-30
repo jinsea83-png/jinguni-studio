@@ -36,7 +36,7 @@ var SUPPORT_EMAIL = 'jingunistudio@gmail.com';
      ------------------------------------------------------------------------ */
   var EN = {
     'meta.title': 'Jinguni Studio · Indie Game Studio',
-    'meta.desc': 'We craft stories that linger at your fingertips. Jinguni Studio is an indie game studio making turn-based SRPGs, action RPGs and card baseball for Android.',
+    'meta.desc': 'We craft stories that linger at your fingertips. Jinguni Studio is an indie game studio making Android games: the turn-based SRPGs Vellanore and Knights of the Wind, the side-scrolling action RPG Dungeon Blaze and the card baseball game Stadium Night Card Baseball.',
     'meta.ogDesc': 'We craft stories that linger at your fingertips. An indie game studio making turn-based SRPGs, action RPGs and card baseball for Android.',
     'meta.twDesc': 'Stories that linger at your fingertips.',
     'skip': 'Skip to content',
@@ -218,7 +218,7 @@ var SUPPORT_EMAIL = 'jingunistudio@gmail.com';
 
   var JA = {
     'meta.title': '\u30b8\u30f3\u30b0\u30cb\u30b9\u30bf\u30b8\u30aa \u00b7 Jinguni Studio',
-    'meta.desc': '\u6307\u5148\u306b\u3044\u3064\u307e\u3067\u3082\u6b8b\u308b\u7269\u8a9e\u3092\u3002Jinguni Studio\u306f\u3001Android\u5411\u3051\u306e\u30bf\u30fc\u30f3\u5236SRPG\u30fb\u30a2\u30af\u30b7\u30e7\u30f3RPG\u30fb\u30ab\u30fc\u30c9\u91ce\u7403\u30b2\u30fc\u30e0\u3092\u4f5c\u308b\u30a4\u30f3\u30c7\u30a3\u30fc\u30b2\u30fc\u30e0\u30b9\u30bf\u30b8\u30aa\u3067\u3059\u3002',
+    'meta.desc': '指先にいつまでも残る物語を。Jinguni Studioは、Android向けにターン制SRPG『ヴェラノア年代記』『風の騎士団』、横スクロールアクションRPG『ダンジョンブレイズ』、カード野球『スタジアムナイト・カードベースボール』を作るインディーゲームスタジオです。',
     'meta.ogDesc': '\u6307\u5148\u306b\u3044\u3064\u307e\u3067\u3082\u6b8b\u308b\u7269\u8a9e\u3092\u3002Android\u5411\u3051\u306e\u30bf\u30fc\u30f3\u5236SRPG\u30fb\u30a2\u30af\u30b7\u30e7\u30f3RPG\u30fb\u30ab\u30fc\u30c9\u91ce\u7403\u30b2\u30fc\u30e0\u3092\u4f5c\u308b\u30a4\u30f3\u30c7\u30a3\u30fc\u30b2\u30fc\u30e0\u30b9\u30bf\u30b8\u30aa\u3002',
     'meta.twDesc': '\u6307\u5148\u306b\u3001\u3044\u3064\u307e\u3067\u3082\u6b8b\u308b\u7269\u8a9e\u3092\u3002',
     'skip': '\u672c\u6587\u3078\u30b9\u30ad\u30c3\u30d7',
@@ -400,7 +400,7 @@ var SUPPORT_EMAIL = 'jingunistudio@gmail.com';
 
   var ZH = {
     'meta.title': 'Jinguni Studio \u00b7 \u72ec\u7acb\u6e38\u620f\u5de5\u4f5c\u5ba4',
-    'meta.desc': '\u8ba9\u6545\u4e8b\u5728\u6307\u5c16\u4e45\u4e45\u7559\u5b58\u3002Jinguni Studio \u662f\u4e00\u5bb6\u72ec\u7acb\u6e38\u620f\u5de5\u4f5c\u5ba4\uff0c\u5236\u4f5c Android \u5e73\u53f0\u7684\u56de\u5408\u5236 SRPG\u3001\u52a8\u4f5c RPG \u4e0e\u5361\u724c\u68d2\u7403\u6e38\u620f\u3002',
+    'meta.desc': '让故事在指尖久久留存。Jinguni Studio 是一家独立游戏工作室，为 Android 制作回合制 SRPG《维拉诺尔编年史》《风之骑士团》、横版动作 RPG《地下城烈焰》与卡牌棒球游戏《球场之夜卡牌棒球》。',
     'meta.ogDesc': '\u8ba9\u6545\u4e8b\u5728\u6307\u5c16\u4e45\u4e45\u7559\u5b58\u3002\u5236\u4f5c Android \u56de\u5408\u5236 SRPG\u3001\u52a8\u4f5c RPG \u4e0e\u5361\u724c\u68d2\u7403\u6e38\u620f\u7684\u72ec\u7acb\u6e38\u620f\u5de5\u4f5c\u5ba4\u3002',
     'meta.twDesc': '\u8ba9\u6545\u4e8b\u5728\u6307\u5c16\u4e45\u4e45\u7559\u5b58\u3002',
     'skip': '\u8df3\u5230\u6b63\u6587',

@@ -16,24 +16,186 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="meta.title">진구니 스튜디오 · Jinguni Studio</title>
-  <meta name="description" content="손끝에서 오래 남는 이야기를 만듭니다. 진구니 스튜디오는 Android용 턴제 SRPG·액션 RPG·카드 베이스볼 게임을 만드는 인디 게임 스튜디오입니다." data-i18n-meta="meta.desc">
+  <meta name="description" content="손끝에서 오래 남는 이야기를 만듭니다. 진구니 스튜디오는 Android 게임을 만드는 인디 게임 스튜디오로, 턴제 SRPG 《벨라노어 연대기》·《바람결 기사단》, 횡스크롤 액션 RPG 《던전 블레이즈》, 카드 베이스볼 《스타디움 나이트 카드 베이스볼》을 개발합니다." data-i18n-meta="meta.desc">
+  <meta name="keywords" content="진구니 스튜디오, Jinguni Studio, 벨라노어 연대기, Vellanore, 바람결 기사단, Knights of the Wind, 던전 블레이즈, Dungeon Blaze, 스타디움 나이트 카드 베이스볼, Stadium Night Card Baseball, 턴제 SRPG, 액션 RPG, 카드 베이스볼, Android 게임, 모바일 게임, 인디 게임">
   <meta name="theme-color" content="#070c1c">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://jinguni.com/">
 
-  <!-- 구조화 데이터 — Organization (개인정보 0건, 브랜드 정보만) -->
+  <!-- 구조화 데이터 — Organization + Big 4 VideoGame (@graph, 개인정보 0건, 브랜드·게임 정보만) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Jinguni Studio",
-    "alternateName": "진구니 스튜디오",
-    "url": "https://jinguni.com/",
-    "email": "jingunistudio@gmail.com",
-    "description": "Android용 턴제 SRPG·액션 RPG·카드 베이스볼 게임을 만드는 인디 게임 스튜디오.",
-    "logo": "https://jinguni.com/assets/og-image.jpg",
-    "image": "https://jinguni.com/assets/og-image.jpg"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://jinguni.com/#organization",
+        "name": "Jinguni Studio",
+        "alternateName": "진구니 스튜디오",
+        "url": "https://jinguni.com/",
+        "email": "jingunistudio@gmail.com",
+        "description": "Android용 턴제 SRPG·액션 RPG·카드 베이스볼 게임을 만드는 인디 게임 스튜디오.",
+        "logo": "https://jinguni.com/assets/og-image.jpg",
+        "image": "https://jinguni.com/assets/og-image.jpg"
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://jinguni.com/#vellanor",
+        "name": "벨라노어 연대기",
+        "alternateName": [
+          "VELLANOR",
+          "Vellanore",
+          "ヴェラノア年代記",
+          "维拉诺尔编年史"
+        ],
+        "url": "https://jinguni.com/#vellanor",
+        "description": "마법이 스며든 대륙, 벨라노어. 황금빛 들판과 폐허가 된 성에서 기사·마도사·궁수가 한 팀이 되어 싸웁니다. 지형과 방향, 스킬의 조합을 읽는 한 수가 전투의 흐름을 바꾸는 쿼터뷰 HD-2D 턴제 SRPG입니다.",
+        "genre": [
+          "턴제 SRPG",
+          "Tactical RPG"
+        ],
+        "gamePlatform": "Mobile",
+        "operatingSystem": "Android",
+        "applicationCategory": "GameApplication",
+        "inLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ],
+        "image": "https://jinguni.com/assets/vellanor-title.jpg",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://jinguni.com/#organization",
+          "name": "Jinguni Studio",
+          "url": "https://jinguni.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://jinguni.com/#organization",
+          "name": "Jinguni Studio",
+          "url": "https://jinguni.com/"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://jinguni.com/#knights-of-the-wind",
+        "name": "바람결 기사단",
+        "alternateName": [
+          "Knights of the Wind",
+          "KNIGHTS OF THE WIND",
+          "風の騎士団",
+          "风之骑士团"
+        ],
+        "url": "https://jinguni.com/#knights-of-the-wind",
+        "description": "바람이 부는 초원 마을을 지키는 소년 소녀 기사단의 이야기. 손그림 같은 카툰 셀 셰이딩 그래픽과 누구나 바로 익히는 턴제 전투로, 첫 전장부터 가볍고 즐겁게 즐길 수 있습니다.",
+        "genre": [
+          "턴제 SRPG",
+          "Turn-based SRPG"
+        ],
+        "gamePlatform": "Mobile",
+        "operatingSystem": "Android",
+        "applicationCategory": "GameApplication",
+        "inLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ],
+        "image": "https://jinguni.com/assets/kotw-title.jpg",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://jinguni.com/#organization",
+          "name": "Jinguni Studio",
+          "url": "https://jinguni.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://jinguni.com/#organization",
+          "name": "Jinguni Studio",
+          "url": "https://jinguni.com/"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://jinguni.com/#dungeon-blaze",
+        "name": "던전 블레이즈",
+        "alternateName": [
+          "Dungeon Blaze",
+          "DUNGEON BLAZE",
+          "ダンジョンブレイズ",
+          "地下城烈焰"
+        ],
+        "url": "https://jinguni.com/#dungeon-blaze",
+        "description": "검사에서 격투가까지 개성이 다른 6직업으로 던전 깊숙한 곳까지 파고드는 횡스크롤 액션 RPG. 손맛 좋은 콤보와 화려한 스킬 연출, 15종의 몬스터가 기다리는 숲·동굴·설원·화산을 지나 더 깊은 층으로 향합니다.",
+        "genre": [
+          "횡스크롤 파티 액션 RPG",
+          "Side-Scrolling Action RPG"
+        ],
+        "gamePlatform": "Mobile",
+        "operatingSystem": "Android",
+        "applicationCategory": "GameApplication",
+        "inLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ],
+        "image": "https://jinguni.com/assets/blaze-title.jpg",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://jinguni.com/#organization",
+          "name": "Jinguni Studio",
+          "url": "https://jinguni.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://jinguni.com/#organization",
+          "name": "Jinguni Studio",
+          "url": "https://jinguni.com/"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://jinguni.com/#stadium-night",
+        "name": "스타디움 나이트 카드 베이스볼",
+        "alternateName": [
+          "Stadium Night Card Baseball",
+          "STADIUM NIGHT CARD BASEBALL",
+          "スタジアムナイト・カードベースボール",
+          "球场之夜卡牌棒球"
+        ],
+        "url": "https://jinguni.com/#stadium-night",
+        "description": "야간 조명이 켜진 스타디움에서, 144명의 개성 넘치는 가상 선수 카드를 모아 나만의 팀을 꾸리는 카드 베이스볼. 선수 뽑기와 라인업 구성, 시즌 리그, PvP와 랭킹 경쟁까지 한 손 안에서 시즌을 완주합니다.",
+        "genre": [
+          "카드 야구 시뮬레이션",
+          "Card Baseball"
+        ],
+        "gamePlatform": "Mobile",
+        "operatingSystem": "Android",
+        "applicationCategory": "GameApplication",
+        "inLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ],
+        "image": "https://jinguni.com/assets/stadium-home.jpg",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://jinguni.com/#organization",
+          "name": "Jinguni Studio",
+          "url": "https://jinguni.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://jinguni.com/#organization",
+          "name": "Jinguni Studio",
+          "url": "https://jinguni.com/"
+        }
+      }
+    ]
   }
   </script>
 
