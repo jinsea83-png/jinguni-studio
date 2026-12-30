@@ -1,0 +1,18 @@
+# ============================================================================
+# 진구니 스튜디오 (Jinguni Studio) — app-ads.txt
+# Google AdMob authorized sellers 파일 (광고 게재 무료 게임: 던전 블레이즈 · 스타디움 나이트 카드 베이스볼)
+# ----------------------------------------------------------------------------
+# ▶ 배포 전 체크리스트
+#   1) Google AdMob 콘솔 > 앱 > app-ads.txt 에서 발급된 게시자 ID(pub-XXXXXXXXXXXXXXXX)를 확인합니다.
+#   2) 아래 마지막 줄의 pub-XXXXXXXXXXXXXXXX 을 실제 게시자 ID로 바꿉니다. (예: pub-1234567890123456)
+#      · 이 주석 블록의 X 자리는 그대로 두어도 됩니다. 실제 행 한 줄만 치환하세요.
+#      · 예) sed -i 's/pub-XXXXXXXXXXXXXXXX/pub-실제16자리숫자/' app-ads.txt
+#   3) 이 파일이 사이트 루트(https://<GitHub Pages 주소>/app-ads.txt)에 그대로 있어야 합니다.
+#      studio-site/ 폴더를 통째로 Pages에 올리면 이 파일도 루트에 놓입니다.
+#   4) Google Play 콘솔 > 앱 > 스토어 등록정보 > '웹사이트'에 사이트 주소를 입력해야
+#      AdMob이 해당 도메인의 app-ads.txt를 찾습니다. (앱마다 동일한 사이트 주소로 연결)
+#   5) Google이 파일을 읽고 반영하기까지 최대 24시간 이상 걸릴 수 있습니다.
+#      AdMob 콘솔 > 앱 > app-ads.txt 메뉴에서 '검증됨' 상태를 확인하세요.
+# ============================================================================
+
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
