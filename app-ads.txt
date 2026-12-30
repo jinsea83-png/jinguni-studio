@@ -15,4 +15,4 @@
 #      AdMob 콘솔 > 앱 > app-ads.txt 메뉴에서 '검증됨' 상태를 확인하세요.
 # ============================================================================
 
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-3736330351683946, DIRECT, f08c47fec0942fa0
