@@ -1,0 +1,205 @@
+/* ==========================================================================
+   확률 공개 페이지 (https://jinguni.com/rates/) — assets/styles.css 위에 덧붙는 스타일
+   · 표·계산식·등급 배지 색은 사이트 팔레트(딥 네이비 + 골드) 안에서만 쓴다.
+   · 두 게임: 《스타디움 나이트 카드 베이스볼》(SSR/SR/R/N) · 《던전 블레이즈》(일반~전설)
+   ========================================================================== */
+
+/* 번체 중국어(대만) 폰트 우선순위 */
+html[lang="zh-Hant-TW"] {
+  --font-display: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+  --font-serif-ko: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", "PingFang TC", serif;
+  --font-sans: "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+html[lang="zh-Hant-TW"] body { word-break: normal; overflow-wrap: break-word; line-break: strict; letter-spacing: 0; }
+
+.rts-main { max-width: 980px; }
+
+/* 게임 바로가기 */
+.rts-jump { margin-top: 22px; }
+.rts-jump-h { margin: 0 0 10px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; color: var(--muted); }
+.rts-jump-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.rts-jump-list a {
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid rgba(217, 178, 95, 0.26);
+  border-radius: 14px;
+  background: rgba(17, 28, 62, 0.4);
+  text-decoration: none;
+  transition: border-color .18s ease, background .18s ease;
+}
+.rts-jump-list a:hover { border-color: var(--gold); background: rgba(217, 178, 95, 0.08); }
+.rts-jump-list b { display: block; font-size: 0.95rem; color: var(--cream); }
+.rts-jump-list span { display: block; margin-top: 4px; font-size: 0.78rem; color: var(--muted); }
+
+/* 등급 요약 카드 */
+.rts-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.rts-summary-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.grade-card {
+  padding: 14px 10px 12px;
+  border: 1px solid rgba(217, 178, 95, 0.22);
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(20, 32, 70, 0.72), rgba(10, 17, 36, 0.45));
+  text-align: center;
+}
+.grade-card .gc-name { display: block; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; }
+.grade-card b {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(1.05rem, 2.2vw, 1.42rem);
+  font-weight: 700;
+  color: var(--cream);
+}
+.grade-card .gc-sub { display: block; margin-top: 4px; font-size: 0.7rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gc-ssr { border-color: rgba(255, 214, 110, 0.45); }
+.gc-ssr .gc-name { color: #ffd76a; }
+.gc-sr .gc-name { color: #d7b6ff; }
+.gc-r .gc-name { color: #8fd0ff; }
+.gc-n .gc-name { color: #a8b0c4; }
+.gc-db0 .gc-name { color: #cfcfcf; }
+.gc-db1 .gc-name { color: #7ae07a; }
+.gc-db2 .gc-name { color: #5cb8ff; }
+.gc-db3 .gc-name { color: #c77aff; }
+.gc-db4 { border-color: rgba(255, 184, 77, 0.45); }
+.gc-db4 .gc-name { color: #ffb84d; }
+
+/* 표 */
+.rt-scroll {
+  margin-top: 14px;
+  overflow-x: auto;
+  border: 1px solid rgba(217, 178, 95, 0.18);
+  border-radius: 14px;
+  background: rgba(8, 13, 28, 0.55);
+  -webkit-overflow-scrolling: touch;
+}
+.rt { width: 100%; border-collapse: collapse; font-size: 0.88rem; color: var(--cream-dim); }
+.rt th, .rt td { padding: 10px 14px; text-align: left; vertical-align: middle; }
+.rt thead th {
+  position: sticky; top: 0;
+  background: rgba(20, 32, 70, 0.96);
+  border-bottom: 1px solid rgba(217, 178, 95, 0.4);
+  color: var(--gold-bright);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.rt tbody tr + tr td { border-top: 1px solid rgba(255, 255, 255, 0.055); }
+.rt tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.016); }
+.rt tbody tr:hover { background: rgba(217, 178, 95, 0.05); }
+.rt tfoot td { border-top: 1px solid rgba(217, 178, 95, 0.4); font-weight: 700; color: var(--cream); }
+.rt .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rt .pos { color: var(--muted); font-variant-numeric: tabular-nums; }
+.rt-kv tbody th { width: 34%; min-width: 132px; color: var(--gold-soft); font-weight: 600; background: rgba(217, 178, 95, 0.05); }
+.rt-kv a { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; }
+.rt-narrow { width: min(100%, 460px); }
+.rt-enh { max-width: none; }
+
+/* 등급 배지 */
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+.badge.g-ssr { color: #ffd76a; }
+.badge.g-sr { color: #d7b6ff; }
+.badge.g-r { color: #8fd0ff; }
+.badge.g-n { color: #a8b0c4; }
+.badge.db-0 { color: #cfcfcf; }
+.badge.db-1 { color: #7ae07a; }
+.badge.db-2 { color: #5cb8ff; }
+.badge.db-3 { color: #c77aff; }
+.badge.db-4 { color: #ffb84d; }
+
+/* 소제목 */
+.rts-sub {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px;
+  margin: 34px 0 0;
+  font-family: var(--font-serif-ko);
+  font-size: 1.02rem; font-weight: 700; color: var(--cream);
+  scroll-margin-top: 96px;
+}
+.rts-sub-pct { font-family: var(--font-sans); font-size: 0.78rem; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.rts-sub4 {
+  margin: 22px 0 0;
+  font-size: 0.95rem; font-weight: 700; color: var(--gold-soft);
+}
+.rts-game { scroll-margin-top: 96px; }
+
+/* 목록·노트 */
+.rts-list { margin: 12px 0 0; padding-left: 20px; font-size: 0.93rem; color: var(--cream-dim); }
+.rts-list li + li { margin-top: 7px; }
+.rts-note { margin: 12px 0 0; font-size: 0.84rem; line-height: 1.75; color: var(--muted); }
+
+/* 계산식 — 언어별 pre 한 개만 표시 */
+.formula {
+  margin-top: 12px;
+  padding: 16px 18px;
+  border: 1px solid rgba(217, 178, 95, 0.22);
+  border-left: 2px solid var(--gold);
+  border-radius: 0 14px 14px 0;
+  background: rgba(17, 28, 62, 0.42);
+  overflow-x: auto;
+}
+.formula pre {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Noto Sans KR", monospace;
+  font-size: 0.8rem;
+  line-height: 1.9;
+  color: var(--cream-dim);
+  font-variant-numeric: tabular-nums;
+}
+.formula b { color: var(--gold-bright); }
+.formula sup { font-size: 0.68em; }
+.formula pre[data-f] { display: none; }
+.formula pre[data-f="ko"] { display: block; }
+html[lang="en"] .formula pre[data-f="en"],
+html[lang="ja"] .formula pre[data-f="ja"],
+html[lang="zh-Hant-TW"] .formula pre[data-f="zh-TW"] { display: block; }
+html[lang="en"] .formula pre[data-f="ko"],
+html[lang="ja"] .formula pre[data-f="ko"],
+html[lang="zh-Hant-TW"] .formula pre[data-f="ko"] { display: none; }
+
+/* 대만 고정 문구 */
+.rts-fixed {
+  margin-top: 14px;
+  padding: 18px 20px;
+  border: 1px solid rgba(217, 178, 95, 0.42);
+  border-radius: 16px;
+  background: rgba(217, 178, 95, 0.055);
+}
+.rts-fixed .tw { margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.7; color: var(--cream); }
+.rts-trans { margin: 12px 0 0; font-size: 0.85rem; }
+.rts-trans dt { margin-top: 10px; font-weight: 700; color: var(--gold-soft); }
+.rts-trans dd { margin: 2px 0 0; color: var(--cream-dim); line-height: 1.7; }
+.rts-trans dd[lang="ko"] { font-family: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+.rts-trans dd[lang="en"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.rts-trans dd[lang="ja"] { font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, system-ui, sans-serif; }
+.rts-trans dd[lang="zh-Hant"] { font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; }
+
+@media (max-width: 720px) {
+  .rts-jump-list { grid-template-columns: 1fr; }
+  .rts-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rts-summary-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rt { font-size: 0.82rem; }
+  .rt th, .rt td { padding: 9px 11px; }
+  .rt-kv tbody th { width: 38%; min-width: 106px; }
+  .formula pre { font-size: 0.7rem; }
+}
+@media print {
+  .site-header, .site-footer, .lang-switch, .rts-jump { display: none !important; }
+  .rt-scroll { overflow: visible; border: 0; }
+  .rt thead th { position: static; }
+  body { background: #fff; }
+}

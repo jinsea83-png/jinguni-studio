@@ -807,6 +807,9 @@ html[lang="zh"] .hero-en { display: none; }
   padding-top: 20px;
   border-top: 1px solid rgba(217, 178, 95, 0.14);
 }
+.game-rate { margin: 14px 0 0; font-size: 0.82rem; line-height: 1.6; }
+.game-rate a { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; font-variant-numeric: tabular-nums; }
+.game-rate a:hover { color: #fff; }
 .ver {
   display: inline-flex;
   align-items: center;
