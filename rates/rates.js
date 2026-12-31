@@ -1,5 +1,5 @@
 /* ==========================================================================
-   진구니 스튜디오 — 확률 공개 페이지 언어 전환 (KO / EN / JA / ZH-TW)
+   진구니 스튜디오 — 확률 공개 페이지(허브 · 게임별 전용) 언어 전환 (KO / EN / JA / ZH-TW)
    · HTML 은 한국어로 작성되어 있고, 이 사전이 EN / JA / ZH-TW 문구를 덮어쓴다.
    · 사이트 공용 키('jinguni-studio-lang')와 분리된 키를 쓰고, 첫 방문은 브라우저 언어.
    ========================================================================== */
@@ -157,17 +157,65 @@
   "db.card.3": {"ko": "세트 옵션 75%", "en": "Set option 75%", "ja": "セットオプション 75%", "zh-TW": "套裝屬性 75%"},
   "dbg.4": {"ko": "전설", "en": "Legendary", "ja": "レジェンド", "zh-TW": "傳說"},
   "db.card.4": {"ko": "세트 옵션 100%", "en": "Set option 100%", "ja": "セットオプション 100%", "zh-TW": "套裝屬性 100%"},
-  "th.ovr": {"ko": "OVR", "en": "OVR", "ja": "OVR", "zh-TW": "OVR"}
+  "th.ovr": {"ko": "OVR", "en": "OVR", "ja": "OVR", "zh-TW": "OVR"},
+  "nav.jplegal": {"ko": "特定商取引法・資金決済法", "en": "Japan Legal Notices", "ja": "特定商取引法・資金決済法", "zh-TW": "日本法定揭露"},
+  "footer.jplegal": {"ko": "特定商取引法・資金決済法", "en": "Japan Legal Notices", "ja": "特定商取引法・資金決済法", "zh-TW": "日本法定揭露"},
+  "hub.intro": {"ko": "확률형 아이템을 제공하는 게임의 확률표를 게임별 전용 페이지로 공개합니다. 아래에서 게임을 선택해 주세요.", "en": "Draw-rate tables are published on a dedicated page for each game. Choose a game below.", "ja": "確率型アイテムを提供する各タイトルの提供割合表を、タイトル別の専用ページで公開しています。下からゲームをお選びください。", "zh-TW": "提供機率型商品的遊戲，其機率表分別於各遊戲專屬頁面公開。請於下方選擇遊戲。"},
+  "hub.cta": {"ko": "전체 확률표 보기 →", "en": "View full rate tables →", "ja": "提供割合表をすべて見る →", "zh-TW": "查看完整機率表 →"},
+  "hub.back": {"ko": "← 확률 공개 전체 보기", "en": "← All draw rates", "ja": "← 提供割合の一覧へ", "zh-TW": "← 回首頁機率公開總覽"},
+  "hub.other.bb": {"ko": "《스타디움 나이트 카드 베이스볼》 확률표 →", "en": "Stadium Night Card Baseball rates →", "ja": "『スタジアムナイト・カードベースボール』提供割合 →", "zh-TW": "《球場之夜卡牌棒球》機率表 →"},
+  "hub.other.db": {"ko": "《던전 블레이즈》 확률표 →", "en": "Dungeon Blaze rates →", "ja": "『ダンジョンブレイズ』提供割合 →", "zh-TW": "《地下城烈焰》機率表 →"},
+  "hub.tw.h": {"ko": "대만 지역 필수 고지 문구 (두 게임 공통)", "en": "Mandatory notice for Taiwan (both games)", "ja": "台湾地域の義務表示（両タイトル共通）", "zh-TW": "台灣地區必要告知事項（兩款遊戲共通）"},
+  "hub.tw.lead": {"ko": "아래 문구는 언어 설정과 관계없이 항상 표시되는 고정 문구이며, 두 게임 모두에 적용됩니다.", "en": "The sentence below is a fixed notice shown regardless of the language selected, and applies to both games.", "ja": "以下の文言は言語設定にかかわらず常に表示される固定表示で、両タイトルに適用されます。", "zh-TW": "以下文字為不分語言設定固定顯示之告知，適用於兩款遊戲。"},
+  "hub.gn.h": {"ko": "공통 고지", "en": "General notices", "ja": "共通の告知", "zh-TW": "共同告知"},
+  "sn.metaTitle": {"ko": "확률형 아이템 확률 공개 — 스타디움 나이트 카드 베이스볼 | 진구니 스튜디오", "en": "Draw Rates — Stadium Night Card Baseball | Jinguni Studio", "ja": "提供割合 — スタジアムナイト・カードベースボール | ジングニスタジオ", "zh-TW": "機率公開 — 球場之夜卡牌棒球 | Jinguni Studio"},
+  "sn.metaDesc": {"ko": "《스타디움 나이트 카드 베이스볼》 선수 카드 뽑기의 확률형 아이템 확률을 공개합니다. SSR 3% · SR 12% · R 35% · N 50% · 50회 천장 · 10연차 SR 이상 보장 · 선수 144명 개별 확률.", "en": "Published odds for the player card draw in Stadium Night Card Baseball: SSR 3%, SR 12%, R 35%, N 50%, 50-draw pity, 10-pull SR+ guarantee, and individual rates for all 144 players.", "ja": "『スタジアムナイト・カードベースボール』選手カード抽選の提供割合を公開します。SSR 3%・SR 12%・R 35%・N 50%・50回天井・10連SR以上保証・144名の選手別割合。", "zh-TW": "公開《球場之夜卡牌棒球》選手卡抽卡的機率：SSR 3%、SR 12%、R 35%、N 50%，50 抽保底、十連必得 SR 以上，以及 144 名選手個別機率。"},
+  "sn.heroTitle": {"ko": "《스타디움 나이트 카드 베이스볼》 확률 공개", "en": "Stadium Night Card Baseball — Draw Rates", "ja": "『スタジアムナイト・カードベースボール』提供割合", "zh-TW": "《球場之夜卡牌棒球》機率公開"},
+  "db.metaTitle": {"ko": "확률형 아이템 확률 공개 — 던전 블레이즈 | 진구니 스튜디오", "en": "Draw Rates — Dungeon Blaze | Jinguni Studio", "ja": "提供割合 — ダンジョンブレイズ | ジングニスタジオ", "zh-TW": "機率公開 — 地下城烈焰 | Jinguni Studio"},
+  "db.metaDesc": {"ko": "《던전 블레이즈》 장비 뽑기·세트 옵션·강화 확률을 공개합니다. 일반 20% · 고급 35% · 희귀 28% · 영웅 13% · 전설 4% · 30회 천장 · 10회 영웅 이상 보장 · 강화 +1~+10 성공 확률.", "en": "Published odds for Dungeon Blaze: gear draw (Common 20%, Uncommon 35%, Rare 28%, Heroic 13%, Legendary 4%), 30-draw pity, 10-draw Heroic+ guarantee, set-option and enhancement rates.", "ja": "『ダンジョンブレイズ』装備抽選・セットオプション・強化の割合を公開します。ノーマル20%・アンコモン35%・レア28%・ヒーロー13%・レジェンド4%・30回天井・10回ヒーロー以上保証・強化+1〜+10成功率。", "zh-TW": "公開《地下城烈焰》裝備抽卡、套裝與強化機率：一般 20%、精良 35%、稀有 28%、英雄 13%、傳說 4%，30 抽保底、十抽必得英雄以上，以及 +1～+10 強化成功率。"},
+  "db.heroTitle": {"ko": "《던전 블레이즈》 확률 공개", "en": "Dungeon Blaze — Draw Rates", "ja": "『ダンジョンブレイズ』提供割合", "zh-TW": "《地下城烈焰》機率公開"}
   };
   var LANGS = ['ko', 'en', 'ja', 'zh-TW'];
   var KEY = 'jinguni-rates-lang';
   var doc = document;
   var root = doc.documentElement;
 
+  /* ------------------------------------------------------------------------
+     게임별 전용 페이지 (html[data-rates-page]) — 절 번호 재정리 + 페이지별 문구
+     · 데이터(확률 수치·표·계산식)는 수정하지 않고, 절 번호와 안내 문구만 바꾼다.
+     · 허브(/rates/)는 data-rates-page 속성이 없어 원래 문구 그대로 쓴다.
+     ------------------------------------------------------------------------ */
+  var PAGE = root.getAttribute('data-rates-page') || '';
+  var RENUM = {
+    'stadium-night': [
+      [/^4\. /, '3. '],
+      [/^5\. /, '4. ']
+    ],
+    'dungeon-blaze': [
+      [/^3-(\d)\. /, '2-$1. '],
+      [/^3\. /, '2. '],
+      [/^4\. /, '3. '],
+      [/^5\. /, '4. '],
+      [/3-(\d)/g, '2-$1']
+    ]
+  };
+  var OVERRIDE = {"stadium-night": {"s1.v.games": {"ko": "《스타디움 나이트 카드 베이스볼》 (Android)", "en": "Stadium Night Card Baseball (Android)", "ja": "『スタジアムナイト・カードベースボール』（Android）", "zh-TW": "《球場之夜卡牌棒球》（Android）"}, "s1.v.source": {"ko": "게임 서버의 원격 설정(배포판 2, 2026-12-31) — 표의 값은 게임이 실제 추첨에 쓰는 값과 같습니다.", "en": "The game server's remote configuration (revision 2, 2026-12-31) — the tables match the values the game uses for its draws.", "ja": "ゲームサーバーのリモート設定（リビジョン2・2026-12-31）— 表の値はゲームが実際の抽選に用いる値と同じです。", "zh-TW": "遊戲伺服器遠端設定（修訂 2，2026-12-31）— 表列數值與遊戲實際抽獎使用值相同。"}, "s4.h": {"ko": "3. 대만 지역 필수 고지 문구", "en": "3. Mandatory notice for Taiwan", "ja": "3. 台湾地域の義務表示", "zh-TW": "3. 台灣地區必要告知事項"}, "s4.lead": {"ko": "아래 문구는 언어 설정과 관계없이 항상 표시되는 고정 문구이며, 본 게임에 적용됩니다.", "en": "The sentence below is a fixed notice shown regardless of the language selected, and applies to this game.", "ja": "以下の文言は言語設定にかかわらず常に表示される固定表示で、本タイトルに適用されます。", "zh-TW": "以下文字為不分語言設定固定顯示之告知，適用於本遊戲。"}, "s5.log": {"ko": "야구 카드 뽑기의 확률 로그는 서버에 180일 이상 보관합니다. 추첨 1건마다 결과와 그때 적용된 확률표·천장 상태가 기록됩니다.", "en": "Draw logs for the card game are kept on the server for at least 180 days. Every draw is recorded with its result and the applied rate table and pity state.", "ja": "カードゲームの抽選ログはサーバーに180日以上保管します。抽選1件ごとに結果とその時点の提供割合表・天井の状態が記録されます。", "zh-TW": "卡牌遊戲的抽獎紀錄於伺服器保存 180 日以上，每次抽獎皆記錄結果與當時機率表、保底狀態。"}, "s5.source": {"ko": "이 페이지의 값은 게임이 실제 사용하는 값과 일치하도록 관리됩니다. (스타디움 나이트 v1.3.x 서버 기준)", "en": "The values on this page are kept in line with what the game actually uses (Stadium Night server v1.3.x).", "ja": "本ページの値はゲームが実際に用いている値と一致するよう管理しています（スタジアムナイト v1.3.x サーバー基準）。", "zh-TW": "本頁數值與遊戲實際使用值保持一致（以球場之夜 v1.3.x 伺服器為準）。"}}, "dungeon-blaze": {"s1.v.games": {"ko": "《던전 블레이즈》 (Android)", "en": "Dungeon Blaze (Android)", "ja": "『ダンジョンブレイズ』（Android）", "zh-TW": "《地下城烈焰》（Android）"}, "s1.v.source": {"ko": "배포 빌드(v3.0.x) 코드 — 표의 값은 게임이 실제 추첨에 쓰는 값과 같습니다.", "en": "The release build (v3.0.x) constants — the tables match the values the game uses for its draws.", "ja": "配布ビルド（v3.0.x）のコード — 表の値はゲームが実際の抽選に用いる値と同じです。", "zh-TW": "發行版本（v3.0.x）程式碼 — 表列數值與遊戲實際抽獎使用值相同。"}, "s4.h": {"ko": "3. 대만 지역 필수 고지 문구", "en": "3. Mandatory notice for Taiwan", "ja": "3. 台湾地域の義務表示", "zh-TW": "3. 台灣地區必要告知事項"}, "s4.lead": {"ko": "아래 문구는 언어 설정과 관계없이 항상 표시되는 고정 문구이며, 본 게임에 적용됩니다.", "en": "The sentence below is a fixed notice shown regardless of the language selected, and applies to this game.", "ja": "以下の文言は言語設定にかかわらず常に表示される固定表示で、本タイトルに適用されます。", "zh-TW": "以下文字為不分語言設定固定顯示之告知，適用於本遊戲。"}, "s5.log": {"ko": "《던전 블레이즈》는 기기 안에서 뽑기가 실행되어 서버 확률 로그가 없습니다.", "en": "Dungeon Blaze draws run on the device, so there is no server-side rate log.", "ja": "ダンジョンブレイズは端末内で抽選するためサーバーの抽選ログはありません。", "zh-TW": "《地下城烈焰》於裝置內抽獎，無伺服器抽獎紀錄。"}, "s5.source": {"ko": "이 페이지의 값은 게임이 실제 사용하는 값과 일치하도록 관리됩니다. (던전 블레이즈 v3.0.x 빌드 기준)", "en": "The values on this page are kept in line with what the game actually uses (Dungeon Blaze build v3.0.x).", "ja": "本ページの値はゲームが実際に用いている値と一致するよう管理しています（ダンジョンブレイズ v3.0.x ビルド基準）。", "zh-TW": "本頁數值與遊戲實際使用值保持一致（以地下城烈焰 v3.0.x 版本為準）。"}}};
+
+  function renum(val) {
+    var rules = RENUM[PAGE];
+    if (!rules || !val) return val;
+    for (var i = 0; i < rules.length; i++) {
+      if (rules[i][0].test(val)) return val.replace(rules[i][0], rules[i][1]);
+    }
+    return val;
+  }
+
   function t(lang, key) {
+    var o = OVERRIDE[PAGE] && OVERRIDE[PAGE][key];
+    if (o) return o[lang] !== undefined ? o[lang] : o.ko;
     var d = DICT[key];
     if (!d) return undefined;
-    return d[lang] !== undefined ? d[lang] : d.ko;
+    return renum(d[lang] !== undefined ? d[lang] : d.ko);
   }
 
   function detect() {

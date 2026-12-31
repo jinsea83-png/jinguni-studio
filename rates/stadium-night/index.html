@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ko" data-rates-page="stadium-night">
+<head>
+<!--
+  ============================================================================
+  진구니 스튜디오 (Jinguni Studio) — 확률형 아이템 확률 공개 · 게임별 전용 페이지
+  · 공개 URL: https://jinguni.com/rates/stadium-night/  (허브: https://jinguni.com/rates/)
+  · 《스타디움 나이트 카드 베이스볼》 값: 서버 notices_remote_config('npb','gacha_rates') 배포판 2
+      {"SSR":3,"SR":12,"R":35,"N":50,"pity":50,"pool":144,"ten_pull_guarantee":"SR"}
+      선수 144명 = 서버 private.npb_players (= supabase/migrations/0002_npb_players_seed.sql)
+  · 《던전 블레이즈》 값: work/db-3/apk-repo/android/app/src/main/assets/public/index.html
+      GACHA_COST {1:30,10:270} · GACHA_WEIGHTS [20,35,28,13,4] · 30회 천장(전설) · 10회 영웅 이상 보장
+      setChance [0,.12,.45,.75,1] · ENHANCE.rate [100,100,100,90,80,70,60,50,40,30]
+  · 언어: KO / EN / JA / ZH-TW (헤더 탭 · rates.js 사전 · localStorage 'jinguni-rates-lang')
+  · 고객지원: jingunistudio@gmail.com · 시행일 2026-12-31
+  ============================================================================
+-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="sn.metaTitle">《스타디움 나이트 카드 베이스볼》 확률 공개 | 진구니 스튜디오</title>
+  <meta name="description" content="《스타디움 나이트 카드 베이스볼》 선수 카드 뽑기의 확률형 아이템 확률 — SSR 3% · SR 12% · R 35% · N 50% · 50회 천장 · 10연차 SR 이상 보장 · 선수 144명 개별 확률." data-i18n-meta="sn.metaDesc">
+  <meta name="theme-color" content="#070c1c">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jinguni.com/rates/stadium-night/">
+  <meta property="og:url" content="https://jinguni.com/rates/stadium-night/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Jinguni Studio">
+  <meta property="og:title" content="《스타디움 나이트 카드 베이스볼》 확률 공개" data-i18n-meta="sn.metaTitle">
+  <meta property="og:description" content="《스타디움 나이트 카드 베이스볼》 선수 카드 뽑기의 확률형 아이템 확률 — SSR 3% · SR 12% · R 35% · N 50% · 50회 천장 · 10연차 SR 이상 보장 · 선수 144명 개별 확률." data-i18n-meta="sn.metaDesc">
+  <meta property="og:image" content="https://jinguni.com/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="《스타디움 나이트 카드 베이스볼》 확률 공개" data-i18n-meta="sn.metaTitle">
+  <meta name="twitter:description" content="《스타디움 나이트 카드 베이스볼》 선수 카드 뽑기의 확률형 아이템 확률 — SSR 3% · SR 12% · R 35% · N 50% · 50회 천장 · 10연차 SR 이상 보장 · 선수 144명 개별 확률." data-i18n-meta="sn.metaDesc">
+  <meta name="twitter:image" content="https://jinguni.com/assets/og-image.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://jinguni.com/rates/stadium-night/#webpage",
+    "url": "https://jinguni.com/rates/stadium-night/",
+    "name": "확률형 아이템 확률 공개 — 스타디움 나이트 카드 베이스볼",
+    "inLanguage": ["ko", "en", "ja", "zh-Hant"],
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://jinguni.com/#organization",
+      "name": "Jinguni Studio",
+      "url": "https://jinguni.com/"
+    },
+    "about": {
+      "@type": "VideoGame",
+      "@id": "https://jinguni.com/#stadium-night",
+      "name": "스타디움 나이트 카드 베이스볼",
+      "alternateName": "Stadium Night Card Baseball",
+      "operatingSystem": "Android",
+      "applicationCategory": "GameApplication"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <link rel="stylesheet" href="../rates.css">
+</head>
+<body class="rates-page">
+  <a class="skip-link" href="#rates-main" data-i18n="skip">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html" aria-label="진구니 스튜디오 홈">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="rt-gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f8e4ac"/><stop offset=".52" stop-color="#d9b25f"/><stop offset="1" stop-color="#9c7228"/>
+            </linearGradient>
+            <radialGradient id="rt-navy" cx=".5" cy=".35" r=".8">
+              <stop offset="0" stop-color="#16244c"/><stop offset="1" stop-color="#070c1c"/>
+            </radialGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="url(#rt-navy)"/>
+          <rect x="2.5" y="2.5" width="59" height="59" rx="12" fill="none" stroke="url(#rt-gold)" stroke-width="2"/>
+          <path d="M32 11 C34.2 25 39 29.8 53 32 C39 34.2 34.2 39 32 53 C29.8 39 25 34.2 11 32 C25 29.8 29.8 25 32 11 Z" fill="url(#rt-gold)"/>
+          <circle cx="32" cy="32" r="3.2" fill="#0a1124"/>
+          <circle cx="32" cy="32" r="1.4" fill="#f8e4ac"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-ko">진구니 스튜디오</span>
+          <span class="brand-en">JINGUNI STUDIO</span>
+        </span>
+      </a>
+      <div class="nav-wrap">
+        <nav aria-label="문서 메뉴">
+          <ul class="nav-links nav-links--plain">
+            <li><a href="../../index.html" data-i18n="nav.home">홈</a></li>
+            <li><a href="../../index.html#games" data-i18n="nav.game">게임 소개</a></li>
+            <li><a href="../../terms.html" data-i18n="nav.terms">이용약관</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="언어 선택" data-i18n-aria="lang.group">
+          <button type="button" data-lang-btn="ko" aria-pressed="true" lang="ko">KO</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+          <button type="button" data-lang-btn="ja" aria-pressed="false" lang="ja">JA</button>
+          <button type="button" data-lang-btn="zh-TW" aria-pressed="false" lang="zh-Hant">繁中</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container">
+      <p class="eyebrow"><span data-i18n="hero.eyebrow">RATES</span></p>
+      <h1 data-i18n="sn.heroTitle">《스타디움 나이트 카드 베이스볼》 확률 공개</h1>
+      <p class="doc-en">STADIUM NIGHT · DRAW RATES</p>
+      <ul class="doc-meta">
+        <li data-i18n="hero.m1">시행일 2026-12-31</li>
+        <li data-i18n="jump.bb.sub">선수 카드 뽑기 — SSR 3.0000% · 50회 천장 · 10연차 SR 이상 보장</li>
+        <li data-i18n="hero.m3">진구니 스튜디오 · Jinguni Studio</li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="doc-body" id="rates-main">
+    <div class="container rts-main">
+      <nav class="rts-crumb" aria-label="확률 공개">
+        <a class="rts-back" href="../" data-i18n="hub.back">← 확률 공개 전체 보기</a>
+        <a class="rts-other" href="../dungeon-blaze/" data-i18n="hub.other.db">다른 게임 확률표 →</a>
+      </nav>
+
+      <section class="policy-sec" id="s1">
+        <h2 data-i18n="s1.h">1. 적용 게임과 공통 안내</h2>
+        <div class="rt-scroll"><table class="rt rt-kv">
+          <tbody>
+            <tr><th data-i18n="s1.k.operator">운영</th><td data-i18n="s1.v.operator">진구니 스튜디오</td></tr>
+            <tr><th data-i18n="s1.k.games">적용 게임</th><td data-i18n="s1.v.games">두 게임</td></tr>
+            <tr><th data-i18n="s1.k.effective">시행일</th><td data-i18n="s1.v.effective">2026-12-31</td></tr>
+            <tr><th data-i18n="s1.k.contact">문의</th><td><a class="js-email" href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></td></tr>
+            <tr><th data-i18n="s1.k.source">값의 출처</th><td data-i18n="s1.v.source">서버 원격 설정 · 배포 빌드 코드</td></tr>
+            <tr><th data-i18n="s1.k.change">변경 안내</th><td data-i18n="s1.v.change">변경 전·후 값을 미리 안내합니다.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section class="policy-sec rts-game" id="baseball">
+        <h2 data-i18n="s2.h">2. 《스타디움 나이트 카드 베이스볼》 — 선수 카드 뽑기</h2>
+        <ul class="rts-summary">
+          <li class="grade-card gc-ssr"><span class="gc-name">SSR</span><b>3.0000%</b><span class="gc-sub">10 · 0.3000%</span></li><li class="grade-card gc-sr"><span class="gc-name">SR</span><b>12.0000%</b><span class="gc-sub">50 · 0.2400%</span></li><li class="grade-card gc-r"><span class="gc-name">R</span><b>35.0000%</b><span class="gc-sub">55 · 0.6364%</span></li><li class="grade-card gc-n"><span class="gc-name">N</span><b>50.0000%</b><span class="gc-sub">29 · 1.7241%</span></li>
+        </ul>
+
+        <h3 class="rts-sub" id="s2-1" data-i18n="s2-1.h">2-1. 게임 및 아이템 정보</h3>
+        <div class="rt-scroll"><table class="rt rt-kv">
+          <tbody>
+            <tr><th data-i18n="bb.k.item">확률형 아이템</th><td data-i18n="bb.v.item">선수 카드 뽑기</td></tr>
+            <tr><th data-i18n="bb.k.currency">사용 재화</th><td data-i18n="bb.v.currency">보석</td></tr>
+            <tr><th data-i18n="bb.k.pool">카드 풀</th><td data-i18n="bb.v.pool">144명</td></tr>
+            <tr><th data-i18n="bb.k.method">추첨 방식</th><td data-i18n="bb.v.method">서버가 등급을 먼저 추첨합니다.</td></tr>
+            <tr><th data-i18n="bb.k.log">확률 로그</th><td data-i18n="bb.v.log">180일 이상 보관</td></tr>
+          </tbody>
+        </table></div>
+
+        <h3 class="rts-sub" id="s2-2" data-i18n="s2-2.h">2-2. 등급별 확률 (1회 추첨 기준)</h3>
+        <div class="rt-scroll"><table class="rt">
+          <thead><tr>
+            <th data-i18n="th.grade">등급</th>
+            <th class="num" data-i18n="th.pct">확률</th>
+            <th class="num" data-i18n="th.n">해당 등급 선수 수</th>
+            <th class="num" data-i18n="th.unit">선수 1장당 확률</th>
+          </tr></thead>
+          <tbody>
+<tr><td><span class="badge g-ssr">SSR</span></td><td class="num">3.0000%</td><td class="num">10</td><td class="num">0.3000%</td></tr>
+<tr><td><span class="badge g-sr">SR</span></td><td class="num">12.0000%</td><td class="num">50</td><td class="num">0.2400%</td></tr>
+<tr><td><span class="badge g-r">R</span></td><td class="num">35.0000%</td><td class="num">55</td><td class="num">0.6364%</td></tr>
+<tr><td><span class="badge g-n">N</span></td><td class="num">50.0000%</td><td class="num">29</td><td class="num">1.7241%</td></tr>
+          </tbody>
+          <tfoot><tr><td data-i18n="th.total">합계</td><td class="num">100.0000%</td><td class="num">144</td><td class="num">—</td></tr></tfoot>
+        </table></div>
+        <p class="rts-note" data-i18n="bb.s2.note">위 값은 1회 추첨에 적용되는 기본 확률입니다.</p>
+
+        <h3 class="rts-sub" id="s2-3" data-i18n="s2-3.h">2-3. 선수 144명 개별 확률</h3>
+        <p class="rts-note" data-i18n="s2-3.lead">같은 등급 안에서는 모든 선수가 같은 확률로 추첨됩니다.</p>
+<div class="rts-table-wrap">
+<h3 class="rts-sub"><span class="badge g-ssr">SSR</span> <span data-i18n="bb.n.SSR">10명</span> <span class="rts-sub-pct">3.0000% · 10 × 0.3000%</span></h3>
+<div class="rt-scroll"><table class="rt rt-players"><thead><tr><th data-i18n="th.name">선수</th><th data-i18n="th.team">구단</th><th data-i18n="th.pos">포지션</th><th class="num" data-i18n="th.ovr">OVR</th><th class="num" data-i18n="th.pct">확률</th></tr></thead><tbody>
+<tr><td>사토 히카루</td><td>시라호시 코메츠</td><td class="pos">P</td><td class="num">92</td><td class="num">0.3000%</td></tr>
+<tr><td>사카이 다쿠마</td><td>아사히나 스트라이커스</td><td class="pos">RF</td><td class="num">90</td><td class="num">0.3000%</td></tr>
+<tr><td>야마시타 마사토</td><td>아사히나 스트라이커스</td><td class="pos">3B</td><td class="num">90</td><td class="num">0.3000%</td></tr>
+<tr><td>니시무라 렌</td><td>유우나미 타이푼스</td><td class="pos">LF</td><td class="num">92</td><td class="num">0.3000%</td></tr>
+<tr><td>나가이 유헤이</td><td>유우나미 타이푼스</td><td class="pos">P</td><td class="num">90</td><td class="num">0.3000%</td></tr>
+<tr><td>히라노 유토</td><td>유우나미 타이푼스</td><td class="pos">DH</td><td class="num">90</td><td class="num">0.3000%</td></tr>
+<tr><td>다케다 아키토</td><td>츠키시로 캡틴스</td><td class="pos">2B</td><td class="num">90</td><td class="num">0.3000%</td></tr>
+<tr><td>야마시타 가이토</td><td>하루세 윙스</td><td class="pos">3B</td><td class="num">93</td><td class="num">0.3000%</td></tr>
+<tr><td>나카무라 리쿠</td><td>호시미야 피닉스</td><td class="pos">1B</td><td class="num">91</td><td class="num">0.3000%</td></tr>
+<tr><td>다카하시 하루토</td><td>호시미야 피닉스</td><td class="pos">P</td><td class="num">90</td><td class="num">0.3000%</td></tr>
+</tbody></table></div></div>
+<div class="rts-table-wrap">
+<h3 class="rts-sub"><span class="badge g-sr">SR</span> <span data-i18n="bb.n.SR">50명</span> <span class="rts-sub-pct">12.0000% · 50 × 0.2400%</span></h3>
+<div class="rt-scroll"><table class="rt rt-players"><thead><tr><th data-i18n="th.name">선수</th><th data-i18n="th.team">구단</th><th data-i18n="th.pos">포지션</th><th class="num" data-i18n="th.ovr">OVR</th><th class="num" data-i18n="th.pct">확률</th></tr></thead><tbody>
+<tr><td>고토 쇼타</td><td>린도 트라이던츠</td><td class="pos">P</td><td class="num">89</td><td class="num">0.2400%</td></tr>
+<tr><td>나가이 고타</td><td>린도 트라이던츠</td><td class="pos">P</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>미즈노 마사토</td><td>린도 트라이던츠</td><td class="pos">RF</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>우치다 준페이</td><td>린도 트라이던츠</td><td class="pos">3B</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>니시무라 게이타</td><td>린도 트라이던츠</td><td class="pos">LF</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>다카다 리쿠</td><td>소라노 글라이더스</td><td class="pos">P</td><td class="num">89</td><td class="num">0.2400%</td></tr>
+<tr><td>시마다 다이스케</td><td>소라노 글라이더스</td><td class="pos">DH</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>모리타 준페이</td><td>소라노 글라이더스</td><td class="pos">RF</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>이시카와 카이토</td><td>소라노 글라이더스</td><td class="pos">P</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>구리하라 쇼타</td><td>소라노 글라이더스</td><td class="pos">1B</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>기무라 고키</td><td>시라호시 코메츠</td><td class="pos">DH</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>나카무라 마사야</td><td>시라호시 코메츠</td><td class="pos">1B</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>다카하시 쓰바사</td><td>시라호시 코메츠</td><td class="pos">P</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>하야시 하야토</td><td>아사히나 스트라이커스</td><td class="pos">P</td><td class="num">89</td><td class="num">0.2400%</td></tr>
+<tr><td>후지타 고헤이</td><td>아사히나 스트라이커스</td><td class="pos">CF</td><td class="num">89</td><td class="num">0.2400%</td></tr>
+<tr><td>시미즈 겐토</td><td>아사히나 스트라이커스</td><td class="pos">P</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>이케다 게이타</td><td>아사히나 스트라이커스</td><td class="pos">1B</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>하시모토 가즈키</td><td>아사히나 스트라이커스</td><td class="pos">2B</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>사토 게이타</td><td>아오세 볼텍스</td><td class="pos">P</td><td class="num">89</td><td class="num">0.2400%</td></tr>
+<tr><td>다카하시 가즈키</td><td>아오세 볼텍스</td><td class="pos">P</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>나카무라 유스케</td><td>아오세 볼텍스</td><td class="pos">1B</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>야마구치 신고</td><td>아오세 볼텍스</td><td class="pos">LF</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>미즈노 소타</td><td>유우나미 타이푼스</td><td class="pos">RF</td><td class="num">89</td><td class="num">0.2400%</td></tr>
+<tr><td>고토 신페이</td><td>유우나미 타이푼스</td><td class="pos">P</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>후쿠다 하루토</td><td>유우나미 타이푼스</td><td class="pos">CF</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>하세가와 다이치</td><td>유우나미 타이푼스</td><td class="pos">P</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>마쓰다 미나토</td><td>유우나미 타이푼스</td><td class="pos">1B</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>우치다 료헤이</td><td>유우나미 타이푼스</td><td class="pos">3B</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>기타무라 쇼마</td><td>유우나미 타이푼스</td><td class="pos">SS</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>고토 신고</td><td>츠키시로 캡틴스</td><td class="pos">P</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>마쓰다 히로토</td><td>츠키시로 캡틴스</td><td class="pos">1B</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>하세가와 준야</td><td>츠키시로 캡틴스</td><td class="pos">P</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>우치다 켄타</td><td>츠키시로 캡틴스</td><td class="pos">3B</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>이케다 렌</td><td>카구야 아웃로스</td><td class="pos">1B</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>하야시 미나토</td><td>카구야 아웃로스</td><td class="pos">P</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>시미즈 하루키</td><td>카구야 아웃로스</td><td class="pos">P</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>다카다 마사야</td><td>카자네 랩터스</td><td class="pos">P</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>이시카와 다쓰야</td><td>카자네 랩터스</td><td class="pos">P</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>세키 아쓰시</td><td>카자네 랩터스</td><td class="pos">C</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>사쿠라이 다이치</td><td>카자네 랩터스</td><td class="pos">3B</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>하시모토 쓰바사</td><td>하루세 윙스</td><td class="pos">2B</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>나카지마 마사야</td><td>하루세 윙스</td><td class="pos">LF</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>하야시 히로토</td><td>하루세 윙스</td><td class="pos">P</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>이케다 히카루</td><td>하루세 윙스</td><td class="pos">1B</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>사토 렌</td><td>호시미야 피닉스</td><td class="pos">P</td><td class="num">88</td><td class="num">0.2400%</td></tr>
+<tr><td>가토 잇세이</td><td>호시미야 피닉스</td><td class="pos">3B</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>와타나베 소타</td><td>호시미야 피닉스</td><td class="pos">P</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+<tr><td>다카다 유스케</td><td>호타루 메테오스</td><td class="pos">P</td><td class="num">89</td><td class="num">0.2400%</td></tr>
+<tr><td>이시카와 고헤이</td><td>호타루 메테오스</td><td class="pos">P</td><td class="num">87</td><td class="num">0.2400%</td></tr>
+<tr><td>후지모토 세이야</td><td>호타루 메테오스</td><td class="pos">SS</td><td class="num">86</td><td class="num">0.2400%</td></tr>
+</tbody></table></div></div>
+<div class="rts-table-wrap">
+<h3 class="rts-sub"><span class="badge g-r">R</span> <span data-i18n="bb.n.R">55명</span> <span class="rts-sub-pct">35.0000% · 55 × 0.6364%</span></h3>
+<div class="rt-scroll"><table class="rt rt-players"><thead><tr><th data-i18n="th.name">선수</th><th data-i18n="th.team">구단</th><th data-i18n="th.pos">포지션</th><th class="num" data-i18n="th.ovr">OVR</th><th class="num" data-i18n="th.pct">확률</th></tr></thead><tbody>
+<tr><td>히라노 나오야</td><td>린도 트라이던츠</td><td class="pos">DH</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>하세가와 료타</td><td>린도 트라이던츠</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>오노 유마</td><td>린도 트라이던츠</td><td class="pos">C</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>마쓰다 하야토</td><td>린도 트라이던츠</td><td class="pos">1B</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>기타무라 다이스케</td><td>린도 트라이던츠</td><td class="pos">SS</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>다케다 겐토</td><td>린도 트라이던츠</td><td class="pos">2B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>후쿠다 가즈키</td><td>린도 트라이던츠</td><td class="pos">CF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>오카자키 잇세이</td><td>소라노 글라이더스</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>사쿠라이 료타</td><td>소라노 글라이더스</td><td class="pos">3B</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>구보타 고타</td><td>소라노 글라이더스</td><td class="pos">2B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>오구라 하야토</td><td>소라노 글라이더스</td><td class="pos">LF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>다카노 겐토</td><td>소라노 글라이더스</td><td class="pos">CF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>이노우에 다이치</td><td>시라호시 코메츠</td><td class="pos">RF</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>와타나베 가이토</td><td>시라호시 코메츠</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>야마구치 신페이</td><td>시라호시 코메츠</td><td class="pos">LF</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>이토 유이토</td><td>시라호시 코메츠</td><td class="pos">C</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>고바야시 다쓰야</td><td>시라호시 코메츠</td><td class="pos">2B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>가토 게이스케</td><td>시라호시 코메츠</td><td class="pos">3B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>야마자키 준페이</td><td>아사히나 스트라이커스</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>이시이 나오야</td><td>아사히나 스트라이커스</td><td class="pos">SS</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>나카지마 유스케</td><td>아사히나 스트라이커스</td><td class="pos">LF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>와타나베 마사토</td><td>아오세 볼텍스</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>가토 다쿠마</td><td>아오세 볼텍스</td><td class="pos">3B</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>기무라 세이야</td><td>아오세 볼텍스</td><td class="pos">DH</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>이토 나오야</td><td>아오세 볼텍스</td><td class="pos">C</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>마쓰모토 도모야</td><td>아오세 볼텍스</td><td class="pos">CF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>오노 고키</td><td>유우나미 타이푼스</td><td class="pos">C</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>다케다 하루키</td><td>유우나미 타이푼스</td><td class="pos">2B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>나가이 도모야</td><td>츠키시로 캡틴스</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>미즈노 가이토</td><td>츠키시로 캡틴스</td><td class="pos">RF</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>오노 세이야</td><td>츠키시로 캡틴스</td><td class="pos">C</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>후쿠다 쓰바사</td><td>츠키시로 캡틴스</td><td class="pos">CF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>사카이 잇세이</td><td>카구야 아웃로스</td><td class="pos">RF</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>야마자키 료헤이</td><td>카구야 아웃로스</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>야마시타 소타</td><td>카구야 아웃로스</td><td class="pos">3B</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>오카다 다이키</td><td>카구야 아웃로스</td><td class="pos">DH</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>하시모토 하루토</td><td>카구야 아웃로스</td><td class="pos">2B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>이시이 유토</td><td>카구야 아웃로스</td><td class="pos">SS</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>나카지마 리쿠</td><td>카구야 아웃로스</td><td class="pos">LF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>오카자키 게이스케</td><td>카자네 랩터스</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>오구라 미나토</td><td>카자네 랩터스</td><td class="pos">LF</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>모리타 료헤이</td><td>카자네 랩터스</td><td class="pos">RF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>구리하라 신페이</td><td>카자네 랩터스</td><td class="pos">1B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>구보타 유헤이</td><td>카자네 랩터스</td><td class="pos">2B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>시미즈 아키토</td><td>하루세 윙스</td><td class="pos">P</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>이시이 유이토</td><td>하루세 윙스</td><td class="pos">SS</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>모리 유타</td><td>하루세 윙스</td><td class="pos">C</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>후지타 다쓰야</td><td>하루세 윙스</td><td class="pos">CF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>야마구치 쇼타</td><td>호시미야 피닉스</td><td class="pos">LF</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>기무라 유마</td><td>호시미야 피닉스</td><td class="pos">DH</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>고바야시 카이토</td><td>호시미야 피닉스</td><td class="pos">2B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>시마다 유타</td><td>호타루 메테오스</td><td class="pos">DH</td><td class="num">85</td><td class="num">0.6364%</td></tr>
+<tr><td>오카자키 다쿠마</td><td>호타루 메테오스</td><td class="pos">P</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>사쿠라이 준야</td><td>호타루 메테오스</td><td class="pos">3B</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+<tr><td>오구라 히로토</td><td>호타루 메테오스</td><td class="pos">LF</td><td class="num">84</td><td class="num">0.6364%</td></tr>
+</tbody></table></div></div>
+<div class="rts-table-wrap">
+<h3 class="rts-sub"><span class="badge g-n">N</span> <span data-i18n="bb.n.N">29명</span> <span class="rts-sub-pct">50.0000% · 29 × 1.7241%</span></h3>
+<div class="rt-scroll"><table class="rt rt-players"><thead><tr><th data-i18n="th.name">선수</th><th data-i18n="th.team">구단</th><th data-i18n="th.pos">포지션</th><th class="num" data-i18n="th.ovr">OVR</th><th class="num" data-i18n="th.pct">확률</th></tr></thead><tbody>
+<tr><td>세키 다이키</td><td>소라노 글라이더스</td><td class="pos">C</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>후지모토 유마</td><td>소라노 글라이더스</td><td class="pos">SS</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>야마다 아쓰시</td><td>시라호시 코메츠</td><td class="pos">SS</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>마쓰모토 유헤이</td><td>시라호시 코메츠</td><td class="pos">CF</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>모리 다이스케</td><td>아사히나 스트라이커스</td><td class="pos">C</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>오카다 료스케</td><td>아사히나 스트라이커스</td><td class="pos">DH</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>이노우에 준야</td><td>아오세 볼텍스</td><td class="pos">RF</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>고바야시 고헤이</td><td>아오세 볼텍스</td><td class="pos">2B</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>야마다 료스케</td><td>아오세 볼텍스</td><td class="pos">SS</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>니시무라 히카루</td><td>츠키시로 캡틴스</td><td class="pos">LF</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>기타무라 유타</td><td>츠키시로 캡틴스</td><td class="pos">SS</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>히라노 유이토</td><td>츠키시로 캡틴스</td><td class="pos">DH</td><td class="num">81</td><td class="num">1.7241%</td></tr>
+<tr><td>모리 쇼마</td><td>카구야 아웃로스</td><td class="pos">C</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>후지타 카이토</td><td>카구야 아웃로스</td><td class="pos">CF</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>다카노 하루키</td><td>카자네 랩터스</td><td class="pos">CF</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>시마다 쇼마</td><td>카자네 랩터스</td><td class="pos">DH</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>후지모토 고키</td><td>카자네 랩터스</td><td class="pos">SS</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>사카이 게이스케</td><td>하루세 윙스</td><td class="pos">RF</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>야마자키 켄타</td><td>하루세 윙스</td><td class="pos">P</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>오카다 아쓰시</td><td>하루세 윙스</td><td class="pos">DH</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>이노우에 료타</td><td>호시미야 피닉스</td><td class="pos">RF</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>야마다 다이키</td><td>호시미야 피닉스</td><td class="pos">SS</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>이토 유토</td><td>호시미야 피닉스</td><td class="pos">C</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>마쓰모토 고타</td><td>호시미야 피닉스</td><td class="pos">CF</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>구리하라 신고</td><td>호타루 메테오스</td><td class="pos">1B</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>구보타 도모야</td><td>호타루 메테오스</td><td class="pos">2B</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>다카노 아키토</td><td>호타루 메테오스</td><td class="pos">CF</td><td class="num">83</td><td class="num">1.7241%</td></tr>
+<tr><td>모리타 켄타</td><td>호타루 메테오스</td><td class="pos">RF</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+<tr><td>세키 료스케</td><td>호타루 메테오스</td><td class="pos">C</td><td class="num">82</td><td class="num">1.7241%</td></tr>
+</tbody></table></div></div>
+
+        <h3 class="rts-sub" id="s2-4" data-i18n="s2-4.h">2-4. 특수 규칙 — 천장과 10연차 보장</h3>
+        <h4 class="rts-sub4" data-i18n="bb.pity.h">50회 천장 (SSR 확정)</h4>
+        <ul class="rts-list">
+          <li data-i18n="bb.pity.1">50번째 추첨은 SSR로 확정됩니다.</li>
+          <li data-i18n="bb.pity.2">SSR 획득 시 누적 횟수 0으로 초기화.</li>
+          <li data-i18n="bb.pity.3">10연차도 1장 단위로 계산됩니다.</li>
+          <li data-i18n="bb.pity.4">1회·10연차 동일 규칙.</li>
+          <li data-i18n="bb.pity.5">확률표는 천장과 별개로 매 추첨에 적용됩니다.</li>
+        </ul>
+        <h4 class="rts-sub4" data-i18n="bb.ten.h">10연차 SR 이상 1장 보장</h4>
+        <ul class="rts-list">
+          <li data-i18n="bb.ten.1">첫 9장에 SR 이상이 없으면 10번째가 SR 이상.</li>
+          <li data-i18n="bb.ten.2">10번째가 SSR이면 그대로 SSR.</li>
+        </ul>
+        <h4 class="rts-sub4" data-i18n="bb.cond.h">확정 슬롯(10번째 카드)의 조건부 확률 계산식</h4>
+        <p class="rts-note" data-i18n="bb.cond.lead">기본 확률 기준의 계산입니다.</p>
+        <div class="formula">
+          <pre data-f="ko" lang="ko">P(앞 9장에 SR 이상 0장) = (1 − 0.03 − 0.12)<sup>9</sup> = 0.85<sup>9</sup> = <b>23.1617%</b>
+
+10번째 카드
+  SSR = 0.03                                              = <b>3.0000%</b>
+  SR  = 0.231617 × 0.97 + (1 − 0.231617) × 0.12           = <b>31.6874%</b>
+  R   = (1 − 0.231617) × 0.35                             = <b>26.8934%</b>
+  N   = (1 − 0.231617) × 0.50                             = <b>38.4192%</b>
+  합계                                                    = <b>100.0000%</b>
+
+1~9번째 카드 = SSR 3.0000% · SR 12.0000% · R 35.0000% · N 50.0000%</pre>
+          <pre data-f="en" lang="en">P(no SR+ in the first 9) = (1 − 0.03 − 0.12)<sup>9</sup> = 0.85<sup>9</sup> = <b>23.1617%</b>
+
+10th card
+  SSR = 0.03                                              = <b>3.0000%</b>
+  SR  = 0.231617 × 0.97 + (1 − 0.231617) × 0.12           = <b>31.6874%</b>
+  R   = (1 − 0.231617) × 0.35                             = <b>26.8934%</b>
+  N   = (1 − 0.231617) × 0.50                             = <b>38.4192%</b>
+  total                                                   = <b>100.0000%</b>
+
+Cards 1–9 = SSR 3.0000% · SR 12.0000% · R 35.0000% · N 50.0000%</pre>
+          <pre data-f="ja" lang="ja">P(最初の9枚にSR以上0枚) = (1 − 0.03 − 0.12)<sup>9</sup> = 0.85<sup>9</sup> = <b>23.1617%</b>
+
+10枚目
+  SSR = 0.03                                              = <b>3.0000%</b>
+  SR  = 0.231617 × 0.97 + (1 − 0.231617) × 0.12           = <b>31.6874%</b>
+  R   = (1 − 0.231617) × 0.35                             = <b>26.8934%</b>
+  N   = (1 − 0.231617) × 0.50                             = <b>38.4192%</b>
+  合計                                                    = <b>100.0000%</b>
+
+1〜9枚目 = SSR 3.0000% · SR 12.0000% · R 35.0000% · N 50.0000%</pre>
+          <pre data-f="zh-TW" lang="zh-Hant">P(前 9 張沒有 SR 以上) = (1 − 0.03 − 0.12)<sup>9</sup> = 0.85<sup>9</sup> = <b>23.1617%</b>
+
+第 10 張
+  SSR = 0.03                                              = <b>3.0000%</b>
+  SR  = 0.231617 × 0.97 + (1 − 0.231617) × 0.12           = <b>31.6874%</b>
+  R   = (1 − 0.231617) × 0.35                             = <b>26.8934%</b>
+  N   = (1 − 0.231617) × 0.50                             = <b>38.4192%</b>
+  合計                                                    = <b>100.0000%</b>
+
+第 1～9 張 = SSR 3.0000% · SR 12.0000% · R 35.0000% · N 50.0000%</pre>
+        </div>
+        <p class="rts-note" data-i18n="bb.cond.note">천장이 걸린 추첨은 SSR로 확정됩니다.</p>
+
+        <h3 class="rts-sub" id="s2-5" data-i18n="s2-5.h">2-5. 참고 — 천장·보장을 반영한 장기 실효 확률</h3>
+        <p class="rts-note" data-i18n="bb.eff.lead">공시 확률은 기본 확률입니다.</p>
+        <div class="rt-scroll"><table class="rt">
+          <thead><tr><th data-i18n="th.kind">구분</th><th class="num">SSR</th><th class="num">SR</th><th class="num">R</th><th class="num">N</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="bb.eff.r1">1회 뽑기 (천장만 반영)</td><td class="num">3.8366%</td><td class="num">11.8965%</td><td class="num">34.6981%</td><td class="num">49.5687%</td></tr>
+            <tr><td data-i18n="bb.eff.r2">10연차 1장당 평균</td><td class="num">3.8366%</td><td class="num">13.6697%</td><td class="num">33.9680%</td><td class="num">48.5257%</td></tr>
+          </tbody>
+        </table></div>
+        <p class="rts-note" data-i18n="bb.eff.note">SSR 실효 확률 = 3.8366%.</p>
+      </section>
+
+      <section class="policy-sec" id="s4">
+        <h2 data-i18n="s4.h">4. 대만 지역 필수 고지 문구 (두 게임 공통)</h2>
+        <p class="rts-note" data-i18n="s4.lead">아래 문구는 언어 설정과 관계없이 항상 표시되는 고정 문구입니다.</p>
+        <div class="rts-fixed">
+          <p class="tw">此為機會中獎商品，消費者購買或參與活動不代表即可獲得特定商品。</p>
+          <dl class="rts-trans">
+            <dt data-i18n="lbl.ko">한국어</dt><dd lang="ko">이 상품은 확률형 상품으로, 소비자가 구매하거나 활동에 참여하더라도 특정 상품을 반드시 획득하는 것을 의미하지 않습니다.</dd>
+            <dt data-i18n="lbl.en">영어</dt><dd lang="en">This is a chance-based product. Purchasing it or taking part in the event does not mean the consumer will obtain any particular item.</dd>
+            <dt data-i18n="lbl.ja">일본어</dt><dd lang="ja">これは確率型商品です。購入またはイベントへの参加は、特定の商品を必ず獲得できることを意味するものではありません。</dd>
+            <dt data-i18n="lbl.tw">번체 중국어 (대만)</dt><dd lang="zh-Hant">此為機會中獎商品，消費者購買或參與活動不代表即可獲得特定商品。</dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="policy-sec" id="s5">
+        <h2 data-i18n="s5.h">5. 공통 고지</h2>
+        <ul class="rts-list">
+          <li data-i18n="s5.operator">운영: 진구니 스튜디오 (Jinguni Studio)</li>
+          <li data-i18n="s5.effective">시행일: 2026-12-31</li>
+          <li><span data-i18n="s5.contact">문의: jingunistudio@gmail.com</span> — <a class="js-email" href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></li>
+          <li data-i18n="s5.log">확률 로그 안내</li>
+          <li data-i18n="s5.change">변경 안내</li>
+          <li data-i18n="s5.source">페이지 값 관리 기준</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="../../index.html" aria-label="진구니 스튜디오 홈">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="rf-gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f8e4ac"/><stop offset=".52" stop-color="#d9b25f"/><stop offset="1" stop-color="#9c7228"/>
+            </linearGradient>
+            <radialGradient id="rf-navy" cx=".5" cy=".35" r=".8">
+              <stop offset="0" stop-color="#16244c"/><stop offset="1" stop-color="#070c1c"/>
+            </radialGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="url(#rf-navy)"/>
+          <rect x="2.5" y="2.5" width="59" height="59" rx="12" fill="none" stroke="url(#rf-gold)" stroke-width="2"/>
+          <path d="M32 11 C34.2 25 39 29.8 53 32 C39 34.2 34.2 39 32 53 C29.8 39 25 34.2 11 32 C25 29.8 29.8 25 32 11 Z" fill="url(#rf-gold)"/>
+          <circle cx="32" cy="32" r="3.2" fill="#0a1124"/>
+          <circle cx="32" cy="32" r="1.4" fill="#f8e4ac"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-ko">진구니 스튜디오</span>
+          <span class="brand-en">JINGUNI STUDIO</span>
+        </span>
+      </a>
+      <p class="footer-tag" data-i18n="footer.tag">손끝에서 오래 남는 이야기를 만듭니다.</p>
+      <ul class="footer-links">
+        <li><a href="../../index.html" data-i18n="nav.home">홈</a></li>
+        <li><a href="../" data-i18n="nav.rates">확률 공개</a></li>
+        <li><a href="../../jp-legal.html" data-i18n="footer.jplegal">特定商取引法・資金決済法</a></li>
+        <li><a href="../../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a></li>
+        <li><a href="../../terms.html" data-i18n="nav.terms">이용약관</a></li>
+        <li><a class="js-email footer-email" href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></li>
+      </ul>
+      <p class="copyright">© 2026 Jinguni Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../rates.js" defer></script>
+</body>
+</html>

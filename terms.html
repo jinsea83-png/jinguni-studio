@@ -3,16 +3,17 @@
 <head>
 <!--
   ============================================================================
-  진구니 스튜디오 (Jinguni Studio) — 이용약관 (KO/EN/JA/ZH)
-  · 고객지원 이메일(확정): jingunistudio@gmail.com — site.js SUPPORT_EMAIL 상수 + 본문 문자열
-  · 시행일: 2026-12-30
-  · 언어 전환: 헤더 KO / EN / JA / ZH 버튼 → html[lang] 에 맞는 .lang-block 만 표시
+  진구니 스튜디오 (Jinguni Studio) — 이용약관 v2
+  · KO / EN / JA / ZH-TW 4개 언어 탭 · 제1조~제19조 + 국가별 별첨 (KR·JP·US·TW·HK·SG)
+  · 시행일: [시행일 입력] · 고객지원: jingunistudio@gmail.com
+  · 법무 검토 전 초안 — 사업자등록 후 [사업자등록 후 입력] 자리표시자를 치환합니다.
+  · 언어 전환: 헤더 KO / EN / JA / 繁中 버튼 → html[lang] 에 맞는 .lang-block 만 표시
   ============================================================================
 -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="terms.metaTitle">이용약관 — 진구니 스튜디오</title>
-  <meta name="description" content="진구니 스튜디오 Android 게임 이용약관 — 한국어·English·日本語·中文." data-i18n-meta="terms.metaDesc">
+  <title data-t="meta.title">이용약관 — 진구니 스튜디오</title>
+  <meta name="description" content="진구니 스튜디오 모바일 게임 이용약관 — 한국어·English·日本語·繁體中文 (KR·JP·US·TW·HK·SG)." data-t-meta="meta.desc">
   <meta name="theme-color" content="#070c1c">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="index, follow">
@@ -21,15 +22,15 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
-<body>
-  <a class="skip-link" href="#doc" data-i18n="doc.skip">본문으로 바로가기</a>
+<body class="terms-page">
+  <a class="skip-link" href="#doc" data-t="skip">본문으로 바로가기</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="진구니 스튜디오 홈" data-i18n-aria="brand.home">
+      <a class="brand" href="index.html" aria-label="진구니 스튜디오 홈" data-t-aria="brand.home">
         <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="tg-gold" x1="0" y1="0" x2="1" y2="1">
@@ -51,17 +52,18 @@
         </span>
       </a>
       <div class="nav-wrap">
-        <nav aria-label="문서 메뉴" data-i18n-aria="doc.nav.label">
+        <nav aria-label="문서 메뉴" data-t-aria="nav.label">
           <ul class="nav-links nav-links--plain">
-            <li><a href="index.html" data-i18n="doc.nav.home">홈</a></li>
-            <li><a href="privacy.html" data-i18n="doc.nav.privacy">개인정보처리방침</a></li>
+            <li><a href="index.html" data-t="nav.home">홈</a></li>
+            <li><a href="privacy.html" data-t="nav.privacy">개인정보처리방침</a></li>
+            <li><a href="rates/" data-t="nav.rates">확률 공개</a></li>
           </ul>
         </nav>
-        <div class="lang-switch" role="group" aria-label="언어 선택" data-i18n-aria="lang.group">
+        <div class="lang-switch" role="group" aria-label="언어 선택" data-t-aria="lang.group">
           <button type="button" data-lang-btn="ko" aria-pressed="true" lang="ko">KO</button>
           <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
           <button type="button" data-lang-btn="ja" aria-pressed="false" lang="ja">JA</button>
-          <button type="button" data-lang-btn="zh" aria-pressed="false" lang="zh">ZH</button>
+          <button type="button" data-lang-btn="zh-TW" aria-pressed="false" lang="zh-Hant">繁中</button>
         </div>
       </div>
     </div>
@@ -70,12 +72,12 @@
   <section class="doc-hero">
     <div class="container">
       <p class="eyebrow"><span>LEGAL</span></p>
-      <h1 data-i18n="terms.title">이용약관</h1>
-      <p class="doc-en" data-i18n="terms.sub">Terms of Service</p>
+      <h1 data-t="hero.title">이용약관</h1>
+      <p class="doc-en" data-t="hero.sub">TERMS OF SERVICE</p>
       <ul class="doc-meta">
-        <li data-i18n="terms.meta.effective">시행일 2026-12-30</li>
-        <li data-i18n="doc.meta.studio">진구니 스튜디오 · Jinguni Studio</li>
-        <li data-i18n="doc.meta.applies">Android 게임 4종 및 관련 서비스</li>
+        <li data-t="hero.m1">시행일 [시행일 입력]</li>
+        <li data-t="hero.m2">진구니 스튜디오 · Jinguni Studio</li>
+        <li data-t="hero.m3">적용 게임 4종 및 관련 서비스</li>
       </ul>
     </div>
   </section>
@@ -83,307 +85,493 @@
   <main class="doc-body" id="doc">
     <div class="container doc-layout">
       <div class="doc-main">
+
+      <article class="lang-block terms-doc" lang="ko" data-doc="ko">
+        <p class="terms-effective"><strong>시행일: [시행일 입력]</strong></p>
         <div class="doc-intro">
-          <p class="lang-block" lang="ko">본 약관은 진구니 스튜디오(이하 “스튜디오”)가 Google Play 등을 통해 제공하는 Android 게임과 관련 서비스(이하 “게임”)를 이용함에 있어 스튜디오와 이용자 간의 권리, 의무 및 책임 사항을 정합니다. 게임을 설치하거나 이용함으로써 본 약관에 동의하는 것으로 봅니다.</p>
-          <p class="lang-block" lang="en">These Terms of Service set out the rights, obligations and responsibilities between Jinguni Studio (“the Studio”) and users of the Android games and related services provided by the Studio through Google Play and other channels (“the Games”). Installing or using a Game is deemed to constitute acceptance of these Terms.</p>
-          <p class="lang-block" lang="ja">本規約は、ジングニスタジオ（以下「当スタジオ」）がGoogle Playなどを通じて提供するAndroidゲームおよび関連サービス（以下「本ゲーム」）のご利用に関し、当スタジオと利用者との間の権利、義務および責任事項を定めるものです。本ゲームをインストールまたは利用することにより、本規約に同意したものとみなします。</p>
-          <p class="lang-block" lang="zh">本条款旨在规定 Jinguni Studio（以下简称“工作室”）与用户之间，就使用工作室通过 Google Play 等渠道提供的 Android 游戏及相关服务（以下简称“游戏”）所产生的权利、义务与责任事项。安装或使用游戏即视为同意本条款。</p>
+<p>진구니 스튜디오(이하 “회사”)는 Google Play, App Store 등을 통해 제공하는 모바일 게임 및 이와 관련된 서비스(이하 “서비스”)를 이용하는 분들에게 아래와 같이 이용약관을 안내합니다.</p>
         </div>
-
-        <section class="policy-sec" id="t1">
-          <h2 data-i18n="terms.s1.h">제1조 (목적)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>본 약관은 스튜디오가 제공하는 게임의 이용 조건과 절차, 그리고 스튜디오와 이용자의 권리와 의무를 정하는 것을 목적으로 합니다.</p></div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>These Terms set out the conditions and procedures for using the Games provided by the Studio, and the rights and obligations of the Studio and users.</p></div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本規約は、当スタジオが提供する本ゲームの利用条件および手続き、ならびに当スタジオと利用者の権利・義務を定めることを目的とします。</p></div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>本条款旨在规定工作室所提供游戏的使用条件与程序，以及工作室与用户之间的权利与义务。</p></div>
-          </div>
+        <section class="policy-sec" id="ko-t1">
+          <h2>제1조 (목적 및 적용)</h2>
+<ol><li>본 약관은 회사가 제공하는 모바일 게임 및 관련 서비스(이하 “게임”)의 이용 조건과 절차, 회사와 이용자 간의 권리·의무 및 책임 사항을 정하는 것을 목적으로 합니다.</li><li>본 약관은 《벨라노어 연대기》, 《바람결 기사단》, 《던전 블레이즈》, 《스타디움 나이트 카드 베이스볼》 및 회사가 추가로 제공하는 모든 게임에 적용됩니다.</li><li>이용자는 게임을 설치·실행하거나 서비스를 이용함으로써 본 약관에 동의한 것으로 봅니다.</li><li>국가별 필수 고지는 각 언어 탭 말미의 별첨에 따르며, 별첨은 본 약관의 일부를 구성합니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t2">
-          <h2 data-i18n="terms.s2.h">제2조 (정의)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
-              <ul>
-                <li>“게임”이란 스튜디오가 Google Play 등을 통해 제공하는 모든 게임 앱과 관련 서비스(《벨라노어 연대기》, 《바람결 기사단》, 《던전 블레이즈》, 《스타디움 나이트 카드 베이스볼》 등)를 말합니다.</li>
-                <li>“이용자”란 본 약관에 따라 게임을 설치하거나 이용하는 분을 말합니다.</li>
-                <li>“콘텐츠”란 게임의 코드, 그래픽, 음악·음향, 스토리, 캐릭터, UI 등 게임에 포함된 모든 요소를 말합니다.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
-              <ul>
-                <li>“Game” means all game apps and related services provided by the Studio through Google Play and other channels (including Vellanore, Knights of the Wind, Dungeon Blaze and Stadium Night Card Baseball).</li>
-                <li>“User” means anyone who installs or uses a Game under these Terms.</li>
-                <li>“Content” means all elements included in the Games, such as code, graphics, music and sound, stories, characters and UI.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
-              <ul>
-                <li>「本ゲーム」とは、当スタジオがGoogle Playなどを通じて提供するすべてのゲームアプリおよび関連サービス（『ヴェラノア年代記』『風の騎士団』『ダンジョンブレイズ』『スタジアムナイト・カードベースボール』など）をいいます。</li>
-                <li>「利用者」とは、本規約に従って本ゲームをインストールまたは利用する方をいいます。</li>
-                <li>「コンテンツ」とは、本ゲームのコード、グラフィック、音楽・音響、ストーリー、キャラクター、UIなど、本ゲームに含まれるすべての要素をいいます。</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
-              <ul>
-                <li>“游戏”指工作室通过 Google Play 等渠道提供的所有游戏应用及相关服务（《维拉诺尔编年史》《风之骑士团》《地下城烈焰》《球场之夜卡牌棒球》等）。</li>
-                <li>“用户”指依据本条款安装或使用游戏的人。</li>
-                <li>“内容”指游戏代码、画面、音乐与音效、剧情、角色、UI 等游戏所含的一切要素。</li>
-              </ul>
-            </div>
-          </div>
+        <section class="policy-sec" id="ko-t2">
+          <h2>제2조 (정의)</h2>
+<p>본 약관에서 사용하는 용어의 뜻은 다음과 같습니다.</p>
+<ol><li><strong>“회사”</strong>란 진구니 스튜디오를 말합니다.</li><li><strong>“이용자”</strong>란 본 약관에 따라 게임을 설치하거나 이용하는 분(게스트 이용자 포함)을 말합니다.</li><li><strong>“게임”</strong>이란 회사가 Google Play, App Store 등을 통해 제공하는 모든 모바일 게임 앱과 관련 서비스를 말합니다.</li><li><strong>“콘텐츠”</strong>란 게임의 코드, 그래픽, 음악·음향, 스토리, 캐릭터, UI, 게임 내 아이템·재화 등 게임에 포함된 모든 요소를 말합니다.</li><li><strong>“스토어”</strong>란 Google Play, App Store 등 게임을 다운로드·설치·결제할 수 있는 전자상거래 환경을 말합니다.</li><li><strong>“OS”</strong>란 Android 또는 iOS 등 이용자가 게임을 실행하는 기기의 운영체제를 말합니다.</li><li><strong>“보석”</strong>이란 게임 내에서 사용하는 재화를 말하며, <strong>“유료 보석”</strong>과 <strong>“무료 보석”</strong>으로 구분됩니다.<ul><li><strong>“유료 보석”</strong>은 이용자가 스토어에서 유료로 구매하여 지급받은 보석으로, 구매한 스토어의 OS(Android 또는 iOS)에서만 사용할 수 있는 보석을 말합니다.</li><li><strong>“무료 보석”</strong>은 게임 플레이, 이벤트, 보상, 프로모션 등으로 회사가 무상으로 지급한 보석으로, OS 구분 없이 공용으로 사용할 수 있는 보석을 말합니다.</li></ul></li><li><strong>“확률형 아이템”</strong>이란 구체적인 종류·효과·성능 등이 우연적 요소에 의하여 결정되는 게임 내 아이템(보석을 사용하여 구매·뽑기·합성·강화하는 경우를 포함)을 말합니다.</li><li><strong>“계정”</strong>이란 이용자 식별 및 게임 이용을 위하여 회사 또는 스토어가 부여·연동하는 정보를 말합니다.</li><li><strong>“운영정책”</strong>이란 게임별 운영 기준, 금지 행위, 제재 기준 등 회사가 서비스 운영을 위해 정한 정책을 말합니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t3">
-          <h2 data-i18n="terms.s3.h">제3조 (이용 허락)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
-              <ul>
-                <li>스튜디오는 이용자에게 게임을 개인적·비상업적 목적으로 이용할 수 있는 비독점적이고 양도할 수 없는 권리를 허락합니다.</li>
-                <li>이용자는 스튜디오의 사전 허락 없이 게임이나 콘텐츠를 복제·배포·판매·대여·방송하거나, 역설계(리버스 엔지니어링)·개조·변형할 수 없습니다.</li>
-                <li>게임은 이용자의 개인 기기에서만 이용할 수 있으며, 관련 법령과 Google Play의 이용 약관을 함께 준수해야 합니다.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
-              <ul>
-                <li>The Studio grants the User a non-exclusive, non-transferable right to use the Games for personal, non-commercial purposes.</li>
-                <li>Without the Studio’s prior permission, the User may not reproduce, distribute, sell, rent or broadcast the Games or Content, nor reverse engineer, modify or alter them.</li>
-                <li>The Games may be used only on the User’s personal device, and users must also comply with applicable laws and the Google Play Terms of Service.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
-              <ul>
-                <li>当スタジオは利用者に対し、本ゲームを個人的・非商業的な目的で利用できる、非独占的かつ譲渡不能の権利を許諾します。</li>
-                <li>利用者は、当スタジオの事前の許諾なく、本ゲームやコンテンツを複製・配布・販売・貸与・放送したり、リバースエンジニアリング・改変・変形したりすることはできません。</li>
-                <li>本ゲームは利用者ご自身の端末でのみ利用でき、関連法令およびGoogle Playの利用規約もあわせて遵守する必要があります。</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
-              <ul>
-                <li>工作室授予用户为个人、非商业目的使用游戏的非独占且不可转让的权利。</li>
-                <li>未经工作室事先许可，用户不得复制、分发、出售、出租或广播游戏及内容，也不得进行反向工程、修改或改编。</li>
-                <li>游戏仅可在用户本人的设备上使用，并应同时遵守相关法律法规与 Google Play 服务条款。</li>
-              </ul>
-            </div>
-          </div>
+        <section class="policy-sec" id="ko-t3">
+          <h2>제3조 (약관의 효력·게시 및 변경)</h2>
+<ol><li>회사는 본 약관을 게임 서비스 내 설정·도움말 영역 또는 그 연결화면, 회사 홈페이지(<a href="index.html"><code>https://jinguni.com/</code></a>)에 게시합니다. 서비스 중단, 청약철회, 환불, 책임 제한 등 중요한 내용은 굵은 글씨·별도 연결화면 등으로 쉽게 알 수 있게 표시합니다.</li><li>회사는 관련 법령을 위반하지 않는 범위에서 본 약관을 변경할 수 있습니다. 변경 시 적용일자·변경 내용·변경 사유를 명시하여 <strong>적용일 7일 이전</strong>부터 공지하고, 이용자에게 불리하거나 중대한 변경은 <strong>적용일 30일 이전</strong>까지 공지하며 개정 전·후 내용을 비교하여 알기 쉽게 표시합니다.</li><li>회사는 전항의 공지와 함께 이메일·문자메시지 등 이용자가 등록·제공한 연락처로 개별 통지합니다(푸시 알림 제외).</li><li>회사는 개정 약관의 시행일까지 이용자가 거부 의사를 표시하지 않으면 개정 약관에 동의한 것으로 볼 수 있다는 내용을 공지합니다. 이용자가 동의하지 않는 경우 이용계약을 해지할 수 있습니다.</li><li>대만 등 이용자의 거주지 법령이 약관 변경에 별도의 절차(사전 통지, 이의 기간 등)를 정한 경우에는 해당 절차를 따릅니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t4">
-          <h2 data-i18n="terms.s4.h">제4조 (유료 게임의 구매 및 환불)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
-              <ul>
-                <li>패키지 유료 게임(《벨라노어 연대기》, 《바람결 기사단》)의 구매와 결제는 Google Play를 통해 이루어집니다.</li>
-                <li>유료 게임의 환불 요청은 Google Play의 결제·환불 정책과 절차에 따르며, Google Play 고객센터를 통해 접수할 수 있습니다.</li>
-                <li>스튜디오는 Google Play의 환불 정책에 따라 필요한 범위에서 협조합니다. 환불이 확정되면 해당 계정의 게임 이용 권한이 종료될 수 있습니다.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
-              <ul>
-                <li>Purchases and payments for paid package games (Vellanore, Knights of the Wind) are made through Google Play.</li>
-                <li>Refund requests for paid games follow Google Play’s payment and refund policies and procedures, and may be submitted through Google Play Help.</li>
-                <li>The Studio cooperates to the extent necessary under Google Play’s refund policy. Once a refund is confirmed, access to the Game on that account may end.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
-              <ul>
-                <li>買い切り有料ゲーム（『ヴェラノア年代記』『風の騎士団』）の購入と決済はGoogle Playを通じて行われます。</li>
-                <li>有料ゲームの返金依頼はGoogle Playの決済・返金ポリシーおよび手続きに従い、Google Play ヘルプから申請できます。</li>
-                <li>当スタジオはGoogle Playの返金ポリシーに従い、必要な範囲で協力します。返金が確定した場合、当該アカウントの本ゲームの利用権限が終了することがあります。</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
-              <ul>
-                <li>买断制付费游戏（《维拉诺尔编年史》《风之骑士团》）的购买与支付通过 Google Play 进行。</li>
-                <li>付费游戏的退款请求依据 Google Play 的支付与退款政策及程序，可通过 Google Play 帮助中心提交。</li>
-                <li>工作室将依据 Google Play 退款政策在必要范围内予以配合。退款确认后，该账号的游戏使用权限可能终止。</li>
-              </ul>
-            </div>
-          </div>
+        <section class="policy-sec" id="ko-t4">
+          <h2>제4조 (언어 우선권)</h2>
+<ol><li>본 약관은 한국어, 영어, 일본어, 중국어 번체로 제공됩니다.</li><li>각 언어판의 해석·적용에 차이가 있는 경우에는 <strong>한국어판이 우선</strong>합니다. 다만 각 언어판은 정보 제공 목적의 번역이며, 한국어판은 번역본에 의해 변경되지 않습니다.</li><li>다만, 이용자의 거주지 강행법규에 따라 이용자에게 유리한 해석이 필요한 경우, 또는 일본의 「資金決済法」·「特定商取引法」, 대만의 「網路連線遊戲服務定型化契約應記載及不得記載事項」 등 현지 언어로 표시·제공되어야 하는 사항은 해당 언어판이 그 효력을 가집니다.</li><li>본 약관의 조항 의미가 명확하지 않은 경우에는 관련 법령에 따라 이용자에게 유리하게 해석합니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t5">
-          <h2 data-i18n="terms.s5.h">제5조 (무료 게임의 인앱 결제와 광고)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
-              <ul>
-                <li>무료 게임(《던전 블레이즈》, 《스타디움 나이트 카드 베이스볼》)은 인앱 결제와 광고를 포함하며, 이 내용은 게임 내 또는 스토어 페이지에 표시합니다.</li>
-                <li>인앱 결제는 Google Play를 통해 처리되며, 결제 취소와 환불은 Google Play 정책에 따릅니다.</li>
-                <li>광고는 Google AdMob을 통해 표시될 수 있으며, 이용자는 기기 설정에서 맞춤 광고를 제한할 수 있습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 참고해 주세요.</li>
-                <li>인앱 결제로 구매한 게임 내 아이템은 해당 게임 또는 계정 안에서만 사용할 수 있으며, 현금으로 환급되거나 다른 계정으로 양도되지 않습니다.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
-              <ul>
-                <li>Free games (Dungeon Blaze, Stadium Night Card Baseball) include in‑app purchases and ads, as indicated in the game or on its store page.</li>
-                <li>In‑app purchases are processed by Google Play, and cancellations and refunds follow Google Play policy.</li>
-                <li>Ads may be shown through Google AdMob; users can limit personalized ads in device settings. For details, see the <a href="privacy.html">Privacy Policy</a>.</li>
-                <li>Items bought through in‑app purchases may be used only within the relevant Game or account, and cannot be redeemed for cash or transferred to another account.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
-              <ul>
-                <li>無料ゲーム（『ダンジョンブレイズ』『スタジアムナイト・カードベースボール』）にはアプリ内課金と広告が含まれ、その内容はゲーム内またはストアページに表示しています。</li>
-                <li>アプリ内課金はGoogle Playを通じて処理され、決済のキャンセルと返金はGoogle Playのポリシーに従います。</li>
-                <li>広告はGoogle AdMobを通じて表示される場合があり、利用者は端末の設定からパーソナライズ広告を制限できます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご参照ください。</li>
-                <li>アプリ内課金で購入したゲーム内アイテムは、当該ゲームまたはアカウント内でのみ使用でき、現金への換金や他のアカウントへの譲渡はできません。</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
-              <ul>
-                <li>免费游戏（《地下城烈焰》《球场之夜卡牌棒球》）包含应用内购买与广告，相关事项会在游戏内或商店页面标明。</li>
-                <li>应用内购买通过 Google Play 处理，取消与退款依据 Google Play 政策。</li>
-                <li>广告可能通过 Google AdMob 展示，用户可在设备设置中限制个性化广告。详情请参阅<a href="privacy.html">《隐私政策》</a>。</li>
-                <li>通过应用内购买获得的游戏内道具仅可在相应游戏或账号内使用，不可兑换现金或转让至其他账号。</li>
-              </ul>
-            </div>
-          </div>
+        <section class="policy-sec" id="ko-t5">
+          <h2>제5조 (이용 허락)</h2>
+<ol><li>회사는 이용자에게 게임을 개인적·비상업적 목적으로 이용할 수 있는 비독점적·양도 불가·철회 가능한 제한적 이용권을 허락합니다.</li><li>이용자는 회사의 사전 서면 허락 없이 게임이나 콘텐츠를 복제·배포·판매·대여·방송·전송하거나, 2차적 저작물을 작성하거나, 역설계(리버스 엔지니어링)·개조·변형할 수 없습니다.</li><li>게임은 이용자의 개인 기기에서만 이용할 수 있으며, 이용자는 관련 법령과 스토어의 이용 약관을 함께 준수해야 합니다.</li><li>회사는 게임의 업데이트, 기능 변경, 점검, 서비스 종료를 할 수 있습니다. 이 경우 제10조에 따릅니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t6">
-          <h2 data-i18n="terms.s6.h">제6조 (이용자의 의무)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
-              <ul>
-                <li>이용자는 게임을 불법·부정한 목적으로 이용하거나, 게임의 정상적인 운영을 방해해서는 안 됩니다.</li>
-                <li>이용자는 게임을 개조하거나 비공식 프로그램을 사용하여 게임 데이터를 변경·조작해서는 안 됩니다.</li>
-                <li>미성년자가 유료 결제를 하는 경우 법정대리인의 동의가 필요하며, 미성년자의 결제 취소는 관계 법령과 Google Play 정책에 따릅니다.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
-              <ul>
-                <li>Users must not use the Games for unlawful or fraudulent purposes, or interfere with the normal operation of the Games.</li>
-                <li>Users must not modify the Games or use unofficial programs to alter or manipulate game data.</li>
-                <li>Where a minor makes a paid purchase, the consent of a legal representative is required, and cancellation of a minor’s purchase is governed by applicable laws and Google Play policy.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
-              <ul>
-                <li>利用者は、本ゲームを違法・不正な目的で利用したり、本ゲームの正常な運営を妨げたりしてはなりません。</li>
-                <li>利用者は、本ゲームを改造したり、非公式プログラムを使用してゲームデータを変更・操作したりしてはなりません。</li>
-                <li>未成年者が有料決済を行う場合、法定代理人の同意が必要であり、未成年者の決済のキャンセルは関係法令とGoogle Playのポリシーに従います。</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
-              <ul>
-                <li>用户不得将游戏用于违法或不正当目的，也不得妨碍游戏的正常运营。</li>
-                <li>用户不得改造游戏或使用非官方程序修改、操控游戏数据。</li>
-                <li>未成年人进行付费购买时须取得法定代理人的同意，未成年人购买的取消依据相关法律法规与 Google Play 政策。</li>
-              </ul>
-            </div>
-          </div>
+        <section class="policy-sec" id="ko-t6">
+          <h2>제6조 (계정, 게스트 이용 및 계정 삭제)</h2>
+<ol><li>이용자는 계정을 만들지 않고 게스트(익명)로 게임을 이용할 수 있습니다. 회사는 게스트 이용자에게 기기별 식별자를 부여할 수 있습니다.</li><li>게스트 이용 시 기기 변경, 기기 초기화, 앱 삭제 등으로 게임 데이터와 재화에 접근하지 못할 수 있으며, 회사는 이에 대한 복구를 보장하지 않습니다. 결제 전 계정 연동을 권장합니다.</li><li>계정 및 기기에 관한 관리 책임은 이용자에게 있습니다. 이용자는 자신의 계정·비밀번호를 타인에게 이용하게 하거나 양도·대여·매매할 수 없습니다.</li><li>이용자는 언제든지 계정 삭제를 요청할 수 있습니다. 계정 삭제 시 해당 계정의 게임 데이터·아이템·재화는 삭제되며 복구할 수 없습니다. 다만 관련 법령과 스토어 정책에 따른 환불은 제한하지 않습니다.</li><li>대만 이용자의 경우, 계약 종료 후 회사는 계정 및 이에 부수되는 전자기록을 <strong>30일 이상</strong> 보존하며, 계약이 이용자 귀책 사유 없이 종료된 경우 이용자는 그 기간 내에 계속 이용을 신청하여 계정과 전자기록을 계속 사용할 수 있습니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t7">
-          <h2 data-i18n="terms.s7.h">제7조 (지식재산권)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>게임과 콘텐츠에 대한 저작권, 상표권 등 모든 지식재산권은 스튜디오 또는 정당한 권리자에게 있습니다. 본 약관은 이용자에게 게임을 이용할 권리만을 허락하며, 콘텐츠에 대한 소유권을 이전하지 않습니다.</p></div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>All intellectual property rights, including copyrights and trademarks in the Games and Content, belong to the Studio or their rightful owners. These Terms grant the User only the right to use the Games and do not transfer ownership of the Content.</p></div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本ゲームおよびコンテンツに関する著作権、商標権などのすべての知的財産権は、当スタジオまたは正当な権利者に帰属します。本規約は利用者に本ゲームの利用権のみを許諾するものであり、コンテンツの所有権を移転するものではありません。</p></div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>游戏与内容的著作权、商标权等一切知识产权归工作室或正当权利人所有。本条款仅授予用户使用游戏的权利，不转移内容的所有权。</p></div>
-          </div>
+        <section class="policy-sec" id="ko-t7">
+          <h2>제7조 (유료 재화와 무료 재화 — OS별 분리 및 소비 순서)</h2>
+<ol><li><strong>재화의 성질</strong>. 보석은 게임 내 이용을 위하여 회사가 허락한 제한적 라이선스의 대상일 뿐이며, 이용자는 보석에 대한 소유권이나 재산권을 갖지 않습니다. 보석은 현금·예금 등 저장 가치로 보지 않으며, 관련 법령 또는 스토어 정책이 허용하는 경우를 제외하고 현금으로 환급·환전하거나 다른 계정 또는 제3자에게 양도·판매·증여할 수 없습니다.</li><li><strong>유료 보석과 무료 보석의 구분</strong>.<ul><li>유료 보석은 이용자가 스토어(Google Play 또는 App Store)에서 유료로 구매하여 지급받은 보석입니다.</li><li>무료 보석은 게임 플레이, 이벤트, 보상, 프로모션 등으로 회사가 무상으로 지급한 보석입니다.</li></ul></li><li><strong>OS별 사용 범위</strong>. 유료 보석은 <strong>구매한 스토어의 OS(Android 또는 iOS)에서만</strong> 사용할 수 있습니다. 다른 OS에서 구매한 유료 보석은 현재 이용 중인 기기(OS)에서 사용할 수 없으며, 현재 OS의 사용 가능 잔액에 합산되지 않습니다. 무료 보석은 OS 구분 없이 공용으로 사용할 수 있습니다.</li><li><strong>소비 순서(확정)</strong>. 이용자가 게임 내에서 보석을 소비하는 경우, 회사는 <strong>현재 접속 중인 OS에서 구매한 유료 보석을 우선적으로 차감</strong>하고, <strong>그 금액이 부족한 경우에만 무료 보석(OS 공용)을 차감</strong>합니다.</li><li><strong>잔액 확인</strong>. 회사는 앱 내 “보석 내역” 화면에서 유료 보석(Android), 유료 보석(iOS), 무료 보석의 잔액을 구분하여 상시 확인할 수 있게 합니다.</li><li><strong>유효기한</strong>. 유료 보석과 무료 보석에는 별도의 유효기한을 두지 않습니다. 다만 서비스 종료 시에는 제10조에 따릅니다.</li><li><strong>환불 시 회수 순서</strong>. 스토어의 환불·취소·지급 취소(차지백 등)가 발생한 경우 회사는 ① 그 지급이 이루어진 스토어의 유료 보석에서 먼저 회수하고, ② 부족한 경우 무료 보석에서 회수하며, ③ 그래도 부족한 경우 그 부족분을 환불 채무로 기록하고 해당 계정의 이용을 제한할 수 있습니다. 회사는 <strong>다른 OS의 유료 보석은 회수하지 않습니다.</strong></li><li><strong>계정 연동 시</strong>. 같은 이용자가 여러 계정을 연동하는 경우 회사는 계정별 유료 보석(OS별)과 무료 보석을 각각 합산하여 관리합니다.</li><li>이용자는 스토어의 결제 정책에 따라 보석을 구매하며, 스토어 수수료·환율·세금 등은 스토어 및 관계 법령에 따릅니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t8">
-          <h2 data-i18n="terms.s8.h">제8조 (서비스의 변경·중단)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span>
-              <ul>
-                <li>스튜디오는 게임의 업데이트, 점검, 기능 변경 또는 서비스 종료를 할 수 있습니다.</li>
-                <li>중요한 변경이나 서비스 종료는 스토어 페이지나 본 페이지를 통해 미리 안내하며, 유료 게임의 서비스가 종료되는 경우 관계 법령과 Google Play 정책에 따라 필요한 조치를 안내합니다.</li>
-                <li>기기 변경, 앱 삭제, 데이터 초기화 등으로 로컬 저장 데이터가 사라질 수 있으며, 스튜디오는 별도의 서버 백업을 제공하지 않습니다.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span>
-              <ul>
-                <li>The Studio may update, maintain, change features of, or terminate the Games.</li>
-                <li>Material changes or termination will be announced in advance on the store page or this page; if a paid game’s service ends, the Studio will announce the necessary measures under applicable laws and Google Play policy.</li>
-                <li>Locally saved data may be lost when changing devices, deleting the app or resetting data, and the Studio does not provide separate server backups.</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span>
-              <ul>
-                <li>当スタジオは、本ゲームのアップデート、メンテナンス、機能変更またはサービス終了を行うことがあります。</li>
-                <li>重要な変更やサービス終了は、ストアページまたはこのページを通じて事前にお知らせし、有料ゲームのサービス終了の場合は関係法令とGoogle Playのポリシーに従い必要な対応をお知らせします。</li>
-                <li>端末の変更、アプリの削除、データの初期化などによりローカル保存データが失われることがあり、当スタジオは別途のサーバーバックアップを提供しません。</li>
-              </ul>
-            </div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span>
-              <ul>
-                <li>工作室可对游戏进行更新、维护、功能变更或终止服务。</li>
-                <li>重大变更或服务终止将通过商店页面或本页面事先通知；付费游戏服务终止时，将依据相关法律法规与 Google Play 政策告知必要措施。</li>
-                <li>更换设备、删除应用、重置数据等可能导致本地存档数据丢失，工作室不提供单独的服务器备份。</li>
-              </ul>
-            </div>
-          </div>
+        <section class="policy-sec" id="ko-t8">
+          <h2>제8조 (구매·결제, 청약철회 및 환불)</h2>
+<ol><li><strong>결제</strong>. 게임 내 유료 콘텐츠와 보석의 구매·결제는 스토어(Google Play, App Store)를 통해 이루어지며, 결제 취소·환불은 스토어의 정책과 절차에 따릅니다. 회사는 스토어의 환불 정책에 따라 필요한 범위에서 협조합니다.</li><li><strong>청약철회(한국 이용자)</strong>. 회사와 유료 콘텐츠의 구매에 관한 계약을 체결한 이용자는 구매계약일과 콘텐츠 이용 가능일 중 늦은 날부터 <strong>7일 이내</strong>에 별도의 수수료·위약금 부담 없이 청약철회를 할 수 있습니다.</li><li><strong>청약철회의 제한</strong>. 다음 각 호의 경우에는 회사의 의사에 반하여 청약철회를 할 수 없습니다. 다만 가분적 콘텐츠로 구성된 구매계약의 경우에는 청약철회가 제한되지 않는 나머지 부분에 대하여 청약철회를 할 수 있습니다.<ol><li>구매 즉시 사용되거나 적용되는 유료 콘텐츠</li><li>추가 혜택이 제공되는 경우 그 추가 혜택이 사용된 콘텐츠</li><li>개봉행위를 사용으로 볼 수 있거나 개봉 시 효용이 결정되는 콘텐츠(캡슐형·확률형 콘텐츠의 개봉 포함)의 개봉행위가 있는 경우</li><li>구매 시 지급되는 부가 콘텐츠(재화, 포인트, 마일리지, 아이템 등)의 일부를 사용한 경우</li><li>묶음형으로 판매된 콘텐츠의 일부가 사용되어 회수가 불가능한 경우</li><li>타인으로부터 선물받는 등 이용자가 구매하지 않은 콘텐츠</li><li>이용자에게 책임이 있는 사유로 일부 또는 전부가 멸실되거나 훼손된 콘텐츠</li><li>그 밖에 「전자상거래 등에서의 소비자보호에 관한 법률」 등 관계 법령에 따라 청약철회가 제한되는 콘텐츠</li></ol></li><li><strong>제한 사유의 표시 및 시험 사용 조치</strong>. 회사는 제3항 각 호에 따라 청약철회가 불가능한 콘텐츠의 경우 그 사실을 이용자가 쉽게 알 수 있는 곳에 명확하게 표시하고, 해당 콘텐츠의 시험 사용 상품을 제공(한시적 이용 허용, 체험용 제공 등)하거나 그것이 곤란한 경우 콘텐츠에 관한 정보를 제공하여 청약철회 권리 행사가 방해받지 않도록 조치합니다. 회사가 이러한 조치를 하지 않은 경우에는 제3항의 제한 사유에도 불구하고 이용자는 청약철회를 할 수 있습니다.</li><li><strong>표시·광고와의 불일치</strong>. 구매한 유료 콘텐츠의 내용이 표시·광고의 내용과 다르거나 구매계약의 내용과 다르게 이행된 경우 이용자는 그 콘텐츠가 이용 가능하게 된 날부터 <strong>3개월 이내</strong>, 그 사실을 안 날 또는 알 수 있었던 날부터 <strong>30일 이내</strong>에 청약철회를 할 수 있습니다.</li><li><strong>환급</strong>. 청약철회가 이루어지면 회사는 지체 없이 해당 유료 콘텐츠를 회수하고 <strong>3영업일 이내</strong>에 대금을 환급합니다. 회사가 환급을 지연한 경우 「전자상거래 등에서의 소비자보호에 관한 법률」 및 같은 법 시행령에서 정하는 이율을 곱한 지연이자를 지급합니다.</li><li><strong>미성년자</strong>. 미성년자가 결제하는 경우 법정대리인의 동의가 필요합니다. 회사는 법정대리인의 동의가 없으면 미성년자 본인 또는 법정대리인이 계약을 취소할 수 있음을 고지하며, 미성년자가 법정대리인의 동의 없이 구매계약을 체결한 경우 미성년자 본인 또는 법정대리인은 계약을 취소할 수 있습니다. 다만 법정대리인이 범위를 정하여 처분을 허락한 재산으로 구매한 경우 등 법령상 취소가 제한되는 경우는 예외입니다.</li><li><strong>과오납금</strong>. 과오납금이 발생한 경우 회사는 이를 환급하며, 환급에 필요한 정보를 받은 날부터 3영업일 이내에 환급합니다.</li><li><strong>대만 이용자</strong>. 대만 이용자는 게임 시작 후 <strong>7일 이내</strong>에 서면으로 회사에 통지하여 이유를 설명하거나 비용을 부담하지 않고 본 계약을 해제할 수 있으며, 이 경우 <strong>미사용 유료 구매 포인트</strong>의 환불을 요청할 수 있습니다. 계약 종료 시 회사는 필요 비용을 공제한 후 <strong>30일 이내</strong>에 미사용 유료 구매 포인트 또는 게임 비용을 현금, 신용카드, 환어음, 등기우편으로 발송하는 수표 또는 양 당사자가 동의한 방법으로 환불합니다.</li><li><strong>일본 이용자</strong>. 일본 이용자에게 적용되는 전불식 지급수단의 환불(서비스 종료 시)과 미성년자 취소권은 제10조, 제11조 및 일본어판 별첨에 따릅니다.</li><li><strong>적용 법령상 권리</strong>. 본 조는 이용자의 거주지 강행법규에 따른 소비자의 철회·환불 권리를 제한하지 않습니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t9">
-          <h2 data-i18n="terms.s9.h">제9조 (책임의 제한)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>스튜디오는 천재지변, 기기·통신 장애, 운영체제 변경, Google Play 정책 변경 등 스튜디오가 합리적으로 통제할 수 없는 사유로 발생한 손해에 대해 책임을 지지 않습니다. 다만 스튜디오의 고의 또는 과실로 인한 손해에 대한 책임은 관계 법령에 따릅니다.</p></div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>The Studio is not liable for damages caused by events beyond its reasonable control, such as natural disasters, device or network failures, operating system changes, or changes to Google Play policy. Liability for damages caused by the Studio’s intent or negligence is governed by applicable law.</p></div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>当スタジオは、天災地変、端末・通信の障害、OSの変更、Google Playのポリシー変更など、当スタジオが合理的に制御できない事由により生じた損害について責任を負いません。ただし、当スタジオの故意または過失による損害については、関係法令に従います。</p></div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>对于因自然灾害、设备或通信故障、操作系统变更、Google Play 政策变更等工作室无法合理控制的事由造成的损害，工作室不承担责任。但因工作室故意或过失造成的损害，其责任依据相关法律法规。</p></div>
-          </div>
+        <section class="policy-sec" id="ko-t9">
+          <h2>제9조 (확률형 아이템 및 확률·비용 정보 공개)</h2>
+<ol><li><strong>공개 대상</strong>. 회사는 게임 내 확률형 아이템(캡슐형·뽑기형, 합성형, 강화형 등 제공 방식 포함)에 대하여 다음 각 호의 정보를 공개합니다.<ol><li>확률형 아이템을 통해 제공되는 모든 아이템의 종류·등급·성능별 공급 확률(백분율)</li><li>제공 총수 또는 기간이 한정된 경우 그 총수 또는 기간</li><li>게임 진행 상황 등에 따라 확률이 변경되는 경우 그 변경 내용</li><li>일정 횟수 이상 구매·개봉·강화·합성 등 특정 조건을 충족하면 확정적으로 획득할 수 있는 경우 그 조건(이른바 “천장” 포함)</li></ol></li><li><strong>표시 방법</strong>. 회사는 확률 정보를 게임 내 구매·조회·사용 화면에 직접 표시하고, 홈페이지 <strong><a href="rates/"><code>https://jinguni.com/rates/</code></a></strong> 에 문자열·숫자로 검색이 가능한 형태로 상시 게시합니다. 광고·선전물에는 확률형 아이템이 포함되어 있다는 사실을 표시합니다.</li><li><strong>확률 표시 기준</strong>. 공급 확률은 백분율로 표시하며, 무한소수인 경우 최초로 0이 아닌 숫자가 나오는 자리보다 네 자리 이상 낮은 소수점 자리에서 반올림하여 표시할 수 있습니다. 백분율보다 분수·함수·문자 등으로 표시하는 것이 이용자에게 더 이해하기 쉬운 경우에는 그 방법으로 표시할 수 있습니다.</li><li><strong>변경 공지</strong>. 회사는 확률 정보를 변경하려는 경우 변경 내용과 변경 시점을 미리 해당 게임과 홈페이지에 게시합니다. 다만 긴급한 오류 수정 등 미리 게시하기 어려운 불가피한 사유가 있는 경우에는 그 사유가 해소된 후 지체 없이 게시합니다.</li><li><strong>오류 처리</strong>. 확률 정보에 오류가 발견된 경우 회사는 즉시 정정하고 이용자에게 공지하며, 필요한 경우 관련 법령과 운영정책에 따라 보상합니다.</li><li><strong>해외 이용자</strong>. 미국 이용자에 대한 확률·비용·환율 공개, 싱가포르·홍콩 이용자 고지, 대만 이용자에 대한 기회당첨 고지는 별첨을 따릅니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t10">
-          <h2 data-i18n="terms.s10.h">제10조 (준거법 및 분쟁 해결)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>본 약관은 대한민국 법률에 따라 해석됩니다. 게임 이용과 관련하여 분쟁이 발생한 경우 당사자는 성실히 협의하며, 협의가 이루어지지 않으면 관계 법령에 따른 관할 법원에서 해결합니다.</p></div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>These Terms are governed by and construed under the laws of the Republic of Korea. If a dispute arises in connection with use of the Games, the parties will negotiate in good faith, and if no agreement is reached, the dispute will be resolved by a court with jurisdiction under applicable law.</p></div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本規約は大韓民国の法律により解釈されます。本ゲームの利用に関して紛争が生じた場合、当事者は誠実に協議し、協議が整わないときは関係法令に定める管轄裁判所で解決します。</p></div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>本条款依据大韩民国法律解释。因使用游戏发生争议时，双方应诚信协商；协商不成的，由相关法律法规规定的管辖法院解决。</p></div>
-          </div>
+        <section class="policy-sec" id="ko-t10">
+          <h2>제10조 (서비스의 변경·중단 및 종료)</h2>
+<ol><li><strong>변경</strong>. 회사는 원활한 게임 제공을 위해 운영상 또는 기술상 필요에 따라 서비스를 변경할 수 있으며, 변경 전 게임 서비스 내 안내 팝업·게시판 등에 공지합니다. 다만 버그·오류 수정, 긴급 업데이트 등 부득이한 경우 또는 중대한 변경이 아닌 경우 사후에 공지할 수 있습니다.</li><li><strong>중단 사유</strong>. 회사는 영업양도·분할·합병 등에 따른 영업 폐지, 게임 제공 계약 만료, 해당 서비스의 현저한 수익 악화 등 경영상 중대한 사유로 게임 서비스를 계속하기 어려운 경우 서비스 전부를 중단할 수 있습니다.</li><li><strong>중단 공지(한국)</strong>. 회사는 서비스 전부를 중단하는 경우 <strong>중단일 30일 이전까지</strong> 중단일자·중단사유·보상조건 등을 게임 애플리케이션 초기화면 또는 그 연결화면에 공지하고, 이메일·문자메시지 등으로 이용자에게 개별 통지합니다.</li><li><strong>환급 및 환불 창구(한국)</strong>. 회사는 사용하지 않았거나 사용기간이 남아 있는 유료 아이템(유료 보석 포함)에 대하여 「콘텐츠이용자보호지침」 등 관계 법령에 따라 환급합니다. 회사는 <strong>서비스 중단 이후 30일 이상의 기간</strong>을 정하여 그 기간 동안 환급 절차를 이행하기 위한 <strong>전담 창구</strong>(이메일: <code>jingunistudio@gmail.com</code>) 등 고객 대응 수단을 마련하여 운영합니다.</li><li><strong>대만 이용자</strong>. 회사는 게임 서비스의 운영을 중단하여 계약을 종료하는 경우 <strong>종료 30일 이상 전</strong>에 홈페이지 초기화면·게임 로그인 페이지·구매 페이지에 공지하고, 계정 등록 시 통신자료를 남긴 이용자에게 통지합니다. 회사가 이 기간을 지키지 않은 경우 필요 비용을 공제하지 아니하고 미사용 유료 구매 포인트 또는 게임 비용을 환불하며, 합리적인 보상(예: 다른 게임 내 보상 등)을 제공합니다. (원문 절차: 별첨 「台灣使用者重要告知」)</li><li><strong>일본 이용자</strong>. 서비스 종료가 「資金決済法」상 전불식 지급수단(有償ジェム)의 발행 업무 폐지에 해당하는 경우, 회사는 같은 법 제20조에 따라 보유자에게 미사용 有償ジェム 잔액을 환불하며, 환불 공지 및 60일 이상의 신청 기간 등을 정한 절차에 따릅니다. 無償ジェム은 환불 대상이 아닙니다.</li><li><strong>기타 지역</strong>. 그 밖의 이용자에게는 서비스 종료 전 상당한 기간 전에 홈페이지 등에 공지합니다.</li><li><strong>로컬 데이터</strong>. 기기 변경, 앱 삭제, 데이터 초기화 등으로 기기에 저장된 게임 데이터가 사라질 수 있으며, 회사는 별도의 서버 백업을 제공하지 않습니다(계정 연동 기능이 있는 경우 그 범위에 따름).</li><li><strong>연결 품질(대만)</strong>. 회사는 시스템·하드웨어 설비의 사전 예정 정지 시 7일 전 온라인 공지하며, 회사의 귀책 사유로 이용자가 접속할 수 없는 경우 즉시 정정·복구하고 그 기간 동안 차감된 이용료·게임 아이템을 반환하거나 합리적 보상을 합니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t11">
-          <h2 data-i18n="terms.s11.h">제11조 (문의처)</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>게임 또는 본 약관에 관한 문의는 아래 고객지원 이메일로 보내 주세요.</p><p>이메일: <a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p></div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>For questions about the Games or these Terms, please email the support address below.</p><p>Email: <a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p></div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本ゲームまたは本規約に関するお問い合わせは、下記のサポートメールまでお送りください。</p><p>メール: <a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p></div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>有关游戏或本条款的咨询，请发送至下方客服邮箱。</p><p>邮箱：<a class="js-email" data-email-text href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></p></div>
-          </div>
+        <section class="policy-sec" id="ko-t11">
+          <h2>제11조 (이용자의 의무 및 금지 행위)</h2>
+<ol><li>이용자는 본 약관, 운영정책, 관련 법령 및 스토어 이용 약관을 준수해야 합니다.</li><li>이용자는 다음 행위를 해서는 안 됩니다.<ol><li>이용신청 또는 정보 변경 시 허위 사실을 기재하는 행위</li><li>회사가 제공하지 않는 방법으로 계정·캐릭터·아이템·게임 머니(보석) 등을 매매·증여·양도·대여하거나 이를 취득·이용하는 행위</li><li>회사 직원·운영자를 사칭하거나 타인의 명의·계정을 도용하는 행위</li><li>타인의 신용카드·결제수단을 도용하거나 부정한 방법으로 결제하는 행위</li><li>다른 이용자의 개인정보를 무단으로 수집·저장·게시·유포하는 행위</li><li>도박 등 사행행위를 하거나 유도하는 행위, 음란·저속한 정보를 교류·게시하거나 불쾌감·공포심을 유발하는 내용을 전송·유포하는 행위</li><li>서비스를 무단으로 영리·영업·광고·홍보·정치활동·선거운동 등 본래 용도 외로 이용하는 행위</li><li>회사의 서비스로 얻은 정보를 무단으로 복제·유통·상업적으로 이용하거나 버그를 악용하는 행위</li><li>타인을 기망하여 이득을 취하거나 타인에게 피해를 주는 행위</li><li>회사나 타인의 지식재산권·초상권·명예를 침해하는 행위</li><li>바이러스·악성 코드 등을 전송·유포하거나 서비스의 정상적 운영을 방해하는 행위</li><li>회사의 허락 없이 애플리케이션을 변경·개조하거나, 다른 프로그램을 추가·삽입하거나, 서버를 해킹·역설계하거나, 소스 코드·데이터를 유출·변경하거나, 별도 서버를 구축하거나, 웹사이트의 일부를 임의로 변경·도용하여 회사를 사칭하는 행위</li><li>자동화 프로그램·매크로·비공식 프로그램·스크립트를 사용하거나, 서비스의 보안·접근 제한을 우회·방해하는 행위</li><li>그 밖에 관련 법령에 위반되거나 선량한 풍속·사회통념에 반하는 행위</li></ol></li><li>미성년자가 유료 결제를 하는 경우 법정대리인의 동의가 필요하며, 미성년자의 결제 취소는 관계 법령과 스토어 정책에 따릅니다.</li><li>회사는 이용자가 본 조를 위반한 경우 운영정책에 따라 경고, 일부 권한 제한, 이용 정지, 계정 해지 등의 조치를 할 수 있으며, 필요한 경우 관계 기관에 통보할 수 있습니다. 대만 이용자에 대하여는 별첨 「台灣使用者重要告知」의 절차(1차 위반 시 개선 통지, 이용 제한 1회 7일 이내 등)를 따릅니다.</li></ol>
         </section>
-
-        <section class="policy-sec" id="t12">
-          <h2 data-i18n="terms.s12.h">부칙</h2>
-          <div class="bi">
-            <div class="lang-block" lang="ko"><span class="lang-tag">KO</span><p>본 약관은 2026년 12월 30일부터 시행합니다.</p></div>
-            <div class="lang-block" lang="en"><span class="lang-tag">EN</span><p>These Terms take effect on December 30, 2026.</p></div>
-            <div class="lang-block" lang="ja"><span class="lang-tag">JA</span><p>本規約は2026年12月30日から施行します。</p></div>
-            <div class="lang-block" lang="zh"><span class="lang-tag">ZH</span><p>本条款自 2026 年 12 月 30 日起施行。</p></div>
-          </div>
+        <section class="policy-sec" id="ko-t12">
+          <h2>제12조 (지식재산권)</h2>
+<ol><li>게임 및 콘텐츠에 대한 저작권, 상표권, 디자인권 등 모든 지식재산권은 회사 또는 정당한 권리자에게 있습니다.</li><li>본 약관은 이용자에게 게임을 이용할 권리만을 허락하며, 콘텐츠에 대한 소유권을 이전하지 않습니다.</li><li>이용자는 회사의 사전 서면 동의 없이 게임 및 콘텐츠를 복제·배포·전송·편집·2차적 저작물 작성 등에 이용할 수 없습니다.</li><li>이용자가 게임 내 커뮤니티 등에 게시·업로드한 내용이 있는 경우, 이용자는 회사가 서비스의 운영·개선·홍보 목적 범위에서 이를 사용할 수 있도록 허락합니다. 다만 이용자는 언제든지 해당 내용을 삭제할 수 있습니다.</li><li>회사는 지식재산권 침해 신고를 접수하고 처리합니다(문의처: <code>jingunistudio@gmail.com</code>).</li></ol>
         </section>
+        <section class="policy-sec" id="ko-t13">
+          <h2>제13조 (책임의 제한)</h2>
+<ol><li>회사는 천재지변, 전쟁, 재난, 국가비상사태, 기기·통신 장애, 운영체제 변경, 스토어 정책 변경, 해킹 등 회사가 합리적으로 통제할 수 없는 사유로 발생한 손해에 대해 책임을 지지 않습니다.</li><li>회사는 서비스 설비의 보수·교체·정기점검 등으로 발생한 손해에 대해 책임을 지지 않습니다. 다만 회사의 고의 또는 과실이 있는 경우에는 그러하지 않습니다.</li><li>이용자의 고의 또는 과실로 인한 서비스 이용 장애, 기기 비밀번호·결제 비밀번호 관리 부실로 인한 제3자 결제에 대해 회사는 책임을 지지 않습니다.</li><li>회사는 무료로 제공되는 서비스와 관련하여 발생한 손해에 대해 책임을 지지 않습니다. 다만 회사의 고의 또는 중대한 과실이 있는 경우에는 그러하지 않습니다.</li><li>본 조의 어느 항도 회사의 고의·중과실에 의한 손해, 관련 강행법규 위반에 따른 책임을 면제하거나 제한하지 않습니다.</li><li>회사는 이용자가 기대하는 이익을 얻지 못하거나 상실한 것, 이용자의 게임 내 데이터(레벨·아이템·재화 등) 손실에 대해 책임을 지지 않습니다. 다만 회사의 고의 또는 과실이 있는 경우에는 그러하지 않습니다.</li></ol>
+        </section>
+        <section class="policy-sec" id="ko-t14">
+          <h2>제14조 (손해배상)</h2>
+<ol><li>회사 또는 이용자가 본 약관을 위반하여 상대방에게 손해를 입힌 경우에는 고의 또는 과실이 있는 범위에서 그 손해를 배상할 책임이 있습니다.</li><li>회사의 손해배상 책임은 관련 법령에 따르며, 관련 법령이 허용하는 범위를 넘어 이용자에게 불리하게 제한하지 않습니다.</li><li>이용자가 본 약관을 위반하거나 서비스를 부정하게 이용하여 회사 또는 제3자에게 손해를 입힌 경우, 이용자는 그 손해를 배상할 책임이 있습니다.</li></ol>
+        </section>
+        <section class="policy-sec" id="ko-t15">
+          <h2>제15조 (개인정보 및 제3자 서비스)</h2>
+<ol><li>회사는 이용자의 개인정보를 「개인정보 보호법」 등 관련 법령과 회사의 <strong>개인정보처리방침</strong>(<a href="privacy.html"><code>privacy.html</code></a>)에 따라 처리합니다.</li><li>스토어 결제는 Google(Google Play 결제) 및 Apple(App Store)이 처리하며, 회사는 카드 번호 등 결제수단 정보를 수집·보관하지 않습니다.</li><li>광고(Google AdMob 등), 스토어, 제휴 서비스 등 제3자가 제공하는 서비스에는 해당 제3자의 약관·개인정보처리방침이 적용됩니다. 자세한 내용은 개인정보처리방침을 참고해 주세요.</li><li>게임은 아동(만 14세 미만)을 주 대상으로 하지 않으며, 회사는 아동의 개인정보를 알면서 수집하지 않습니다. 미국 이용자에 대해서는 COPPA(만 13세 미만)를 준수합니다.</li><li>대만 이용자에 대하여 회사는 게임 등급·경고문을 별첨 「台灣使用者重要告知」에 따라 표시합니다.</li></ol>
+        </section>
+        <section class="policy-sec" id="ko-t16">
+          <h2>제16조 (준거법 및 관할법원)</h2>
+<ol><li>본 약관은 <strong>대한민국 법률</strong>에 따라 규율되고 해석됩니다.</li><li>본 약관 또는 서비스 이용과 관련하여 분쟁이 발생한 경우 당사자는 성실히 협의하며, 협의가 이루어지지 아니한 경우에는 <strong>대한민국 민사소송법상 관할권을 가지는 법원</strong>을 관할법원으로 합니다.</li><li>전항에도 불구하고 이용자는 거주지 국가의 강행법규에 따라 해당 국가의 소비자분쟁조정기관이나 관할 법원을 이용할 수 있는 권리를 포기하지 않습니다.</li><li>회사와 이용자 간 분쟁에 관하여 제3의 분쟁조정기관이 조정하는 경우 회사는 이용제한 등 회사가 취한 조치를 성실히 증명할 수 있습니다.</li></ol>
+        </section>
+        <section class="policy-sec" id="ko-t17">
+          <h2>제17조 (해외 거주 이용자의 강행법규 존중)</h2>
+<ol><li>본 약관의 어떤 조항도 이용자가 거주하는 국가의 소비자 보호 강행법규(예: 일본 「消費者契約法」·「資金決済法」, 대만 「消費者保護法」, 미국 연방·주 소비자보호법, 싱가포르 「Consumer Protection (Fair Trading) Act」, 홍콩 「Trade Descriptions Ordinance」 등)에 따라 이용자에게 부여되는 권리를 배제하거나 제한하지 않습니다.</li><li>본 약관의 조항이 그러한 강행법규와 충돌하는 범위에서는 해당 조항은 적용되지 않으며, 해당 강행법규가 적용됩니다.</li><li>해당 국가의 법률이 이용자에게 유리한 해석·현지 언어 표시·관할을 요구하는 경우, 회사는 그에 따릅니다.</li></ol>
+        </section>
+        <section class="policy-sec" id="ko-t18">
+          <h2>제18조 (문의처 및 사업자 정보)</h2>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>상호</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>대표자</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>소재지</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>전화번호</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>사업자등록번호</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>통신판매업 신고번호</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>이메일(고객지원)</td><td><code>jingunistudio@gmail.com</code> (24시간 접수)</td></tr><tr><td>개인정보 보호책임자</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>홈페이지</td><td><a href="index.html"><code>https://jinguni.com/</code></a></td></tr><tr><td>회신 시간</td><td>영업일 기준 <code>[확인 필요]</code> 이내</td></tr></tbody></table></div>
+<p>게임 또는 본 약관에 관한 문의는 위 고객지원 이메일로 보내 주세요.</p>
+        </section>
+        <section class="policy-sec" id="ko-t19">
+          <h2>제19조 (부칙)</h2>
+<ol><li>본 약관은 <strong><code>[시행일 입력]</code></strong>부터 시행합니다.</li><li>본 약관 시행 전에 적용된 종전 약관(2026년 12월 30일 시행)은 본 약관으로 대체됩니다.</li></ol>
+        </section>
+        <section class="policy-sec annex" id="ko-annex">
+          <h2>별첨 — 한국 이용자 주요 고지 (KO)</h2>
+<ul><li><strong>청약철회</strong>: 유료 콘텐츠는 구매일과 이용 가능일 중 늦은 날부터 <strong>7일 이내</strong> 수수료·위약금 없이 청약철회할 수 있습니다.</li><li><strong>청약철회 제한</strong>: 즉시 사용·개봉(확률형 캡슐 포함)·묶음 일부 사용 등은 제한될 수 있습니다. 회사는 <strong>제한 사실을 구매 화면에 명확히 표시</strong>하고 시험 사용(미리보기·한시적 이용·체험판) 또는 정보 제공 조치를 합니다. <strong>조치가 없으면 제한 사유에도 불구하고 청약철회할 수 있습니다.</strong></li><li><strong>환급</strong>: 청약철회 시 <strong>3영업일 이내</strong> 환급(지연 시 법정 지연이자).</li><li><strong>표시·광고 불일치</strong>: 이용 가능일부터 3개월, 안 날부터 30일 이내 철회.</li><li><strong>서비스 종료</strong>: <strong>중단 30일 이전</strong> 공지(초기화면·연결화면) 및 이메일·문자 개별 통지, 미사용·잔여 기간 유료 아이템 환급, <strong>종료 후 30일 이상 환불 전담 창구</strong> 운영(<code>jingunistudio@gmail.com</code>).</li><li><strong>확률 공개</strong>: 확률형 아이템 종류·종류별 공급 확률을 게임 내 구매·조회·사용 화면과 <strong><a href="rates/"><code>https://jinguni.com/rates/</code></a></strong> 에 공개합니다(게임산업법 제33조②).</li><li><strong>미성년자</strong>: 법정대리인 동의 없는 결제는 본인 또는 법정대리인이 취소할 수 있습니다.</li><li><strong>분쟁조정</strong>: 한국소비자원·공정거래위원회 소비자분쟁조정 등 관계 기관의 절차를 이용할 수 있습니다.</li><li><strong>사업자 정보</strong>: 제18조 참조 (<code>[사업자등록 후 입력]</code>).</li></ul>
+        </section>
+      </article>
 
-        <a class="doc-back" href="index.html" data-i18n="doc.back">← 진구니 스튜디오 홈으로</a>
+      <article class="lang-block terms-doc" lang="en" data-doc="en">
+        <p class="terms-effective"><strong>Effective date: [시행일 입력]</strong></p>
+        <div class="doc-intro">
+<p>These Terms of Service set out the conditions for using the mobile games and related services provided by Jinguni Studio (“the Studio”, “we”, “us”) through Google Play, the App Store and other channels, and the rights, obligations and responsibilities between the Studio and users.</p>
+        </div>
+        <section class="policy-sec" id="en-t1">
+          <h2>Article 1 (Purpose and Scope)</h2>
+<ol><li>These Terms govern the conditions and procedures for using the mobile games and related services provided by the Studio (“the Games”) and the rights and obligations between the Studio and users.</li><li>These Terms apply to Vellanore, Knights of the Wind, Dungeon Blaze, Stadium Night Card Baseball and all other games the Studio may offer.</li><li>By installing, running or using a Game, you agree to these Terms.</li><li>Mandatory notices for each country are set out in the Annex at the end of the relevant language tab and form part of these Terms.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t2">
+          <h2>Article 2 (Definitions)</h2>
+<p>In these Terms:</p>
+<ol><li><strong>“Studio”</strong> means Jinguni Studio.</li><li><strong>“User”</strong> or <strong>“you”</strong> means anyone who installs or uses a Game under these Terms, including guest users.</li><li><strong>“Game”</strong> means all mobile game apps and related services provided by the Studio through Google Play, the App Store and other channels.</li><li><strong>“Content”</strong> means all elements included in the Games, including code, graphics, music and sound, stories, characters, UI, in-game items and virtual currency.</li><li><strong>“Store”</strong> means the electronic commerce environment through which a Game is downloaded, installed or paid for, such as Google Play or the App Store.</li><li><strong>“OS”</strong> means the operating system of the device on which you run a Game, such as Android or iOS.</li><li><strong>“Gems”</strong> means the in-game virtual currency, divided into <strong>“Paid Gems”</strong> and <strong>“Free Gems”</strong>:<ul><li><strong>“Paid Gems”</strong> are Gems you purchase for real money through a Store and that can be used only on the OS (Android or iOS) of the Store where they were purchased.</li><li><strong>“Free Gems”</strong> are Gems the Studio grants free of charge through gameplay, events, rewards, promotions and similar means, and that can be used across OSes.</li></ul></li><li><strong>“Random Item”</strong> means an in-game item (including purchases, draws, synthesis or upgrades using Gems) whose specific type, effect, performance or similar characteristics is determined by chance.</li><li><strong>“Account”</strong> means the information granted or linked by the Studio or a Store for identifying you and letting you use the Games.</li><li><strong>“Operating Policy”</strong> means the policies set by the Studio for operating the service, including per-game rules, prohibited conduct and sanction criteria.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t3">
+          <h2>Article 3 (Effectiveness, Posting and Amendment)</h2>
+<ol><li>The Studio posts these Terms in the settings or help area of the Game or a linked screen, and on the Studio website (<a href="index.html"><code>https://jinguni.com/</code></a>). Important matters such as service termination, withdrawal rights, refunds and limitations of liability are shown clearly, for example in bold or on a separate linked screen.</li><li>The Studio may amend these Terms in a manner consistent with applicable law. We will state the effective date, the changes and the reasons, post the change at least <strong>7 days before</strong> the effective date, and for changes that are disadvantageous or material to users, post them at least <strong>30 days before</strong> the effective date and show a clear comparison of the old and new provisions.</li><li>Along with the posting, the Studio will notify users individually via the email address or phone number they have registered or provided (excluding push notifications).</li><li>The Studio will state that a user who does not express refusal by the effective date may be deemed to have agreed to the amended Terms. A user who does not agree may terminate the service agreement.</li><li>Where the law of your country of residence (for example, Taiwan) requires a different amendment procedure, such as prior notice or an objection period, the Studio will follow that procedure.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t4">
+          <h2>Article 4 (Language Precedence)</h2>
+<ol><li>These Terms are provided in Korean, English, Japanese and Traditional Chinese.</li><li>In the event of any discrepancy in interpretation or application between language versions, the <strong>Korean version prevails</strong>. Each other language version is a translation provided for information and does not modify the Korean version.</li><li>However, where a mandatory law of your country of residence requires an interpretation favorable to you, or where local-language disclosure is required — such as the Japanese Payment Services Act (資金決済法) and Act on Specified Commercial Transactions (特定商取引法), or Taiwan’s Standard Terms and Conditions for Online Game Services (網路連線遊戲服務定型化契約應記載及不得記載事項) — the applicable local-language version has effect for that purpose.</li><li>If any provision is ambiguous, it will be interpreted in favor of the user to the extent required by applicable law.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t5">
+          <h2>Article 5 (License to Use)</h2>
+<ol><li>The Studio grants you a non-exclusive, non-transferable, revocable, limited license to use the Games for personal, non-commercial purposes.</li><li>Without the Studio’s prior written permission, you may not reproduce, distribute, sell, rent, broadcast or transmit the Games or Content, create derivative works, or reverse engineer, modify or alter them.</li><li>The Games may be used only on your personal device, and you must also comply with applicable law and the Store’s terms of service.</li><li>The Studio may update, modify, maintain or terminate the Games under Article 10.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t6">
+          <h2>Article 6 (Accounts, Guest Use and Account Deletion)</h2>
+<ol><li>You may use the Games as a guest without creating an account. The Studio may assign a device-based identifier to guest users.</li><li>If you use the Games as a guest, your game data and virtual currency may become inaccessible if you change your device, reset it or delete the app, and the Studio does not guarantee recovery. We recommend linking an account before making a purchase.</li><li>You are responsible for managing your account and device. You may not let another person use your account or password, or transfer, lend or sell it.</li><li>You may request deletion of your account at any time. When an account is deleted, its game data, items and virtual currency are deleted and cannot be recovered, without prejudice to any refunds required by applicable law or Store policy.</li><li>For users in Taiwan: after termination of the contract, the Studio retains your account and its electronic records for <strong>at least 30 days</strong>. Where the contract is terminated for reasons not attributable to you, you may apply to continue using the account and its electronic records within that period.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t7">
+          <h2>Article 7 (Paid and Free Virtual Currency — OS Separation and Spend Order)</h2>
+<ol><li><strong>Nature of Gems.</strong> Gems are only the subject of a limited license granted by the Studio for use within the Games. You do not acquire ownership of or a property right in Gems. Gems are not cash, a deposit or stored value, and, except as required by applicable law or Store policy, they cannot be redeemed or exchanged for cash and cannot be transferred, sold or given to another account or a third party.</li><li><strong>Paid Gems and Free Gems.</strong><ul><li>Paid Gems are Gems you purchase for real money through a Store (Google Play or the App Store).</li><li>Free Gems are Gems the Studio grants free of charge through gameplay, events, rewards, promotions and similar means.</li></ul></li><li><strong>OS-specific use.</strong> Paid Gems can be used <strong>only on the OS (Android or iOS) of the Store where they were purchased</strong>. Paid Gems purchased on a different OS cannot be used on the device (OS) you are currently using and are not included in the available balance on your current OS. Free Gems are shared and can be used on any OS.</li><li><strong>Spend order (confirmed).</strong> When you spend Gems in a Game, the Studio <strong>first deducts Paid Gems purchased on the OS you are currently using, and only if those are insufficient deducts Free Gems (shared across OSes)</strong>.</li><li><strong>Balance display.</strong> The Studio lets you view at any time, on the in-game “Gem Breakdown” screen, your Paid Gems (Android), Paid Gems (iOS) and Free Gems balances separately.</li><li><strong>No expiry.</strong> Neither Paid Gems nor Free Gems have an expiry date. This is subject to Article 10 on termination of the Service.</li><li><strong>Clawback on refund.</strong> If a Store refund, cancellation or chargeback occurs, the Studio will (i) first claw back from Paid Gems granted by that Store, (ii) then from Free Gems to the extent necessary, and (iii) if still insufficient, record the shortfall as a refund debt and may restrict your use of the account. The Studio <strong>does not claw back Paid Gems purchased on another OS</strong>.</li><li><strong>Account linking.</strong> Where a user links accounts, the Studio aggregates Paid Gems (by OS) and Free Gems separately for each account.</li><li>You purchase Gems under the Store’s payment policies. Store fees, exchange rates and taxes are governed by the Store and applicable law.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t8">
+          <h2>Article 8 (Purchases, Payment, Withdrawal and Refunds)</h2>
+<ol><li><strong>Payment.</strong> Purchases of paid content and Gems are made through the Store (Google Play or the App Store). Cancellations and refunds follow the Store’s policies and procedures, and the Studio cooperates to the extent required.</li><li><strong>Withdrawal — users in Korea.</strong> A user who has entered into a purchase agreement for paid content may withdraw the offer within <strong>7 days</strong> from the later of the purchase date and the date the content became available, without any fee or penalty.</li><li><strong>Restrictions on withdrawal.</strong> Withdrawal against the Studio’s will is not permitted in the following cases; however, where a purchase consists of divisible content, you may withdraw as to the remaining parts to which a restriction does not apply.<ol><li>Paid content that is used or applied immediately upon purchase;</li><li>Content whose additional benefit has been used, where an additional benefit is provided;</li><li>Content for which opening is regarded as use or whose utility is determined upon opening (including opening capsule-type or Random Item content);</li><li>Where part of supplementary content (currency, points, mileage, items, etc.) granted at purchase has been used;</li><li>Where part of a bundled product has been used and cannot be recovered;</li><li>Content not purchased by you, such as a gift from another person;</li><li>Content that is lost or damaged in whole or in part due to a cause attributable to you;</li><li>Other content for which withdrawal is restricted under applicable law, including the Korean Act on Consumer Protection in Electronic Commerce.</li></ol></li><li><strong>Notice of restrictions and trial use.</strong> For content that cannot be withdrawn under paragraph 3, the Studio clearly marks that fact where you can easily see it, and takes measures so that your exercise of withdrawal rights is not hindered — by providing a trial-use product (such as limited-time use or a trial version) or, where that is difficult, by providing information about the content. If the Studio fails to take such measures, you may withdraw despite the restrictions in paragraph 3.</li><li><strong>Non-conformity.</strong> If paid content differs from its description or advertising, or is performed differently from the purchase agreement, you may withdraw within <strong>3 months</strong> from the date the content became available and within <strong>30 days</strong> from the date you knew or could have known of the fact.</li><li><strong>Refund.</strong> Upon withdrawal, the Studio will promptly recover the paid content and refund the payment within <strong>3 business days</strong>. If the refund is delayed, the Studio will pay statutory late interest under the Korean Act on Consumer Protection in Electronic Commerce and its Enforcement Decree.</li><li><strong>Minors.</strong> Where a minor makes a purchase, the consent of a legal representative is required. The Studio informs users that a minor or their legal representative may cancel an agreement made without such consent; a minor or legal representative may cancel a purchase made without consent, except where cancellation is restricted by law (for example, where the minor purchased with property permitted by the legal representative).</li><li><strong>Erroneous payments.</strong> Where an erroneous payment occurs, the Studio will refund it within 3 business days from receiving the information needed for the refund.</li><li><strong>Users in Taiwan.</strong> Users in Taiwan may terminate the contract within <strong>7 days</strong> after starting the Game by written notice to the Studio, without giving reasons or bearing any cost, and may request a refund of <strong>unused paid points</strong>. On termination, the Studio will, after deducting necessary costs, refund unused paid points or game fees within <strong>30 days</strong> in cash, by credit card, by bill of exchange, by check sent by registered mail or by another method agreed by the parties. (See the ZH-TW tab and its Taiwan Annex for the full text.)</li><li><strong>Users in Japan.</strong> Refund of prepaid payment instruments on termination of the Service and minors’ rights of cancellation for users in Japan are governed by Article 10, Article 11 and the Japanese language tab and its Annex.</li><li><strong>Statutory rights preserved.</strong> This Article does not limit any consumer withdrawal or refund right granted to you by a mandatory law of your country of residence.</li><li><strong>No cash redemption.</strong> Gems and items cannot be exchanged for cash except as required by applicable law or Store policy.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t9">
+          <h2>Article 9 (Random Items and Disclosure of Odds and Costs)</h2>
+<ol><li><strong>What we disclose.</strong> For every Random Item in the Games — including capsule/gacha-style items, synthesis and upgrade items — the Studio discloses:<ol><li>the probability (as a percentage) of each outcome by item type, grade and performance among all items obtainable through the Random Item;</li><li>where the total quantity or period is limited, that total quantity or period;</li><li>where the odds change based on game progress or similar factors, the details of the change;</li><li>where a specific condition (such as a specified number of purchases, openings, upgrades or syntheses) guarantees acquisition, that condition (including a “pity” or guarantee ceiling).</li></ol></li><li><strong>Where we disclose it.</strong> We show the odds directly on the in-game purchase, view or use screen, and publish them at all times on <strong><a href="rates/"><code>https://jinguni.com/rates/</code></a></strong> in a text- and number-searchable form. Advertisements and promotional materials indicate that the Game includes Random Items.</li><li><strong>How odds are shown.</strong> Probabilities are shown as percentages; where the figure is a repeating decimal, it may be rounded at a decimal place at least four places below the first non-zero digit. Where a fraction, function or notation is easier for users to understand than a percentage, that method may be used.</li><li><strong>Changes.</strong> Before changing odds information, the Studio posts the change and its timing on the Game and the website in advance. Where urgent error correction or another unavoidable reason makes prior posting difficult, we post promptly after the reason is resolved.</li><li><strong>Errors.</strong> If an error is found in odds information, the Studio corrects it immediately, notifies users, and provides remedies as required by applicable law and the Operating Policy.</li><li><strong>Users outside Korea.</strong> Additional disclosures for U.S. users, and notices for Singapore and Hong Kong users, are set out in the Annex.</li><li><strong>U.S. users — odds and cost disclosure.</strong> Without limiting the foregoing, for U.S. users:<ol><li>At the point of sale, and in close proximity to any featured or depicted item, the Studio clearly and conspicuously discloses, without requiring additional input from you, (i) the likelihood of obtaining the featured item through the Random Item and (ii) the range of potential total costs in U.S. dollars if you acquired the featured item using only real money.</li><li>At any point of sale of a bundle or package of Gems, the Studio clearly and conspicuously discloses, without requiring additional input from you, (i) the number of Random Item transactions that the bundle or package provides and (ii) the exchange rate in U.S. dollars (or the applicable fiat currency) of that virtual currency for one Random Item transaction.</li><li>The Studio does not misrepresent the odds, prices or features of Random Items, or the likelihood of winning or obtaining any particular item.</li><li>The Studio makes easily accessible on its website and at the game login screen an online notice listing each featured item obtainable through a Random Item, the likelihood of obtaining it, and the range of potential total costs in U.S. dollars if acquired with real money only.</li><li>Where the law requires, or a binding order applicable to the Studio requires, a means to purchase the relevant item directly with real money at the time a Random Item is offered, the Studio will provide such a means.</li></ol></li><li><strong>Singapore users.</strong> We do not make false or misleading claims about the odds or outcome of Random Items. Prizes from paid Random Items are designed for use within the Games only; we do not offer money as a prize or allow prizes to be redeemed or exchanged for money, and prizes are not transferable to other players. (See the Annex.)</li><li><strong>Hong Kong users.</strong> We do not use false trade descriptions and do not omit material information, including the odds of Random Items. Prizes from Random Items are for in-game use only and cannot be redeemed for money. (See the Annex.)</li><li><strong>Age rating.</strong> The ESRB / IARC rating and Interactive Elements for each Game are shown on its store listing. <code>[ESRB rating pending — insert after rating]</code> <code>[Interactive Elements: In-Game Purchases (Includes Random Items) — insert after rating]</code></li></ol>
+        </section>
+        <section class="policy-sec" id="en-t10">
+          <h2>Article 10 (Changes, Suspension and Termination of Service)</h2>
+<ol><li><strong>Changes.</strong> The Studio may change the service for operational or technical reasons and will announce changes in an in-game notice, pop-up or bulletin board before they take effect, except where prior notice is impracticable due to bug fixes, urgent updates or non-material changes.</li><li><strong>Grounds for suspension.</strong> The Studio may suspend all of a service where it is difficult to continue for material business reasons, such as discontinuation of the business through sale, division or merger, expiry of a game service contract, or a significant deterioration in the service’s profitability.</li><li><strong>Notice to users in Korea.</strong> Before suspending all of a service, the Studio will, <strong>at least 30 days before the suspension date</strong>, post the suspension date, reasons and compensation conditions on the Game’s initial screen or a linked screen, and notify users individually by email, SMS or similar means.</li><li><strong>Refunds and refund desk (Korea).</strong> The Studio will refund unused paid items (including Paid Gems) and paid items with remaining periods in accordance with the Korean Content User Protection Guidelines and applicable law. The Studio will maintain a <strong>dedicated refund desk</strong> (email: <code>jingunistudio@gmail.com</code>) and other customer channels for <strong>at least 30 days after the suspension</strong> to carry out refunds.</li><li><strong>Users in Taiwan.</strong> Where the Studio stops operating the Game and terminates the contract, it will announce this on the homepage, game login page and purchase page and notify users who registered contact details <strong>at least 30 days before termination</strong>. If notice is not given within that period, the Studio will refund unused paid points or game fees without deducting necessary costs and provide reasonable compensation (for example, in-game compensation). (See the ZH-TW tab and its Taiwan Annex.)</li><li><strong>Users in Japan.</strong> Where termination of the Service constitutes discontinuation of the issuance business of a prepaid payment instrument (Paid Gems) under the Japanese Payment Services Act (資金決済法), the Studio will refund the unused balance of Paid Gems to holders in accordance with Article 20 of that Act, following the prescribed procedure, including public notice of the refund and an application period of <strong>at least 60 days</strong>. Free Gems are not refundable.</li><li><strong>Other regions.</strong> For users elsewhere, the Studio will announce termination on its website a reasonable period in advance.</li><li><strong>Local data.</strong> Game data stored on your device may be lost if you change devices, delete the app or reset data. The Studio does not provide separate server backups (except to the extent an account-linking feature provides).</li><li><strong>Connection quality (Taiwan).</strong> Where the Studio plans in advance to suspend all or part of the service for system or hardware maintenance, it will announce this on the website <strong>7 days before</strong>. Where a user cannot connect due to a cause attributable to the Studio, the Studio will promptly correct or repair the issue and return fees or in-game items deducted during the unavailable period, or provide other reasonable compensation.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t11">
+          <h2>Article 11 (User Obligations and Prohibited Conduct)</h2>
+<ol><li>You must comply with these Terms, the Operating Policy, applicable law and the Store’s terms of service.</li><li>You must not:<ol><li>enter false information when applying for or changing account information;</li><li>sell, give, transfer, lend or acquire accounts, characters, items or in-game currency (Gems) by any means not provided by the Studio;</li><li>impersonate Studio staff or operators, or use another person’s name or account without authorization;</li><li>use another person’s credit card or payment method without authorization, or make payments by fraudulent means;</li><li>collect, store, post or distribute another user’s personal information without authorization;</li><li>engage in or induce gambling or similar speculative conduct, exchange or post obscene or indecent information, or send or distribute content that causes disgust or fear;</li><li>use the service without authorization for profit, business, advertising, promotion, political activity or election campaigning, or for any purpose other than its intended use;</li><li>reproduce, distribute or commercially exploit information obtained through the service without authorization, or exploit bugs;</li><li>defraud others or cause damage to others;</li><li>infringe the intellectual property rights, portrait rights or reputation of the Studio or others;</li><li>transmit or distribute viruses or malicious code, or interfere with the normal operation of the service;</li><li>without the Studio’s permission, modify or alter the application, insert other programs, hack or reverse engineer servers, leak or alter source code or data, build a separate server, or alter or misappropriate part of the website to impersonate the Studio;</li><li>use automation programs, macros, unofficial programs or scripts, or circumvent or interfere with the service’s security or access restrictions;</li><li>otherwise violate applicable law or public order and morals.</li></ol></li><li>Where a minor makes a paid purchase, the consent of a legal representative is required, and cancellation of a minor’s purchase is governed by applicable law and Store policy. For U.S. users: if you are under 18 (or the age of majority where you live), you represent that your parent or legal guardian has consented to your purchases.</li><li>If you breach this Article, the Studio may, under the Operating Policy, issue a warning, restrict certain permissions, suspend your use or terminate your account, and may report the matter to the competent authorities where necessary. For users in Taiwan, the procedure in the Taiwan Annex applies (for example, a first opportunity to remedy for a first violation and a restriction of no more than 7 days per instance).</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t12">
+          <h2>Article 12 (Intellectual Property)</h2>
+<ol><li>All intellectual property rights in the Games and Content, including copyrights, trademarks and design rights, belong to the Studio or their rightful owners.</li><li>These Terms grant you only the right to use the Games and do not transfer ownership of the Content.</li><li>Without the Studio’s prior written consent, you may not reproduce, distribute, transmit, edit or create derivative works from the Games or Content.</li><li>If you post or upload content in in-game communities or similar features, you grant the Studio permission to use it for operating, improving and promoting the service. You may delete such content at any time.</li><li>The Studio receives and handles reports of intellectual property infringement (contact: <code>jingunistudio@gmail.com</code>).</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t13">
+          <h2>Article 13 (Limitation of Liability)</h2>
+<ol><li>The Studio is not liable for damage caused by events beyond its reasonable control, such as natural disasters, war, calamity, national emergencies, device or network failures, operating system changes, Store policy changes or hacking.</li><li>The Studio is not liable for damage caused by maintenance, replacement or periodic inspection of service facilities, except where caused by the Studio’s intent or negligence.</li><li>The Studio is not liable for service interruptions caused by your act or omission, or for third-party payments resulting from your failure to manage your device password or payment password.</li><li>The Studio is not liable for damage arising in connection with services provided free of charge, except where caused by the Studio’s intent or gross negligence.</li><li>Nothing in this Article excludes or limits the Studio’s liability for damage caused by its intent or gross negligence, or liability under mandatory law.</li><li>The Studio is not liable for lost expected profits or for loss of in-game data (levels, items, currency, etc.), except where caused by the Studio’s intent or negligence.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t14">
+          <h2>Article 14 (Indemnification)</h2>
+<ol><li>If the Studio or a user breaches these Terms and causes damage to the other party, it is liable to compensate for that damage to the extent of its intent or negligence.</li><li>The Studio’s liability is governed by applicable law and is not limited to the user’s disadvantage beyond what applicable law permits.</li><li>If you breach these Terms or misuse the service and cause damage to the Studio or a third party, you are liable to compensate for that damage.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t15">
+          <h2>Article 15 (Privacy and Third-Party Services)</h2>
+<ol><li>The Studio processes personal information in accordance with applicable law, including the Korean Personal Information Protection Act, and its <strong>Privacy Policy</strong> (<a href="privacy.html"><code>privacy.html</code></a>).</li><li>Store payments are processed by Google (Google Play Billing) and Apple (App Store); the Studio does not collect or retain payment method details such as card numbers.</li><li>Third-party services such as advertising (including Google AdMob), Stores and affiliate services are governed by the relevant third party’s terms and privacy policy. See the Privacy Policy for details.</li><li>The Games are not directed to children under 14, and the Studio does not knowingly collect personal information from children. For U.S. users, the Studio complies with COPPA (children under 13).</li><li>For users in Taiwan, the Studio displays the game rating and warnings in accordance with the Taiwan Annex.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t16">
+          <h2>Article 16 (Governing Law and Jurisdiction)</h2>
+<ol><li>These Terms are governed by and construed under the <strong>laws of the Republic of Korea</strong>.</li><li>If a dispute arises in connection with these Terms or use of the service, the parties will consult in good faith; if no agreement is reached, the dispute will be resolved by the <strong>court with jurisdiction under the Korean Civil Procedure Act</strong>.</li><li>Notwithstanding paragraph 2, you do not waive any right to use a consumer dispute resolution body or a competent court in your country of residence where granted by a mandatory law of that country.</li><li>Where a third-party dispute resolution body mediates a dispute between the Studio and a user, the Studio will faithfully verify the measures it has taken, such as restrictions on use.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t17">
+          <h2>Article 17 (Mandatory Rights of Users Resident Abroad)</h2>
+<ol><li>Nothing in these Terms excludes or limits any right granted to you by a mandatory consumer protection law of your country of residence (for example, the Japanese Consumer Contract Act and Payment Services Act, Taiwan’s Consumer Protection Act, U.S. federal and state consumer protection laws, the Singapore Consumer Protection (Fair Trading) Act, and the Hong Kong Trade Descriptions Ordinance).</li><li>To the extent a provision of these Terms conflicts with such mandatory law, that provision does not apply and the mandatory law applies.</li><li>Where the law of your country requires an interpretation favorable to you, local-language disclosure or a particular forum, the Studio will comply.</li></ol>
+        </section>
+        <section class="policy-sec" id="en-t18">
+          <h2>Article 18 (Contact and Business Information)</h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Details</th></tr></thead><tbody><tr><td>Business name</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>Representative</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>Address</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>Telephone</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>Business registration number</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>Mail-order sales reporting number</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>Email (support)</td><td><code>jingunistudio@gmail.com</code> (open 24 hours)</td></tr><tr><td>Privacy officer</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>Website</td><td><a href="index.html"><code>https://jinguni.com/</code></a></td></tr><tr><td>Response time</td><td>Within <code>[확인 필요]</code> business days</td></tr></tbody></table></div>
+<p>For questions about the Games or these Terms, please email the support address above.</p>
+        </section>
+        <section class="policy-sec" id="en-t19">
+          <h2>Article 19 (Supplementary Provisions)</h2>
+<ol><li>These Terms take effect on <strong><code>[시행일 입력]</code></strong>.</li><li>The previous Terms (effective December 30, 2026) are replaced by these Terms.</li></ol>
+        </section>
+        <section class="policy-sec annex" id="en-annex">
+          <h2>Annex — Notices for U.S. / Singapore / Hong Kong Users (EN)</h2>
+<h3>For U.S. Users</h3>
+<ul><li><strong>Odds and real costs.</strong> Odds for every Random Item and the range of potential total costs in U.S. dollars are published at <a href="rates/"><code>https://jinguni.com/rates/</code></a> and at the point of sale. At any point of sale for a Gem bundle or package, we disclose the number of Random Item transactions the bundle provides and the exchange rate in U.S. dollars (or applicable fiat currency) per single transaction. We do not misrepresent odds, prices or features.</li><li><strong>ESRB / IARC.</strong> <code>[ESRB rating pending — insert after rating]</code> · <code>[Interactive Elements: In-Game Purchases (Includes Random Items) — insert after rating]</code>. Check the store listing for the rating and Interactive Elements assigned to each Game.</li><li><strong>Children and teens.</strong> The Games are not directed to children under 13, and we comply with the Children’s Online Privacy Protection Act (COPPA). If you are under 18 (or the age of majority in your state), your parent or legal guardian must consent to your purchases.</li><li><strong>Your rights.</strong> We do not require you to accept binding arbitration or to waive class-action rights. Your rights under federal and state consumer protection laws are not limited by these Terms, and nothing prevents you from using small claims court or a consumer protection agency where available.</li><li><strong>Automatic renewals.</strong> If a subscription is offered, the price, term, renewal date and cancellation method are shown before purchase, and you can cancel through the Store’s account settings.</li></ul>
+<h3>For Singapore Users</h3>
+<ul><li><strong>CPFTA.</strong> Under the Consumer Protection (Fair Trading) Act 2003, making false or misleading claims about goods or services — including the odds of obtaining a particular item through a Random Item — is an unfair practice. You may approach the Consumers Association of Singapore (CASE) for assistance; CASE may refer cases to the Competition and Consumer Commission of Singapore (CCS).</li><li><strong>Gambling Control Act 2022.</strong> Prizes from paid Random Items are designed for use within the Games only. We do not offer money as a prize, allow prizes to be redeemed or exchanged for money, or allow prize tokens to be transferred to other players. The Games do not involve prohibited games such as mahjong or poker.</li></ul>
+<h3>For Hong Kong Users</h3>
+<ul><li><strong>Trade Descriptions Ordinance (Cap. 362).</strong> We do not apply a false trade description to the Games or Content, and we do not omit material information (including the odds of Random Items) in a way that misleads consumers. We disclose odds in accordance with Article 9 and the Hong Kong Annex on the website.</li><li><strong>Gambling Ordinance (Cap. 148).</strong> Prizes from Random Items are for in-game use only and cannot be redeemed for money or transferred.</li><li><strong>Consumer Council.</strong> If you have a complaint about a transaction, you may contact the Consumer Council for conciliation, or the Customs and Excise Department for suspected unfair trade practices.</li><li><strong>Personal data.</strong> Personal data is handled in accordance with the Personal Data (Privacy) Ordinance (Cap. 486) and our Privacy Policy.</li></ul>
+        </section>
+      </article>
+
+      <article class="lang-block terms-doc" lang="ja" data-doc="ja">
+        <p class="terms-effective"><strong>施行日: [시행일 입력]</strong></p>
+        <div class="doc-intro">
+<p>この利用規約は、ジングニスタジオ（以下「当スタジオ」）が Google Play、App Store 等を通じて提供するモバイルゲームおよびこれに関連するサービス（以下「本サービス」）の利用条件等を定めるものです。</p>
+        </div>
+        <section class="policy-sec" id="ja-t1">
+          <h2>第1条（目的及び適用）</h2>
+<ol><li>本規約は、当スタジオが提供するモバイルゲームおよび関連サービス（以下「本ゲーム」）の利用条件および手続、当スタジオと利用者との間の権利・義務および責任事項を定めることを目的とします。</li><li>本規約は、『ヴェラノア年代記』『風わたる騎士団』『ダンジョンブレイズ』『スタジアムナイト・カードベースボール』および当スタジオが追加で提供するすべてのゲームに適用されます。</li><li>利用者は、本ゲームをインストール・起動し、または本サービスを利用することにより、本規約に同意したものとみなします。</li><li>国ごとの必須表示は、各言語タブ末尾の別添に定めるとおりとし、別添は本規約の一部を構成します。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t2">
+          <h2>第2条（定義）</h2>
+<p>本規約において、次の各号の用語の意義は、当該各号に定めるところによります。</p>
+<ol><li><strong>「当スタジオ」</strong>とは、ジングニスタジオをいいます。</li><li><strong>「利用者」</strong>とは、本規約に従って本ゲームをインストールし、または利用する方（ゲスト利用者を含みます）をいいます。</li><li><strong>「本ゲーム」</strong>とは、当スタジオが Google Play、App Store 等を通じて提供するすべてのモバイルゲームアプリおよび関連サービスをいいます。</li><li><strong>「コンテンツ」</strong>とは、本ゲームのコード、グラフィック、音楽・音響、ストーリー、キャラクター、UI、ゲーム内アイテム・通貨等、本ゲームに含まれるすべての要素をいいます。</li><li><strong>「ストア」</strong>とは、Google Play、App Store 等、本ゲームのダウンロード・インストール・決済を行うことができる電子商取引環境をいいます。</li><li><strong>「OS」</strong>とは、利用者が本ゲームを実行する端末のオペレーティングシステム（Android または iOS 等）をいいます。</li><li><strong>「ジェム」</strong>とは、本ゲーム内で使用する仮想通貨をいい、<strong>「有償ジェム」</strong>と<strong>「無償ジェム」</strong>に区分されます。<ul><li><strong>「有償ジェム」</strong>とは、利用者がストアで対価を支払って購入し付与されたジェムであって、購入したストアの OS（Android または iOS）でのみ利用できるものをいいます。</li><li><strong>「無償ジェム」</strong>とは、ゲームプレイ、イベント、報酬、キャンペーン等により当スタジオが無償で付与したジェムであって、OS を問わず共通で利用できるものをいいます。</li></ul></li><li><strong>「ランダム型アイテム」</strong>とは、具体的な種類・効果・性能等が偶然の要素によって決まるゲーム内アイテム（ジェムを使用した購入・抽選・合成・強化等を含みます）をいいます。</li><li><strong>「アカウント」</strong>とは、利用者の識別および本ゲームの利用のために当スタジオまたはストアが付与・連携する情報をいいます。</li><li><strong>「運営ポリシー」</strong>とは、ゲームごとの運営基準、禁止行為、制裁基準等、当スタジオが本サービスの運営のために定めるポリシーをいいます。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t3">
+          <h2>第3条（規約の効力・掲示及び変更）</h2>
+<ol><li>当スタジオは、本規約を本ゲーム内の設定・ヘルプ領域またはそのリンク画面、当スタジオのウェブサイト（<a href="index.html"><code>https://jinguni.com/</code></a>）に掲示します。サービス終了、申込みの撤回、返金、責任の制限等重要な内容は、太字または別のリンク画面等により分かりやすく表示します。</li><li>当スタジオは、関係法令に違反しない範囲で本規約を変更することができます。変更する場合は、適用日・変更内容・変更理由を明記し、<strong>適用日の7日前</strong>までに掲示し、利用者にとって不利または重要な変更については<strong>適用日の30日前</strong>までに掲示し、変更前後の内容を分かりやすく比較して表示します。</li><li>当スタジオは、前項の掲示とともに、利用者が登録・提供した連絡先（電子メール、SMS 等）に個別に通知します（プッシュ通知を除く）。</li><li>当スタジオは、改正規約の施行日までに利用者が拒否の意思を示さない場合、改正規約に同意したものとみなすことができる旨を掲示します。同意しない利用者は、利用契約を解除することができます。</li><li>台湾等、利用者の居住地の法令が規約の変更について別の手続（事前通知、異議期間等）を定めている場合は、当該手続に従います。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t4">
+          <h2>第4条（言語の優先順位）</h2>
+<ol><li>本規約は、日本語、韓国語、英語、中国語（繁体字）で提供されます。</li><li>各言語版の解釈・適用に相違がある場合は、<strong>韓国語版が優先</strong>します。各言語版は情報提供の目的で提供される翻訳であり、韓国語版は翻訳版によって変更されません。</li><li>ただし、利用者の居住地の強行法規により利用者に有利な解釈が必要な場合、または日本の「資金決済法」・「特定商取引法」、台湾の「網路連線遊戲服務定型化契約應記載及不得記載事項」等により現地語での表示・提供が必要な事項については、当該言語版がその効力を有します。</li><li>本規約の条項の意味が不明確な場合は、関係法令に従い、利用者に有利に解釈します。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t5">
+          <h2>第5条（利用許諾）</h2>
+<ol><li>当スタジオは、利用者に対し、本ゲームを個人的・非商業的な目的で利用できる、非独占的・譲渡不能・撤回可能な制限的利用権を許諾します。</li><li>利用者は、当スタジオの事前の書面による許諾なく、本ゲームやコンテンツを複製・配布・販売・貸与・放送・送信し、二次的著作物を作成し、またはリバースエンジニアリング・改変・変形することはできません。</li><li>本ゲームは利用者ご自身の端末でのみ利用でき、利用者は関係法令およびストアの利用規約もあわせて遵守する必要があります。</li><li>当スタジオは、本ゲームのアップデート、機能変更、メンテナンス、サービス終了を行うことがあります。この場合は第10条に従います。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t6">
+          <h2>第6条（アカウント、ゲスト利用及びアカウント削除）</h2>
+<ol><li>利用者は、アカウントを作成せずにゲスト（匿名）として本ゲームを利用することができます。当スタジオは、ゲスト利用者に端末ごとの識別子を付与することがあります。</li><li>ゲスト利用の場合、端末の変更、端末の初期化、アプリの削除等によりゲームデータや仮想通貨にアクセスできなくなることがあり、当スタジオはその復旧を保証しません。決済の前にアカウント連携を推奨します。</li><li>アカウントおよび端末の管理責任は利用者にあります。利用者は、自己のアカウント・パスワードを第三者に利用させ、または譲渡・貸与・売買することはできません。</li><li>利用者は、いつでもアカウントの削除を申請することができます。アカウントの削除により、当該アカウントのゲームデータ・アイテム・仮想通貨は削除され、復旧できません。ただし、関係法令およびストアのポリシーに基づく返金を制限するものではありません。</li><li>台湾の利用者について、契約終了後、当スタジオはアカウントおよびこれに付随する電磁的記録を<strong>30日以上</strong>保存し、利用者の責めに帰さない事由により契約が終了した場合、利用者はその期間内に継続利用を申請してアカウントおよび電磁的記録を引き続き利用することができます。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t7">
+          <h2>第7条（有償ジェムと無償ジェム — OS別の分離及び消費順序）</h2>
+<ol><li><strong>仮想通貨の性質</strong>. ジェムは、本ゲーム内での利用のために当スタジオが許諾する制限的ライセンスの対象にすぎず、利用者はジェムに対する所有権または財産権を有しません。ジェムは現金・預金等の保存価値とはみなされず、関係法令またはストアのポリシーが認める場合を除き、現金への還元・換金、他のアカウントまたは第三者への譲渡・販売・贈与はできません。</li><li><strong>有償ジェムと無償ジェムの区分</strong>.<ul><li>有償ジェムは、利用者がストア（Google Play または App Store）で対価を支払って購入し付与されたジェムです。</li><li>無償ジェムは、ゲームプレイ、イベント、報酬、キャンペーン等により当スタジオが無償で付与したジェムです。</li></ul></li><li><strong>OS別の利用範囲</strong>. 有償ジェムは、<strong>購入したストアの OS（Android または iOS）でのみ</strong>利用できます。別の OS で購入した有償ジェムは、現在利用中の端末（OS）では利用できず、現在の OS の利用可能残高に合算されません。無償ジェムは OS を問わず共通で利用できます。</li><li><strong>消費順序（確定）</strong>. 利用者が本ゲーム内でジェムを消費する場合、当スタジオは<strong>現在利用中の OS の有償ジェムから優先して消費し、不足分のみ無償ジェム（OS 共通）を消費します</strong>。</li><li><strong>残高の確認</strong>. 当スタジオは、アプリ内の「ジェムの内訳」画面で、有償ジェム（Android）、有償ジェム（iOS）、無償ジェムの残高を区分して常時確認できるようにします。</li><li><strong>有効期限</strong>. 有償ジェムおよび無償ジェムには、別途の有効期限を設けません。ただし、サービス終了の場合は第10条に従います。</li><li><strong>返金時の回収順序</strong>. ストアによる返金・取消・支払取消（チャージバック等）が発生した場合、当スタジオは、①当該付与が行われたストアの有償ジェムから先に回収し、②不足する場合は無償ジェムから回収し、③なお不足する場合はその不足分を返金債務として記録し、当該アカウントの利用を制限することがあります。当スタジオは、<strong>別の OS の有償ジェムは回収しません</strong>。</li><li><strong>アカウント連携時</strong>. 同一の利用者が複数のアカウントを連携する場合、当スタジオはアカウントごとの有償ジェム（OS別）および無償ジェムをそれぞれ合算して管理します。</li><li>利用者はストアの決済ポリシーに従ってジェムを購入し、ストアの手数料・為替レート・税等はストアおよび関係法令に従います。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t8">
+          <h2>第8条（購入・決済、申込みの撤回及び返金）</h2>
+<ol><li><strong>決済</strong>. 本ゲーム内の有料コンテンツおよびジェムの購入・決済はストア（Google Play、App Store）を通じて行われ、決済の取消・返金はストアのポリシーおよび手続に従います。当スタジオは、ストアの返金ポリシーに従い必要な範囲で協力します。</li><li><strong>申込みの撤回（韓国の利用者）</strong>. 有料コンテンツの購入契約を締結した利用者は、購入契約日とコンテンツ利用可能日のいずれか遅い日から<strong>7日以内</strong>に、別途の手数料・違約金を負担することなく申込みを撤回することができます。</li><li><strong>申込みの撤回の制限</strong>. 次の各号の場合は、当スタジオの意思に反して申込みを撤回することはできません。ただし、可分コンテンツで構成される購入契約の場合は、撤回が制限されない残りの部分について撤回することができます。<ol><li>購入後直ちに使用・適用される有料コンテンツ</li><li>追加特典が提供される場合に、当該追加特典が使用されたコンテンツ</li><li>開封行為を使用とみなし、または開封時に効用が決まるコンテンツ（カプセル型・ランダム型コンテンツの開封を含む）の開封行為があった場合</li><li>購入時に付与される付加コンテンツ（通貨、ポイント、マイレージ、アイテム等）の一部を使用した場合</li><li>セット販売されたコンテンツの一部が使用され、回収が不可能な場合</li><li>第三者からの贈答等、利用者が購入していないコンテンツ</li><li>利用者の責めに帰する事由により、その全部または一部が滅失・損傷したコンテンツ</li><li>その他、韓国の「電子商取引等における消費者保護に関する法律」等の関係法令により申込みの撤回が制限されるコンテンツ</li></ol></li><li><strong>制限事由の表示および試用措置</strong>. 当スタジオは、第3項各号により申込みの撤回ができないコンテンツについて、その旨を利用者が容易に知ることができる場所に明確に表示し、当該コンテンツの試用商品を提供（一時的利用の許容、体験版の提供等）し、またはそれが困難な場合はコンテンツに関する情報を提供することにより、撤回権の行使が妨げられないようにします。当スタジオがこれらの措置を取らない場合、第3項の制限事由にもかかわらず、利用者は申込みを撤回することができます。</li><li><strong>表示・広告との不一致</strong>. 購入した有料コンテンツの内容が表示・広告の内容と異なり、または購入契約の内容と異なって履行された場合、利用者は、当該コンテンツが利用可能となった日から<strong>3か月以内</strong>、その事実を知った日または知ることができた日から<strong>30日以内</strong>に申込みを撤回することができます。</li><li><strong>返金</strong>. 申込みの撤回が行われた場合、当スタジオは遅滞なく当該有料コンテンツを回収し、<strong>3営業日以内</strong>に代金を返金します。返金が遅延した場合、当スタジオは「電子商取引等における消費者保護に関する法律」および同法施行令で定める利率を乗じた遅延利息を支払います。</li><li><strong>未成年者</strong>. 未成年者が決済する場合、法定代理人の同意が必要です。当スタジオは、法定代理人の同意がない場合、未成年者本人または法定代理人が契約を取り消すことができる旨を周知し、未成年者が法定代理人の同意なく購入契約を締結した場合、未成年者本人または法定代理人は契約を取り消すことができます。ただし、法定代理人が範囲を定めて処分を許した財産で購入した場合等、法令上取消しが制限される場合は除きます。</li><li><strong>過誤払い</strong>. 過誤払いが発生した場合、当スタジオはこれを返金し、返金に必要な情報を受領した日から3営業日以内に返金します。</li><li><strong>台湾の利用者</strong>. 台湾の利用者は、ゲーム開始後<strong>7日以内</strong>に書面で当スタジオに通知し、理由を述べ、または費用を負担することなく本契約を解除することができ、<strong>未使用の有料購入ポイント</strong>の返金を請求することができます。契約終了時、当スタジオは必要費用を控除した後、<strong>30日以内</strong>に未使用の有料購入ポイントまたはゲーム費用を現金・クレジットカード・為替手形・書留小切手または双方が同意する方法により返還します。</li><li><strong>日本の利用者</strong>. 日本の利用者に適用される前払式支払手段の払戻し（サービス終了時）および未成年者の取消権は、第10条、第11条および日本語版別添に従います。</li><li><strong>強行法規上の権利</strong>. 本条は、利用者の居住地の強行法規に基づく消費者の撤回・返金の権利を制限しません。</li><li><strong>現金化の禁止</strong>. ジェムおよびアイテムは、関係法令またはストアのポリシーに基づく場合を除き、現金に交換することはできません。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t9">
+          <h2>第9条（ランダム型アイテム及び提供割合・費用情報の表示）</h2>
+<ol><li><strong>表示事項</strong>. 当スタジオは、本ゲーム内のランダム型アイテム（カプセル型・ガチャ型、合成型、強化型等の提供方式を含む）について、次の各号の情報を表示します。<ol><li>ランダム型アイテムを通じて提供されるすべてのアイテムの種類・等級・性能別の提供割合（百分率）</li><li>提供総数または期間が限定されている場合、その総数または期間</li><li>ゲームの進行状況等により提供割合が変更される場合、その変更内容</li><li>一定回数以上の購入・開封・強化・合成等の特定条件を満たすと確実に取得できる場合、その条件（いわゆる「天井」を含む）</li></ol></li><li><strong>表示場所</strong>. 当スタジオは、提供割合の情報を本ゲーム内の購入・閲覧・使用画面に直接表示し、当スタジオのウェブサイト <strong><a href="rates/"><code>https://jinguni.com/rates/</code></a></strong> に文字列・数字列で検索可能な形で常時掲載します。広告・宣伝物には、ランダム型アイテムが含まれている旨を表示します。</li><li><strong>表示方法</strong>. 提供割合は百分率で表示し、無限小数の場合は、最初に0でない数字が現れる桁より4桁以上低い小数位で四捨五入して表示することができます。百分率より分数・関数・文字等で表示する方が利用者にとって分かりやすい場合は、その方法で表示することができます。</li><li><strong>変更の告知</strong>. 当スタジオは、提供割合の情報を変更しようとする場合、変更内容および変更時期をあらかじめ当該ゲームおよびウェブサイトに掲載します。ただし、緊急のエラー修正等、あらかじめ掲載することが困難なやむを得ない事情がある場合は、その事情が解消した後、遅滞なく掲載します。</li><li><strong>誤りの処理</strong>. 提供割合の情報に誤りが発見された場合、当スタジオは直ちに訂正し、利用者に周知し、必要に応じて関係法令および運営ポリシーに従い補償します。</li><li><strong>海外の利用者</strong>. 米国の利用者に対する提供割合・費用・為替レートの表示、シンガポール・香港の利用者への告知、台湾の利用者に対する機会当選の表示は、別添に従います。</li><li><strong>景品表示法への対応</strong>. 当スタジオは、有料のランダム型アイテムの提供について、実際のものより著しく優良または有利と誤認させる表示をせず、景品表示法その他の関係法令および業界ガイドライン（一般社団法人日本オンラインゲーム協会のガイドライン等）を踏まえ、提供割合・提供数・期間・変更条件等を分かりやすく表示します。</li><li><strong>年齢別レーティング</strong>. 各ゲームの年齢別レーティングおよび表示は、各ストアの掲載情報に従います。<code>[ESRB rating pending — insert after rating]</code></li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t10">
+          <h2>第10条（サービスの変更・中断及び終了）</h2>
+<ol><li><strong>変更</strong>. 当スタジオは、円滑なゲーム提供のため、運営上または技術上の必要に応じて本サービスを変更することができ、変更前に本ゲーム内のお知らせポップアップ・掲示板等に掲載します。ただし、バグ・エラーの修正、緊急アップデート等やむを得ない場合、または重要な変更ではない場合は事後に掲載することができます。</li><li><strong>中断の事由</strong>. 当スタジオは、営業譲渡・分割・合併等による事業の廃止、ゲーム提供契約の満了、当該サービスの著しい収益悪化等、経営上の重大な事由により本ゲームのサービスを継続することが困難な場合、本サービスの全部を中断することができます。</li><li><strong>中断の告知（韓国）</strong>. 当スタジオは、本サービスの全部を中断する場合、<strong>中断日の30日前</strong>までに中断日・中断事由・補償条件等を本ゲームのアプリ初期画面またはそのリンク画面に掲載し、電子メール・SMS 等により利用者に個別に通知します。</li><li><strong>返金および返金窓口（韓国）</strong>. 当スタジオは、未使用または利用期間が残っている有料アイテム（有償ジェムを含みます）について、韓国の「コンテンツ利用者保護指針」等の関係法令に従い返金します。当スタジオは、<strong>サービス中断後30日以上の期間</strong>を定め、その期間中に返金手続を実施するための<strong>専用窓口</strong>（メール: <code>jingunistudio@gmail.com</code>）等の顧客対応手段を設けて運営します。</li><li><strong>台湾の利用者</strong>. 当スタジオは、本サービスの運営を停止して契約を終了する場合、<strong>終了の30日以上前</strong>にホームページ・ゲームログインページ・購入ページに掲載し、アカウント登録時に連絡先を登録した利用者に通知します。この期間を守らなかった場合、必要費用を控除することなく未使用の有料購入ポイントまたはゲーム費用を返還し、合理的な補償（他のゲーム内補償等）を提供します。</li><li><strong>日本の利用者</strong>. 本サービスの終了が「資金決済法」上の前払式支払手段（有償ジェム）の発行業務の廃止に該当する場合、当スタジオは、同法第20条に従い、保有者に対して未使用の有償ジェムの残高を払い戻します。この場合、払戻しの公告および<strong>60日以上</strong>の申出期間等、定められた手続によります。無償ジェムは払戻しの対象外です。</li><li><strong>その他の地域</strong>. その他の利用者に対しては、サービス終了前の相当な期間前にウェブサイト等で告知します。</li><li><strong>ローカルデータ</strong>. 端末の変更、アプリの削除、データの初期化等により、端末に保存されたゲームデータが失われることがあります。当スタジオは、別途のサーバーバックアップを提供しません（アカウント連携機能がある場合はその範囲によります）。</li><li><strong>接続品質（台湾）</strong>. 当スタジオは、システム・ハードウェア設備の事前に予定された停止を行う場合、7日前にオンラインで告知します。当スタジオの責めに帰する事由により利用者が接続できない場合、直ちに訂正・復旧し、その期間に控除された利用料・ゲームアイテムを返還し、または合理的な補償を行います。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t11">
+          <h2>第11条（利用者の義務及び禁止行為）</h2>
+<ol><li>利用者は、本規約、運営ポリシー、関係法令およびストアの利用規約を遵守しなければなりません。</li><li>利用者は、次の行為を行ってはなりません。<ol><li>利用申込みまたは情報変更の際に虚偽の事実を記載する行為</li><li>当スタジオが提供しない方法により、アカウント・キャラクター・アイテム・ゲーム通貨（ジェム）等を売買・贈与・譲渡・貸与し、または取得・利用する行為</li><li>当スタジオの従業員・運営者を名乗り、または他人の名義・アカウントを冒用する行為</li><li>他人のクレジットカード・決済手段を不正に使用し、または不正な方法で決済する行為</li><li>他の利用者の個人情報を無断で収集・保存・掲載・流布する行為</li><li>賭博等の射幸行為を行い、または誘引する行為、わいせつ・低俗な情報を交換・掲載し、不快感・恐怖心を引き起こす内容を送信・流布する行為</li><li>本サービスを無断で営利・営業・広告・宣伝・政治活動・選挙運動等、本来の用途以外に利用する行為</li><li>本サービスを通じて得た情報を無断で複製・流通・商業的に利用し、またはバグを悪用する行為</li><li>他人を欺いて利益を得、または他人に損害を与える行為</li><li>当スタジオまたは他人の知的財産権・肖像権・名誉を侵害する行為</li><li>ウイルス・悪意のあるコード等を送信・流布し、または本サービスの正常な運営を妨げる行為</li><li>当スタジオの許諾なく、アプリケーションを変更・改造し、他のプログラムを追加・挿入し、サーバーをハッキング・リバースエンジニアリングし、ソースコード・データを流出・変更し、別のサーバーを構築し、またはウェブサイトの一部を無断で変更・盗用して当スタジオを名乗る行為</li><li>自動化プログラム・マクロ・非公式プログラム・スクリプトを使用し、または本サービスのセキュリティ・アクセス制限を回避・妨害する行為</li><li>その他、関係法令に違反し、または公序良俗に反する行為</li></ol></li><li>未成年者が有料決済を行う場合、法定代理人の同意が必要であり、未成年者の決済の取消しは関係法令およびストアのポリシーに従います。</li><li>当スタジオは、利用者が本条に違反した場合、運営ポリシーに従い、警告、一部権限の制限、利用停止、アカウント解約等の措置を取ることができ、必要に応じて関係機関に通報することができます。台湾の利用者については、別添「台灣使用者重要告知」の手続（初回違反時の改善通知、利用制限は1回あたり7日以内等）に従います。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t12">
+          <h2>第12条（知的財産権）</h2>
+<ol><li>本ゲームおよびコンテンツに関する著作権、商標権、意匠権等のすべての知的財産権は、当スタジオまたは正当な権利者に帰属します。</li><li>本規約は、利用者に本ゲームを利用する権利のみを許諾するものであり、コンテンツの所有権を移転するものではありません。</li><li>利用者は、当スタジオの事前の書面による同意なく、本ゲームおよびコンテンツを複製・配布・送信・編集し、または二次的著作物を作成する等して利用することはできません。</li><li>利用者が本ゲーム内のコミュニティ等に掲載・アップロードした内容がある場合、利用者は、当スタジオが本サービスの運営・改善・宣伝の目的の範囲でこれを利用することを許諾します。ただし、利用者はいつでも当該内容を削除することができます。</li><li>当スタジオは、知的財産権の侵害通報を受け付け、処理します（連絡先: <code>jingunistudio@gmail.com</code>）。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t13">
+          <h2>第13条（責任の制限）</h2>
+<ol><li>当スタジオは、天災地変、戦争、災害、国家非常事態、端末・通信の障害、OS の変更、ストアのポリシー変更、ハッキング等、当スタジオが合理的に制御できない事由により生じた損害について責任を負いません。</li><li>当スタジオは、サービス設備の保守・交換・定期点検等により生じた損害について責任を負いません。ただし、当スタジオの故意または過失がある場合はこの限りではありません。</li><li>利用者の故意または過失による本サービスの利用障害、端末のパスワード・決済パスワードの管理不備による第三者の決済について、当スタジオは責任を負いません。</li><li>当スタジオは、無償で提供される本サービスに関連して生じた損害について責任を負いません。ただし、当スタジオの故意または重大な過失がある場合はこの限りではありません。</li><li>本条のいずれの項も、当スタジオの故意・重過失による損害、関係強行法規違反に基づく責任を免除し、または制限するものではありません。</li><li>当スタジオは、利用者が期待する利益を得られなかったこと、または喪失したこと、利用者のゲーム内データ（レベル・アイテム・通貨等）の損失について責任を負いません。ただし、当スタジオの故意または過失がある場合はこの限りではありません。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t14">
+          <h2>第14条（損害賠償）</h2>
+<ol><li>当スタジオまたは利用者が本規約に違反して相手方に損害を与えた場合、故意または過失がある範囲でその損害を賠償する責任を負います。</li><li>当スタジオの損害賠償責任は関係法令に従い、関係法令が認める範囲を超えて利用者に不利に制限しません。</li><li>利用者が本規約に違反し、または本サービスを不正に利用して当スタジオまたは第三者に損害を与えた場合、利用者はその損害を賠償する責任を負います。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t15">
+          <h2>第15条（個人情報及び第三者サービス）</h2>
+<ol><li>当スタジオは、利用者の個人情報を関係法令および当スタジオの<strong>プライバシーポリシー</strong>（<a href="privacy.html"><code>privacy.html</code></a>）に従って取り扱います。</li><li>ストア決済は Google（Google Play 決済）および Apple（App Store）が処理し、当スタジオはカード番号等の支払方法の情報を収集・保管しません。</li><li>広告（Google AdMob 等）、ストア、提携サービス等、第三者が提供するサービスには、当該第三者の規約・プライバシーポリシーが適用されます。詳細はプライバシーポリシーをご参照ください。</li><li>本ゲームは児童（14歳未満）を主な対象としておらず、当スタジオは児童の個人情報を故意に収集しません。米国の利用者については COPPA（13歳未満）を遵守します。</li><li>台湾の利用者について、当スタジオはゲームのレーティングおよび警告文を別添「台灣使用者重要告知」に従って表示します。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t16">
+          <h2>第16条（準拠法及び管轄裁判所）</h2>
+<ol><li>本規約は<strong>大韓民国の法律</strong>により規律され、解釈されます。</li><li>本規約または本サービスの利用に関して紛争が生じた場合、当事者は誠実に協議し、協議が整わないときは、<strong>大韓民国民事訴訟法により管轄権を有する裁判所</strong>を管轄裁判所とします。</li><li>前項にかかわらず、利用者は、居住地の強行法規により認められる場合、当該国の消費者紛争解決機関または管轄裁判所を利用する権利を放棄しません。</li><li>当スタジオと利用者との紛争について第三の紛争解決機関が調停する場合、当スタジオは、利用制限等の当スタジオが講じた措置を誠実に立証することができます。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t17">
+          <h2>第17条（海外居住利用者の強行法規の尊重）</h2>
+<ol><li>本規約のいずれの条項も、利用者が居住する国の消費者の保護に関する強行法規（例: 日本の「消費者契約法」・「資金決済法」、台湾の「消費者保護法」、米国の連邦・州の消費者保護法、シンガポールの「Consumer Protection (Fair Trading) Act」、香港の「Trade Descriptions Ordinance」等）により利用者に付与される権利を排除し、または制限するものではありません。</li><li>本規約の条項が当該強行法規と抵触する範囲では、当該条項は適用されず、当該強行法規が適用されます。</li><li>利用者の国の法律が、利用者に有利な解釈、現地語での表示、または管轄を要求する場合、当スタジオはこれに従います。</li></ol>
+        </section>
+        <section class="policy-sec" id="ja-t18">
+          <h2>第18条（お問い合わせ先及び事業者情報）</h2>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td>名称</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>代表者</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>所在地</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>電話番号</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>事業者登録番号</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>通信販売業申告番号</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>メール（サポート）</td><td><code>jingunistudio@gmail.com</code>（24時間受付）</td></tr><tr><td>個人情報保護責任者</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>ウェブサイト</td><td><a href="index.html"><code>https://jinguni.com/</code></a></td></tr><tr><td>回答時間</td><td>営業日基準 <code>[확인 필요]</code> 以内</td></tr></tbody></table></div>
+<p>本ゲームまたは本規約に関するお問い合わせは、上記のサポートメールまでお送りください。</p>
+        </section>
+        <section class="policy-sec" id="ja-t19">
+          <h2>第19条（附則）</h2>
+<ol><li>本規約は<strong><code>[시행일 입력]</code></strong>から施行します。</li><li>本規約の施行前に適用されていた従前の規約（2026年12月30日施行）は、本規約により置き換えられます。</li></ol>
+        </section>
+        <section class="policy-sec annex" id="ja-annex">
+          <h2>別添 — 日本の利用者向け表示 (JA)</h2>
+<h3>資金決済法に基づく表示（要旨）</h3>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td>前払式支払手段の名称</td><td>有償ジェム</td></tr><tr><td>発行者</td><td><code>[사업자등록 후 입력]</code>（代表者: <code>[사업자등록 후 입력]</code>、所在地: <code>[사업자등록 후 입력]</code>）</td></tr><tr><td>支払可能金額等</td><td>購入画面または各ストアに表示する価格（税込）で販売します。1回あたりの購入限度額等: <code>[사업자등록 후 입력]</code></td></tr><tr><td>有効期間</td><td>有効期限はありません。</td></tr><tr><td>使用できる場所</td><td>当スタジオの各アプリ内（有償ジェムは購入したストアの OS、Android または iOS でのみ利用可能。無償ジェムは OS 共通）</td></tr><tr><td>未使用残高の確認方法</td><td>アプリ内の「ジェムの内訳」画面で、有償ジェム（Android）、有償ジェム（iOS）、無償ジェムの残高を区分して確認できます。</td></tr><tr><td>利用上の必要な注意</td><td>換金・譲渡・他のアカウントへの移行はできません。<strong>現在利用中の OS の有償ジェムから優先して消費し、不足分のみ無償ジェム（OS 共通）を消費します。</strong> 返金時は、当該ストアで付与された有償ジェム → 無償ジェム → 返金債務の順に回収し、別 OS の有償ジェムは回収しません。法令に基づく場合を除き払戻しは行いません。</td></tr><tr><td>苦情・相談窓口</td><td>メール: <code>jingunistudio@gmail.com</code> ／ 所在地: <code>[사업자등록 후 입력]</code> ／ 電話番号: <code>[사업자등록 후 입력]</code></td></tr><tr><td>利用規約</td><td>本規約（<a href="terms.html"><code>https://jinguni.com/terms.html</code></a>）</td></tr><tr><td>保護措置（発行保証金等）</td><td><code>[사업자등록 후 입력]</code>（未使用残高が基準額を超える場合の供託等）</td></tr></tbody></table></div>
+<p class="annex-link">完全版（保護措置・払戻し手続を含む全項目）は <strong><a href="jp-legal.html">特定商取引法・資金決済法に基づく表示</a></strong> をご確認ください。</p>
+<h3>特定商取引法に基づく表記（要旨）</h3>
+<ul><li><strong>販売業者</strong>: <code>[사업자등록 후 입력]</code> ／ <strong>運営統括責任者</strong>: <code>[사업자등록 후 입력]</code> ／ <strong>所在地</strong>: <code>[사업자등록 후 입력]</code> ／ <strong>電話番号</strong>: <code>[사업자등록 후 입력]</code></li><li><strong>メールアドレス</strong>: <code>jingunistudio@gmail.com</code></li><li><strong>販売価格</strong>: アプリ内の購入画面または各ストアに表示する価格（税込）</li><li><strong>商品代金以外の必要料金</strong>: インターネット通信料は利用者のご負担です。</li><li><strong>支払方法・支払時期</strong>: Google Play または App Store の決済方法により、購入時に決済されます。</li><li><strong>引渡時期（提供時期）</strong>: 決済完了後、直ちにアカウントに付与されます。</li><li><strong>申込みの撤回・解除</strong>: デジタルコンテンツの性質上、提供開始後の撤回・返金は原則としてお受けできません。ただし、法令に基づく場合（表示と異なる内容の場合等）はこの限りではなく、消費者契約法その他の強行法規により消費者に認められる権利を制限しません。</li><li><strong>動作環境</strong>: <code>[게임별 지원 OS·버전 입력]</code></li><li><strong>販売数量の制限等</strong>: 1回あたりの購入上限等: <code>[사업자등록 후 입력]</code>、未成年者の購入制限あり</li><li><strong>継続課金</strong>: 現時点では該当なし（導入する場合は自動更新である旨・金額・期間・解約方法を表示）</li></ul>
+<p class="annex-link">全項目の詳細は <strong><a href="jp-legal.html#tokusho">特定商取引法・資金決済法に基づく表示（特定商取引法に基づく表記）</a></strong> をご参照ください。</p>
+<h3>ランダム型アイテムの提供割合</h3>
+<p>有料のランダム型アイテム（ガチャ）については、取得できるすべてのアイテムと提供割合（％）、提供数・期間の限定、確率変更の条件、天井等の確定取得条件を、ゲーム内の購入・閲覧・使用画面および <strong><a href="rates/"><code>https://jinguni.com/rates/</code></a></strong> に表示します。景品表示法（優良誤認・有利誤認の禁止）および日本オンラインゲーム協会等のガイドラインを踏まえ、実際と異なる表示は行いません。</p>
+<h3>サービス終了時の払戻し</h3>
+<p>本サービスの終了が前払式支払手段（有償ジェム）の発行業務の廃止に該当する場合、資金決済法第20条に基づき、未使用の有償ジェムの残高を払い戻します（公告および60日以上の申出期間）。無償ジェムは払戻しの対象外です。</p>
+        </section>
+      </article>
+
+      <article class="lang-block terms-doc" lang="zh-TW" data-doc="zh-TW">
+        <p class="terms-effective"><strong>生效日期：[시행일 입력]</strong></p>
+        <div class="doc-intro">
+<p>本條款由 Jinguni Studio（以下簡稱「本公司」）訂定，用於規範本公司透過 Google Play、App Store 等平台所提供之行動遊戲及相關服務（以下簡稱「本遊戲」）的使用條件、以及本公司與使用者間之權利、義務與責任。</p>
+        </div>
+        <section class="policy-sec" id="tw-t1">
+          <h2>第1條（目的與適用範圍）</h2>
+<ol><li>本條款旨在規範本公司所提供行動遊戲及相關服務（以下簡稱「本遊戲」）之使用條件與程序，以及本公司與使用者間之權利與義務。</li><li>本條款適用於《維拉諾爾編年史》、《風之騎士團》、《地下城烈焰》、《球場之夜卡牌棒球》及本公司日後新增之所有遊戲。</li><li>使用者安裝、執行或使用本遊戲，即視為同意本條款。</li><li>各國之強制告知事項，依各語言分頁末之附錄規定；附錄為本條款之一部分。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t2">
+          <h2>第2條（定義）</h2>
+<p>本條款所用名詞定義如下：</p>
+<ol><li><strong>「本公司」</strong>：指 Jinguni Studio（企業經營者）。</li><li><strong>「使用者」</strong>：指依本條款安裝或使用本遊戲之人（包含訪客使用者）。</li><li><strong>「本遊戲」</strong>：指本公司透過 Google Play、App Store 等平台提供之所有行動遊戲應用程式及相關服務。</li><li><strong>「內容」</strong>：指本遊戲之程式碼、畫面、音樂與音效、劇情、角色、UI、遊戲內道具、虛擬貨幣等本遊戲所含之一切要素。</li><li><strong>「商店」</strong>：指 Google Play、App Store 等可供下載、安裝及付費購買本遊戲之電子商務環境。</li><li><strong>「作業系統」（OS）</strong>：指使用者執行本遊戲之裝置之作業系統，例如 Android 或 iOS。</li><li><strong>「寶石」</strong>：指本遊戲內使用之虛擬貨幣，區分為<strong>「付費寶石」</strong>與<strong>「免費寶石」</strong>：<ul><li><strong>「付費寶石」</strong>：指使用者於商店（Google Play 或 App Store）以有償方式購買而取得之寶石，僅能於購買之商店所對應之作業系統（Android 或 iOS）使用。</li><li><strong>「免費寶石」</strong>：指本公司透過遊戲進行、活動、獎勵、促銷等方式無償發給之寶石，不受作業系統限制，可跨作業系統共通使用。</li></ul></li><li><strong>「機會中獎商品」</strong>：指具體種類、效果、性能等由偶然因素決定之遊戲內商品（包含使用寶石購買、抽獎、合成、強化等方式）。</li><li><strong>「帳號」</strong>：指本公司或商店為識別使用者及提供本遊戲使用而核發或連結之資訊。</li><li><strong>「遊戲管理規則」</strong>：指本公司為營運本遊戲所訂定之各遊戲營運基準、禁止行為、處置基準等規範。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t3">
+          <h2>第3條（條款之效力、公告及修改）</h2>
+<ol><li>本公司將本條款公告於本遊戲內之設定、說明區域或其連結畫面，以及本公司網站（<a href="index.html"><code>https://jinguni.com/</code></a>）。服務終止、解除權、退費、責任限制等重要內容，將以粗體字或另設連結畫面等方式明顯標示。</li><li>本公司得在不違反相關法令之範圍內修改本條款。修改時，應載明生效日、修改內容及修改理由，於<strong>生效日7日前</strong>公告；對使用者不利或屬重大變更者，應於<strong>生效日30日前</strong>公告，並明確比較修改前後之內容。</li><li>本公司於前項公告外，並將以電子郵件、簡訊等方式，依使用者登錄之通訊資料個別通知（不包含推播通知）。</li><li>本公司將於公告或通知中載明：使用者於生效日前未為反對之表示者，視為同意修改後之條款。使用者不同意者，得依終止契約方式處理。</li><li>使用者於前項通知到達後<strong>15日內</strong>未為反對之表示者，本公司依修改後之內容繼續提供本遊戲；使用者為反對之表示者，依使用者終止契約方式處理。</li><li>本公司之廣告或宣傳內容、費率表及遊戲管理規則，視為本條款之一部分，與本條款具有相同效力。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t4">
+          <h2>第4條（語言優先順序）</h2>
+<ol><li>本條款以繁體中文、韓文、英文、日文提供。</li><li>各語言版本之解釋或適用有歧異時，以<strong>韓文版優先</strong>。各語言版本為提供資訊之翻譯，韓文版不因翻譯而變更。</li><li>但使用者居住地之強行法規（例如台灣「消費者保護法」、日本「消費者契約法」・「資金決済法」等）要求對使用者為有利解釋，或要求以當地語言標示・提供之事項，依該當地語言版本之效力。</li><li>本條款條款有疑義時，應為對消費者有利之解釋。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t5">
+          <h2>第5條（使用授權）</h2>
+<ol><li>本公司授予使用者為個人、非商業目的使用本遊戲之非專屬、不得轉讓、得撤回之限制性授權。</li><li>未經本公司事前書面同意，使用者不得複製、散布、販售、出租、廣播或傳輸本遊戲或內容，亦不得製作衍生作品、進行反向工程、改造或變形。</li><li>本遊戲僅得於使用者本人之裝置上使用，使用者並應遵守相關法令及商店之服務條款。</li><li>本公司得對本遊戲進行更新、功能變更、維護或終止服務，於此情形依第10條規定辦理。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t6">
+          <h2>第6條（帳號、訪客使用及帳號刪除）</h2>
+<ol><li>使用者得不建立帳號，以訪客（匿名）方式使用本遊戲。本公司得為訪客使用者核發裝置識別碼。</li><li>以訪客方式使用時，如更換裝置、重設裝置或刪除應用程式，可能無法存取遊戲資料及虛擬貨幣，本公司不保證回復。建議於付費前完成帳號連結。</li><li>帳號及裝置之管理責任由使用者負擔。使用者不得讓他人使用自己之帳號、密碼，亦不得轉讓、出租或買賣。</li><li>使用者得隨時申請刪除帳號。帳號刪除後，該帳號之遊戲資料、道具及虛擬貨幣將被刪除且無法回復；但不影響相關法令及商店政策所要求之退費。</li><li><strong>帳號及電磁紀錄之保留</strong>：契約終止後，本公司保留使用者之帳號及附隨於該帳號之電磁紀錄<strong>至少30日</strong>。契約非因可歸責於使用者之事由而終止者，使用者於該期間內辦理續用後，有權繼續使用帳號及電磁紀錄。期間屆滿仍未辦理續用，本公司得刪除帳號及所有資料（法令另有規定者除外）。</li><li>使用者發現帳號、密碼遭非法使用時，應立即通知本公司；本公司確認後得暫停該帳號使用、更換密碼，並依遊戲管理規則處理。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t7">
+          <h2>第7條（付費與免費虛擬貨幣 — 各作業系統分離及消費順序）</h2>
+<ol><li><strong>虛擬貨幣之性質</strong>：寶石僅為本公司為遊戲內使用而授予之限制性授權客體，使用者對寶石不取得所有權或財產權。寶石非現金、存款或儲值價值，除相關法令或商店政策另有規定外，不得兌換或換算為現金，亦不得轉讓、販售或贈與其他帳號或第三人。</li><li><strong>付費寶石與免費寶石之區分</strong>：<ul><li>付費寶石：使用者於商店（Google Play 或 App Store）以有償方式購買並取得之寶石。</li><li>免費寶石：本公司透過遊戲進行、活動、獎勵、促銷等方式無償發給之寶石。</li></ul></li><li><strong>各作業系統之使用範圍</strong>：付費寶石<strong>僅限於購買之商店所對應之作業系統（Android 或 iOS）使用</strong>。於其他作業系統購買之付費寶石，無法於目前使用之裝置（作業系統）使用，亦不計入目前作業系統之可用餘額。免費寶石不受作業系統限制，可共通使用。</li><li><strong>消費順序（確定）</strong>：使用者於本遊戲內消費寶石時，本公司<strong>優先扣除於目前使用之作業系統（Android 或 iOS）購買之付費寶石，僅於不足時再扣除免費寶石（跨作業系統共通）</strong>。</li><li><strong>餘額查詢</strong>：本公司於應用程式內「寶石明細」畫面，分別顯示付費寶石（Android）、付費寶石（iOS）及免費寶石之餘額，供使用者隨時查詢。</li><li><strong>使用期限</strong>：付費寶石及免費寶石均<strong>無使用期限</strong>。但服務終止時，依第10條規定辦理。</li><li><strong>退費時之回收順序</strong>：發生商店退費、取消或付款撤銷（如拒付）時，本公司依①該次發給之商店的付費寶石、②必要時之免費寶石、③仍有不足時將不足額記錄為退費債務並得限制該帳號使用之順序回收。本公司<strong>不回收其他作業系統之付費寶石</strong>。</li><li><strong>帳號連結時</strong>：同一使用者連結多個帳號時，本公司分別合併計算各帳號之付費寶石（依作業系統）及免費寶石。</li><li>使用者依商店之付款政策購買寶石；商店手續費、匯率、稅捐等依商店及相關法令規定。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t8">
+          <h2>第8條（購買、付款、解除權及退款）</h2>
+<ol><li><strong>付款</strong>：本遊戲內付費內容及寶石之購買、付款透過商店（Google Play、App Store）進行；取消及退款依商店之政策及程序辦理。本公司依商店退費政策於必要範圍內配合。</li><li><strong>解除契約（台灣使用者）</strong>：使用者得於<strong>開始遊戲後7日內</strong>，以書面通知本公司解除本契約，無須說明理由及負擔任何費用。於此情形，使用者得就<strong>未使用之付費購買點數</strong>向本公司請求退費。</li><li><strong>解除權之限制（韓國使用者）</strong>：下列各款情形，不得違反本公司意思解除契約；但屬可分內容所構成之購買契約者，就得解除之其餘部分不在此限。<ol><li>購買後立即使用或適用之付費內容</li><li>提供額外優惠時，該額外優惠已被使用之內容</li><li>開封行為視為使用，或開封時始決定其效用之內容（包含膠囊型・機會中獎內容之開封）</li><li>購買時發給之附加內容（貨幣、點數、里程、道具等）之一部已被使用</li><li>組合販售內容之一部已被使用而無法回收</li><li>自第三人受贈等非使用者自行購買之內容</li><li>因可歸責於使用者之事由致全部或一部滅失或毀損之內容</li><li>其他依相關法令（如韓國電子商務法等）限制解除之內容</li></ol></li><li><strong>限制事由之標示及試用措施</strong>：對於依前項不得解除之內容，本公司於使用者易於知悉之處明確標示，並提供試用商品（允許暫時使用、提供體驗版等），或於難以提供時提供內容資訊，以避免妨礙使用者行使解除權。本公司未為上述措施時，使用者得不受前項限制事由之限制而解除契約。</li><li><strong>標示・廣告不符</strong>：購買之付費內容與標示、廣告內容不符，或未依購買契約內容履行時，使用者得於內容可使用之日起<strong>3個月內</strong>、自知悉或可得而知之日起<strong>30日內</strong>解除契約。</li><li><strong>退款期限</strong>：契約解除時，本公司應立即回收該付費內容，並於<strong>3個營業日內</strong>退還價款；逾期者，依相關法令（如韓國電子商務法及其施行令）所定利率加計遲延利息。</li><li><strong>費率調整</strong>：本公司調整收費標準時，應於調整生效日<strong>30日前</strong>於官網首頁、遊戲登入頁面或購買頁面公告，並依使用者登錄之通訊資料通知。新費率高於舊費率時，使用者於新費率生效日前已登錄之付費購買點數或遊戲費用，依舊費率計收。</li><li><strong>未成年人</strong>：限制行為能力人訂定本契約，應經法定代理人同意；無行為能力人應由法定代理人代為之。限制行為能力人未經同意或無行為能力人未由法定代理人代為付費購買點數，致法定代理人主張退費時，法定代理人得依官網公告流程，備妥證明文件提出申請，經本公司確認後，退還消費者未使用之遊戲費用。未成年人付費時，本公司得要求法定代理人同意或相關證明文件。</li><li><strong>契約終止及退費</strong>：契約終止時，本公司於扣除必要成本後，應於<strong>30日內</strong>以現金、信用卡、匯票、掛號寄發支票，或依雙方同意之方式，退還使用者未使用之付費購買點數或遊戲費用。</li><li><strong>過誤繳款</strong>：發生過誤繳款時，本公司於收受退款所需資訊之日起3個營業日內返還。</li><li><strong>日本使用者</strong>：日本使用者適用之預付式支付手段退費及未成年人取消權，依第10條、第11條及日文分頁附錄。</li><li><strong>強行法規上之權利</strong>：本條不限制使用者依居住地強行法規所享有之撤回或退款權利。</li><li><strong>禁止兌現</strong>：寶石及道具除依法令或商店政策外，不得兌換現金。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t9">
+          <h2>第9條（機會中獎商品及機率、費用資訊公開）</h2>
+<ol><li><strong>公開事項</strong>：本公司就本遊戲內之機會中獎商品（包含膠囊型・抽獎型、合成型、強化型等提供方式），公開下列資訊：<ol><li>透過機會中獎商品可取得之所有商品之種類、等級、性能別中獎機率（百分比）</li><li>數量或期間有限制時，其總數或期間</li><li>依遊戲進度等變更機率時，其變更內容</li><li>達到一定次數以上之購買、開封、強化、合成等特定條件即可確定取得時，其條件（包含所謂「保底」／天井）</li></ol></li><li><strong>公開方式</strong>：本公司於本遊戲內購買、查詢或使用畫面直接顯示機率資訊，並於官網 <strong><a href="rates/"><code>https://jinguni.com/rates/</code></a></strong> 以可依文字、數字搜尋之形式常時公開；廣告及宣傳物會標示本遊戲含有機會中獎商品。</li><li><strong>機率表示</strong>：供給機率以百分比表示；為無限小數時，得於最初非零數字以下至少四位小數處四捨五入。以分數、函數或文字等方式表示更易於使用者理解時，得採該方式。</li><li><strong>變更公告</strong>：本公司欲變更機率資訊時，應事先於該遊戲及官網公告變更內容及變更時點；但緊急錯誤修正等難以事先公告之不得已事由，於事由消滅後立即公告。</li><li><strong>錯誤處理</strong>：發現機率資訊有誤時，本公司立即更正並通知使用者，必要時依相關法令及遊戲管理規則補償。</li><li><strong>固定提示文字（法定應記載）</strong>：凡涉及機會中獎商品之活動，均應記載下列文字：<blockquote><p><strong>此為機會中獎商品，消費者購買或參與活動不代表即可獲得特定商品</strong></p></blockquote>
+<p>前項所稱機率，指消費者付費後取得機會中獎商品或完成活動設定條件之機率。活動內容、獎項、中獎機率百分比及中獎等資訊，於本遊戲內購買・查詢・使用畫面及 <strong><a href="rates/"><code>https://jinguni.com/rates/</code></a></strong> 公開。</p></li><li><strong>美國使用者</strong>：美國使用者之機率、費用及匯率公開，依英文分頁附錄（FTC 標準）。</li><li><strong>新加坡・香港使用者</strong>：依英文分頁附錄。</li><li><strong>遊戲分級</strong>：各遊戲之分級標示依第15條及附錄「台灣使用者重要告知」。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t10">
+          <h2>第10條（服務之變更、中止及終止）</h2>
+<ol><li><strong>變更</strong>：本公司為順利提供遊戲，得依營運或技術需要變更本服務，並於變更前於遊戲內公告視窗、公告區等告知；但錯誤修正、緊急更新等不得已情形或非重大變更者，得於事後公告。</li><li><strong>中止事由</strong>：因營業讓與、分割、合併等事業廢止、遊戲提供契約期滿、該服務收益顯著惡化等經營上重大事由，致難以繼續提供本遊戲時，本公司得中止全部服務。</li><li><strong>中止公告（韓國）</strong>：中止全部服務時，本公司於<strong>中止日30日前</strong>將中止日、中止事由、補償條件等公告於遊戲應用程式初始畫面或連結畫面，並以電子郵件、簡訊等個別通知使用者。</li><li><strong>退費及退費窗口（韓國）</strong>：本公司就未使用或使用期間尚存之付費道具（含付費寶石），依韓國「內容利用者保護指針」等相關法令退費，並於<strong>服務中止後30日以上之期間</strong>設置<strong>專責窗口</strong>（電子郵件：<code>jingunistudio@gmail.com</code>）等客戶對應措施辦理退費。</li><li><strong>台灣使用者 — 停止營運</strong>：本公司因停止本遊戲服務之營運而終止契約者，應於<strong>終止前30日（不得少於30日）</strong>公告於官網首頁、遊戲登入頁面或購買頁面；使用者於註冊時已登錄通訊資料者，並依該資料通知。本公司未依前開期間公告並通知者，除應退還使用者未使用之付費購買點數或遊戲費用且<strong>不得扣除必要成本</strong>外，並應提供使用者其他合理之補償。</li><li><strong>日本使用者</strong>：本服務終止相當於日本「資金決済法」上前付式支付手段（有償ジェム）發行業務之廢止時，本公司依同法第20條向持有者退還未使用之有償ジェム餘額（公告及60日以上之申請期間等）。無償ジェム非退款對象。</li><li><strong>其他地區</strong>：對其他地區使用者，於服務終止前相當期間於官網等公告。</li><li><strong>本機資料</strong>：更換裝置、刪除應用程式、重設資料等可能導致裝置內遊戲資料消失；本公司不提供另行之伺服器備份（有帳號連結功能時依其範圍）。</li><li><strong>連線品質（台灣）</strong>：本公司為維護系統及軟硬體設備而預先規劃暫停本遊戲服務之全部或一部時，應於<strong>7日前</strong>於官網首頁、遊戲登入頁面或購買頁面公告（臨時性、急迫性或不可歸責於本公司之事由者除外）。因可歸責於本公司之事由致使用者無法連線時，本公司應立即更正或修復，並返還該期間遭扣除之遊戲費用或遊戲內商品，無法返還時提供其他合理補償；修復並正常運作前，不得向使用者收取費用。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t11">
+          <h2>第11條（使用者義務及禁止行為）</h2>
+<ol><li>使用者應遵守本條款、遊戲管理規則、相關法令及商店服務條款。</li><li>使用者不得有下列行為：<ol><li>申請或變更資料時填載虛偽不實事項</li><li>以本公司未提供之方式買賣、贈與、轉讓、出租或取得、利用帳號、角色、道具、遊戲貨幣（寶石）等</li><li>冒充本公司員工或營運人員，或盜用他人名義、帳號</li><li>盜用他人信用卡或付款方式，或以不正方方法付款</li><li>未經授權收集、儲存、張貼或散布其他使用者之個人資料</li><li>從事賭博等射倖行為或誘導之，交流或張貼猥褻、低俗資訊，或傳送散布令人不快、恐懼之內容</li><li>未經授權將本服務用於營利、營業、廣告、宣傳、政治活動、選舉活動等原用途以外之目的</li><li>未經授權複製、流通、商業利用透過本服務取得之資訊，或濫用程式漏洞（Bug）</li><li>詐欺他人取得利益或造成他人損害</li><li>侵害本公司或他人之智慧財產權、肖像權或名譽</li><li>傳送、散布病毒或惡意程式碼，或妨礙本服務正常營運</li><li>未經本公司同意變更、改造應用程式，加入其他程式，駭入或反向工程伺服器，外洩或變更原始碼、資料，架設另一伺服器，或擅自變更、盜用網站部分內容而冒充本公司</li><li>使用自動化程式、腳本、外掛或其他非官方程式，或繞過、干擾本服務之安全或存取限制</li><li>其他違反相關法令或公序良俗之行為</li></ol></li><li>未成年人為付費購買時，應經法定代理人同意；未成年人購買之取消依相關法令及商店政策。</li><li><strong>違規處理（台灣使用者）</strong>：有事實足證使用者違反遊戲管理規則時，本公司應於官網首頁、遊戲登入頁面或購買頁面公告，並依使用者登錄之通訊資料通知。使用者第一次違反時，本公司應通知其於一定期間內改善；經通知改善而未改善者，本公司得依遊戲管理規則按情節輕重限制其遊戲使用權利。使用者因同一事由再次違反時，本公司得立即依遊戲管理規則限制其遊戲使用權利。依遊戲管理規則限制使用者進行遊戲之權利，<strong>每次不得超過7日</strong>。使用者有下列重大情事之一者，本公司依使用者登錄之通訊資料通知後，得立即終止本契約：（一）惡意攻擊或破壞本公司電腦系統；（二）利用外掛、病毒程式、遊戲程式漏洞或其他違反遊戲常態設定或公平合理之方式進行遊戲；（三）冒名、詐騙或其他虛偽不正方方式付費購買點數或遊戲內商品；（四）因同一事由違反遊戲管理規則達一定次數（不得少於3次）以上，經通知改善而未改善；（五）經司法機關查獲從事不法行為。本公司對前項事實認定錯誤或無法舉證時，應對使用者之損害負賠償責任。</li><li>其他地區使用者違反本條者，本公司得依營運政策給予警告、限制部分權限、停止使用或終止帳號，必要時得通報相關機關。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t12">
+          <h2>第12條（智慧財產權）</h2>
+<ol><li>本遊戲及內容之著作權、商標權、設計權等一切智慧財產權，歸本公司或正當權利人所有。</li><li>本條款僅授予使用者使用本遊戲之權利，不轉移內容之所有權。</li><li>未經本公司事前書面同意，使用者不得複製、散布、傳輸、編輯本遊戲及內容，或製作衍生作品。</li><li>使用者於遊戲內社群等張貼或上傳之內容，使用者許可本公司於營運、改善、宣傳本服務之目的範圍內使用；使用者得隨時刪除該內容。</li><li>本公司受理並處理智慧財產權侵害檢舉（聯絡信箱：<code>jingunistudio@gmail.com</code>）。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t13">
+          <h2>第13條（責任限制）</h2>
+<ol><li>本公司就天災、戰爭、災難、國家緊急狀態、裝置或通訊障礙、作業系統變更、商店政策變更、駭客攻擊等本公司無法合理控制之事由所生損害，不負責任。</li><li>本公司就服務設備之維護、更換、定期檢查等所生損害不負責任；但本公司有故意或過失者，不在此限。</li><li>因使用者故意或過失致服務使用障礙，或因裝置密碼、付款密碼管理不當致第三人付款者，本公司不負責任。</li><li>本公司就無償提供之服務所生損害不負責任；但本公司有故意或重大過失者，不在此限。</li><li>本條任一款均不排除或限制本公司因故意、重大過失所生損害之責任，或依強行法規所負之責任。</li><li>本公司應依本條款規定，於提供服務時維護自身電腦系統符合當時科技或專業水準可合理期待之安全性。電腦系統或電磁紀錄受破壞，或電腦系統運作異常時，本公司應於採取合理措施後儘速回復。本公司違反上開規定或因遊戲程式漏洞致使用者損害時，應依使用者受損害情形負賠償責任；但能證明其無過失者，得減輕其賠償責任。</li><li>使用者因共用帳號、委託他人付費購買點數衍生與第三人間之糾紛，本公司得不予協助處理。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t14">
+          <h2>第14條（賠償責任）</h2>
+<ol><li>本公司或使用者違反本條款致對方受損害者，於故意或過失範圍內負賠償責任。</li><li>本公司之賠償責任依相關法令規定，不逾越法令所許範圍而對使用者不利限制。</li><li>使用者違反本條款或不正使用本服務，致本公司或第三人受損害者，使用者應負賠償責任。</li><li>依本條款或法令提供之賠償，以實際損害為限，不包括所失利益或間接損害（法令另有規定者除外）。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t15">
+          <h2>第15條（個人資料、分級標示及第三方服務）</h2>
+<ol><li>本公司依相關法令及<strong>隱私權政策</strong>（<a href="privacy.html"><code>privacy.html</code></a>）處理使用者個人資料。關於個人資料之保護，依相關法律規定處理。</li><li>商店付款由 Google（Google Play 結算）及 Apple（App Store）處理；本公司不收集或保存卡號等付款方式資訊。</li><li>廣告（Google AdMob 等）、商店、合作服務等第三方服務，適用該第三方之條款及隱私權政策。詳見隱私權政策。</li><li>本遊戲非以兒童（未滿14歲）為主要對象，本公司不會在知情下收集兒童個人資料。美國使用者適用 COPPA（未滿13歲）。</li><li><strong>遊戲分類及標示（台灣）</strong>：依「遊戲軟體分級管理辦法」標示遊戲分級級別及禁止或適合使用之年齡層：<strong><code>[遊戲分級：普遍級／保護級（6歲以上）／輔導十二級（12歲以上）／輔導十五級（15歲以上）／限制級（18歲以上）— 上市前登錄後輸入]</code></strong>。分級情節名稱：<strong><code>[分級情節／警語：確定後輸入]</code></strong>。並標示最低軟硬體需求：<strong><code>[遊戲最低軟硬體需求：確定後輸入]</code></strong>。</li><li><strong>警語（台灣）</strong>：注意使用時間、避免沉迷、遊戲虛擬情節勿模仿。以購買遊戲點數（卡）、虛擬遊戲幣或虛擬寶物作為付費方式者，應標示其付費內容及金額、遊戲部分內容或服務需另行支付其他費用。限制級遊戲軟體應標示滿十八歲之人始得購買或使用之警語（如適用）。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t16">
+          <h2>第16條（準據法及管轄法院）</h2>
+<ol><li>本條款依<strong>大韓民國法律</strong>規律並解釋。</li><li>因本條款或本服務使用發生爭議時，雙方應誠信協商；協商不成時，以<strong>大韓民國民事訴訟法上具有管轄權之法院</strong>為管轄法院。</li><li><strong>台灣使用者</strong>：消費者與企業經營者得合意定第一審管轄法院；但不得排除消費者保護法第47條及民事訴訟法第28條第2項、第436條之9規定之適用。</li><li>前二項不妨礙使用者依居住地強行法規所得利用該國消費者爭議處理機關或管轄法院之權利。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t17">
+          <h2>第17條（海外居住使用者強行法規之尊重）</h2>
+<ol><li>本條款任何條款均不排除或限制使用者依居住國消費者保護強行法規（例如日本「消費者契約法」・「資金決済法」、台灣「消費者保護法」、美國聯邦及州消費者保護法、新加坡「Consumer Protection (Fair Trading) Act」、香港「Trade Descriptions Ordinance」等）所享有之權利。</li><li>本條款條款與該等強行法規抵觸之範圍內，該條款不適用，應適用該強行法規。</li><li>使用者居住國法律要求對使用者有利之解釋、當地語言標示或管轄者，本公司依其規定辦理。</li></ol>
+        </section>
+        <section class="policy-sec" id="tw-t18">
+          <h2>第18條（聯絡方式及營業資訊）</h2>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody><tr><td>企業經營者名稱</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>代表人</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>營業所（所在地）</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>電話</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>統一編號／商業登記號</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>通信販賣業申報號碼</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>電子郵件（客服）</td><td><code>jingunistudio@gmail.com</code>（24小時受理）</td></tr><tr><td>個人資料保護負責人</td><td><code>[사업자등록 후 입력]</code></td></tr><tr><td>網站</td><td><a href="index.html"><code>https://jinguni.com/</code></a></td></tr><tr><td>回覆時間</td><td>營業日基準 <code>[확인 필요]</code> 內</td></tr></tbody></table></div>
+<p><strong>申訴管道（台灣）</strong>：使用者對連線品質、遊戲管理、費用計費、其他相關服務品質不服，或對本公司依遊戲管理規則之處置不服時，得於收到通知之翌日起<strong>7日內</strong>至本公司服務中心、以電子郵件或書面提出申訴；本公司應於接獲申訴後<strong>15日內</strong>回覆處理結果。服務專線／電子郵件：<code>jingunistudio@gmail.com</code>（24小時受理）。</p>
+<p>關於本遊戲或本條款之諮詢，請寄送上述客服電子郵件。</p>
+        </section>
+        <section class="policy-sec" id="tw-t19">
+          <h2>第19條（附則）</h2>
+<ol><li>本條款自<strong><code>[시행일 입력]</code></strong>起生效。</li><li>本條款生效前適用之舊條款（2026年12月30日生效）以本條款取代。</li></ol>
+        </section>
+        <section class="policy-sec annex" id="tw-annex">
+          <h2>附錄 — 台灣／香港使用者重要告知 (ZH-TW)</h2>
+<h3>台灣使用者重要告知</h3>
+<ul><li><strong>解除契約（7日）</strong>：消費者得於開始遊戲後<strong>7日內</strong>，以書面告知本公司解除本契約，無需說明理由及負擔任何費用，並得就<strong>未使用之付費購買點數</strong>請求退費。</li><li><strong>契約終止及退費</strong>：契約終止時，本公司於扣除必要成本後，<strong>30日內</strong>以現金、信用卡、匯票、掛號支票或雙方同意之方式，退還未使用之付費購買點數或遊戲費用。</li><li><strong>停止營運</strong>：因停止營運而終止契約者，應於<strong>終止前30日以上</strong>公告於官網首頁、遊戲登入頁面或購買頁面，並通知已登錄通訊資料之使用者；未依期間公告及通知者，除不得扣除必要成本外，並應提供其他合理補償。</li><li><strong>費率調整</strong>：於預定調整生效日<strong>30日前</strong>公告，並通知已登錄通訊資料之使用者。</li><li><strong>付費購買點數無使用期限</strong>：付費寶石（付費購買點數）<strong>無使用期限</strong>。</li><li><strong>機會中獎商品</strong>：凡提供付費機會中獎商品或活動，均公開活動內容、獎項、中獎機率百分比及中獎等資訊，並記載：<blockquote><p><strong>此為機會中獎商品，消費者購買或參與活動不代表即可獲得特定商品</strong></p></blockquote></li><li><strong>遊戲分級及警語</strong>：<ul><li>分級：<code>[遊戲分級：普遍級／保護級（6歲以上）／輔導十二級（12歲以上）／輔導十五級（15歲以上）／限制級（18歲以上）— 上市前登錄後輸入]</code></li><li>分級情節：<code>[分級情節／警語：確定後輸入]</code></li><li>警語：注意使用時間、避免沉迷、遊戲虛擬情節勿模仿。以購買遊戲點數（卡）、虛擬遊戲幣或虛擬寶物作為付費方式者，標示付費內容及金額、遊戲部分內容或服務需另行支付其他費用。</li><li>最低軟硬體需求：<code>[確定後輸入]</code>；安全裝置：<code>[有則輸入，無則刪除]</code>。</li></ul></li><li><strong>帳號及電磁紀錄</strong>：契約終止後帳號及電磁紀錄保留<strong>至少30日</strong>；遊戲歷程紀錄保存<strong>至少30日</strong>，使用者得書面、網路或親至服務中心申請調閱（查詢費用：<code>[免費／____元，不超過新臺幣二百元 — 確定後輸入]</code>），本公司於7日內提供。</li><li><strong>連線品質</strong>：預先規劃之暫停應於<strong>7日前</strong>公告；可歸責於本公司之無法連線，應立即修復並返還該期間扣除之遊戲費用或商品。</li><li><strong>違規處理</strong>：第一次違反遊戲管理規則，通知於一定期間內改善；未改善者得按情節限制使用權利，<strong>每次不超過7日</strong>；同一事由再次違反者，得立即限制。</li><li><strong>申訴</strong>：對通知之翌日起7日內提出申訴，本公司於接獲申訴後15日內回覆；提供24小時申訴管道（電子郵件：<code>jingunistudio@gmail.com</code>）。</li><li><strong>契約變更</strong>：修改本契約應公告並通知；通知到達後<strong>15日內</strong>未反對者，依修改後內容繼續提供；反對者依終止契約方式處理。</li><li><strong>廣告之效力</strong>：本公司之廣告或宣傳內容、費率表及遊戲管理規則視為契約之一部分。</li><li><strong>管轄法院</strong>：得合意定第一審管轄法院，但不得排除消費者保護法第47條及民事訴訟法第28條第2項、第436條之9規定之適用。</li><li><strong>企業經營者資訊</strong>：名稱、代表人、電話、營業所、網址、電子郵件及統一編號，見第18條（<code>[사업자등록 후 입력]</code>）。</li></ul>
+<h3>香港使用者告知</h3>
+<ul><li><strong>商品說明條例（第362章）</strong>：本公司不得就本遊戲或內容作出虛假商品說明，亦不得不當遺漏重要資料（包含機會中獎商品之機率），以免誤導消費者；機率資訊依第9條及官網公開。</li><li><strong>賭博條例（第148章）</strong>：機會中獎商品之獎品僅供遊戲內使用，不得兌換現金或轉讓他人。</li><li><strong>消費者委員會</strong>：如對交易有投訴，得向消費者委員會尋求調解，或就疑似不良營商手法向香港海關舉報。</li><li><strong>個人資料</strong>：個人資料依《個人資料（私隱）條例》（第486章）及隱私權政策處理。</li></ul>
+        </section>
+      </article>
+
+        <a class="doc-back" href="index.html" data-t="doc.back">← 진구니 스튜디오 홈으로</a>
       </div>
 
-      <aside class="doc-toc" aria-label="목차" data-i18n-aria="doc.toc.label">
-        <h2 data-i18n="doc.toc.title">목차</h2>
-        <ol>
-          <li><a href="#t1" data-i18n="terms.toc1">목적</a></li>
-          <li><a href="#t2" data-i18n="terms.toc2">정의</a></li>
-          <li><a href="#t3" data-i18n="terms.toc3">이용 허락</a></li>
-          <li><a href="#t4" data-i18n="terms.toc4">유료 게임·환불</a></li>
-          <li><a href="#t5" data-i18n="terms.toc5">인앱 결제·광고</a></li>
-          <li><a href="#t6" data-i18n="terms.toc6">이용자의 의무</a></li>
-          <li><a href="#t7" data-i18n="terms.toc7">지식재산권</a></li>
-          <li><a href="#t8" data-i18n="terms.toc8">서비스 변경·중단</a></li>
-          <li><a href="#t9" data-i18n="terms.toc9">책임의 제한</a></li>
-          <li><a href="#t10" data-i18n="terms.toc10">준거법·분쟁</a></li>
-          <li><a href="#t11" data-i18n="terms.toc11">문의처</a></li>
-          <li><a href="#t12" data-i18n="terms.toc12">부칙</a></li>
-        </ol>
+      <aside class="doc-toc terms-toc" aria-label="목차" data-t-aria="doc.toc.label">
+        <h2 data-t="doc.toc.title">목차</h2>
+        <div class="lang-block" lang="ko">
+          <ol>
+            <li><a href="#ko-t1">목적 및 적용</a></li>
+            <li><a href="#ko-t2">정의</a></li>
+            <li><a href="#ko-t3">약관의 효력·게시 및 변경</a></li>
+            <li><a href="#ko-t4">언어 우선권</a></li>
+            <li><a href="#ko-t5">이용 허락</a></li>
+            <li><a href="#ko-t6">계정, 게스트 이용 및 계정 삭제</a></li>
+            <li><a href="#ko-t7">유료 재화와 무료 재화 — OS별 분리 및 소비 순서</a></li>
+            <li><a href="#ko-t8">구매·결제, 청약철회 및 환불</a></li>
+            <li><a href="#ko-t9">확률형 아이템 및 확률·비용 정보 공개</a></li>
+            <li><a href="#ko-t10">서비스의 변경·중단 및 종료</a></li>
+            <li><a href="#ko-t11">이용자의 의무 및 금지 행위</a></li>
+            <li><a href="#ko-t12">지식재산권</a></li>
+            <li><a href="#ko-t13">책임의 제한</a></li>
+            <li><a href="#ko-t14">손해배상</a></li>
+            <li><a href="#ko-t15">개인정보 및 제3자 서비스</a></li>
+            <li><a href="#ko-t16">준거법 및 관할법원</a></li>
+            <li><a href="#ko-t17">해외 거주 이용자의 강행법규 존중</a></li>
+            <li><a href="#ko-t18">문의처 및 사업자 정보</a></li>
+            <li><a href="#ko-t19">부칙</a></li>
+          </ol>
+          <a class="toc-annex" href="#ko-annex">별첨 — 한국 이용자 주요 고지</a>
+        </div>
+
+        <div class="lang-block" lang="en">
+          <ol>
+            <li><a href="#en-t1">Purpose and Scope</a></li>
+            <li><a href="#en-t2">Definitions</a></li>
+            <li><a href="#en-t3">Effectiveness, Posting and Amendment</a></li>
+            <li><a href="#en-t4">Language Precedence</a></li>
+            <li><a href="#en-t5">License to Use</a></li>
+            <li><a href="#en-t6">Accounts, Guest Use and Account Deletion</a></li>
+            <li><a href="#en-t7">Paid and Free Virtual Currency — OS Separation and Spend Order</a></li>
+            <li><a href="#en-t8">Purchases, Payment, Withdrawal and Refunds</a></li>
+            <li><a href="#en-t9">Random Items and Disclosure of Odds and Costs</a></li>
+            <li><a href="#en-t10">Changes, Suspension and Termination of Service</a></li>
+            <li><a href="#en-t11">User Obligations and Prohibited Conduct</a></li>
+            <li><a href="#en-t12">Intellectual Property</a></li>
+            <li><a href="#en-t13">Limitation of Liability</a></li>
+            <li><a href="#en-t14">Indemnification</a></li>
+            <li><a href="#en-t15">Privacy and Third-Party Services</a></li>
+            <li><a href="#en-t16">Governing Law and Jurisdiction</a></li>
+            <li><a href="#en-t17">Mandatory Rights of Users Resident Abroad</a></li>
+            <li><a href="#en-t18">Contact and Business Information</a></li>
+            <li><a href="#en-t19">Supplementary Provisions</a></li>
+          </ol>
+          <a class="toc-annex" href="#en-annex">Annex — Notices for U.S. / Singapore / Hong Kong Users</a>
+        </div>
+
+        <div class="lang-block" lang="ja">
+          <ol>
+            <li><a href="#ja-t1">目的及び適用</a></li>
+            <li><a href="#ja-t2">定義</a></li>
+            <li><a href="#ja-t3">規約の効力・掲示及び変更</a></li>
+            <li><a href="#ja-t4">言語の優先順位</a></li>
+            <li><a href="#ja-t5">利用許諾</a></li>
+            <li><a href="#ja-t6">アカウント、ゲスト利用及びアカウント削除</a></li>
+            <li><a href="#ja-t7">有償ジェムと無償ジェム — OS別の分離及び消費順序</a></li>
+            <li><a href="#ja-t8">購入・決済、申込みの撤回及び返金</a></li>
+            <li><a href="#ja-t9">ランダム型アイテム及び提供割合・費用情報の表示</a></li>
+            <li><a href="#ja-t10">サービスの変更・中断及び終了</a></li>
+            <li><a href="#ja-t11">利用者の義務及び禁止行為</a></li>
+            <li><a href="#ja-t12">知的財産権</a></li>
+            <li><a href="#ja-t13">責任の制限</a></li>
+            <li><a href="#ja-t14">損害賠償</a></li>
+            <li><a href="#ja-t15">個人情報及び第三者サービス</a></li>
+            <li><a href="#ja-t16">準拠法及び管轄裁判所</a></li>
+            <li><a href="#ja-t17">海外居住利用者の強行法規の尊重</a></li>
+            <li><a href="#ja-t18">お問い合わせ先及び事業者情報</a></li>
+            <li><a href="#ja-t19">附則</a></li>
+          </ol>
+          <a class="toc-annex" href="#ja-annex">別添 — 日本の利用者向け表示</a>
+        </div>
+
+        <div class="lang-block" lang="zh-TW">
+          <ol>
+            <li><a href="#tw-t1">目的與適用範圍</a></li>
+            <li><a href="#tw-t2">定義</a></li>
+            <li><a href="#tw-t3">條款之效力、公告及修改</a></li>
+            <li><a href="#tw-t4">語言優先順序</a></li>
+            <li><a href="#tw-t5">使用授權</a></li>
+            <li><a href="#tw-t6">帳號、訪客使用及帳號刪除</a></li>
+            <li><a href="#tw-t7">付費與免費虛擬貨幣 — 各作業系統分離及消費順序</a></li>
+            <li><a href="#tw-t8">購買、付款、解除權及退款</a></li>
+            <li><a href="#tw-t9">機會中獎商品及機率、費用資訊公開</a></li>
+            <li><a href="#tw-t10">服務之變更、中止及終止</a></li>
+            <li><a href="#tw-t11">使用者義務及禁止行為</a></li>
+            <li><a href="#tw-t12">智慧財產權</a></li>
+            <li><a href="#tw-t13">責任限制</a></li>
+            <li><a href="#tw-t14">賠償責任</a></li>
+            <li><a href="#tw-t15">個人資料、分級標示及第三方服務</a></li>
+            <li><a href="#tw-t16">準據法及管轄法院</a></li>
+            <li><a href="#tw-t17">海外居住使用者強行法規之尊重</a></li>
+            <li><a href="#tw-t18">聯絡方式及營業資訊</a></li>
+            <li><a href="#tw-t19">附則</a></li>
+          </ol>
+          <a class="toc-annex" href="#tw-annex">附錄 — 台灣／香港使用者重要告知</a>
+        </div>
       </aside>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand footer-brand" href="index.html" aria-label="진구니 스튜디오 홈" data-i18n-aria="brand.home">
+      <a class="brand footer-brand" href="index.html" aria-label="진구니 스튜디오 홈" data-t-aria="brand.home">
         <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="tf-gold" x1="0" y1="0" x2="1" y2="1">
@@ -404,16 +592,93 @@
           <span class="brand-en">JINGUNI STUDIO</span>
         </span>
       </a>
+      <p class="footer-tag" data-t="footer.tag">손끝에서 오래 남는 이야기를 만듭니다.</p>
       <ul class="footer-links">
-        <li><a href="index.html" data-i18n="footer.home">홈</a></li>
-        <li><a href="privacy.html" data-i18n="footer.privacy">개인정보처리방침</a></li>
-        <li><a href="terms.html" data-i18n="footer.terms">이용약관</a></li>
+        <li><a href="index.html" data-t="footer.home">홈</a></li>
+        <li><a href="privacy.html" data-t="footer.privacy">개인정보처리방침</a></li>
+        <li><a href="terms.html" data-t="footer.terms">이용약관</a></li>
+        <li><a href="rates/" data-t="footer.rates">확률 공개</a></li>
+        <li><a href="jp-legal.html" data-t="footer.jplegal">特定商取引法・資金決済法</a></li>
         <li><a class="js-email footer-email" href="mailto:jingunistudio@gmail.com">jingunistudio@gmail.com</a></li>
       </ul>
+      <p class="footer-note" data-t="footer.note">법무 검토 전 초안 · 사업자등록 및 최종 법률 검토 후 사업자 정보가 갱신됩니다.</p>
       <p class="copyright">© 2026 Jinguni Studio. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="assets/site.js" defer></script>
+  <script>
+  /* 진구니 스튜디오 이용약관 — KO / EN / JA / ZH-TW 언어 전환 (자체 완결, 외부 의존 없음) */
+  (function () {
+    'use strict';
+    var T = {"meta.title": {"ko": "이용약관 — 진구니 스튜디오", "en": "Terms of Service — Jinguni Studio", "ja": "利用規約 — ジングニスタジオ", "zh-TW": "服務條款 — Jinguni Studio"}, "meta.desc": {"ko": "진구니 스튜디오 모바일 게임 이용약관 — 한국어·English·日本語·繁體中文 (KR·JP·US·TW·HK·SG).", "en": "Jinguni Studio Terms of Service for its mobile games — Korean, English, Japanese and Traditional Chinese (KR·JP·US·TW·HK·SG).", "ja": "ジングニスタジオ モバイルゲーム利用規約 — 韓国語・English・日本語・繁體中文（KR·JP・US・TW・HK・SG）。", "zh-TW": "Jinguni Studio 行動遊戲服務條款 — 韓文、英文、日文、繁體中文（KR·JP·US·TW·HK·SG）。"}, "skip": {"ko": "본문으로 바로가기", "en": "Skip to content", "ja": "本文へスキップ", "zh-TW": "跳至主要內容"}, "brand.home": {"ko": "진구니 스튜디오 홈", "en": "Jinguni Studio home", "ja": "ジングニスタジオ ホーム", "zh-TW": "Jinguni Studio 首頁"}, "nav.label": {"ko": "문서 메뉴", "en": "Document menu", "ja": "ドキュメントメニュー", "zh-TW": "文件選單"}, "nav.home": {"ko": "홈", "en": "Home", "ja": "ホーム", "zh-TW": "首頁"}, "nav.privacy": {"ko": "개인정보처리방침", "en": "Privacy Policy", "ja": "プライバシーポリシー", "zh-TW": "隱私權政策"}, "nav.rates": {"ko": "확률 공개", "en": "Draw Rates", "ja": "提供割合", "zh-TW": "機率公開"}, "lang.group": {"ko": "언어 선택", "en": "Language", "ja": "言語選択", "zh-TW": "語言選擇"}, "hero.title": {"ko": "이용약관", "en": "Terms of Service", "ja": "利用規約", "zh-TW": "服務條款"}, "hero.sub": {"ko": "TERMS OF SERVICE", "en": "TERMS OF SERVICE", "ja": "TERMS OF SERVICE", "zh-TW": "TERMS OF SERVICE"}, "hero.m1": {"ko": "시행일 [시행일 입력]", "en": "Effective date: [시행일 입력]", "ja": "施行日: [시행일 입력]", "zh-TW": "生效日期：[시행일 입력]"}, "hero.m2": {"ko": "진구니 스튜디오 · Jinguni Studio", "en": "Jinguni Studio", "ja": "ジングニスタジオ · Jinguni Studio", "zh-TW": "Jinguni Studio（진구니 스튜디오）"}, "hero.m3": {"ko": "적용 게임 4종 및 관련 서비스", "en": "Four mobile games and related services", "ja": "対象4タイトルおよび関連サービス", "zh-TW": "適用 4 款遊戲及相關服務"}, "doc.toc.title": {"ko": "목차", "en": "Contents", "ja": "目次", "zh-TW": "目錄"}, "doc.toc.label": {"ko": "목차", "en": "Table of contents", "ja": "目次", "zh-TW": "目錄"}, "doc.back": {"ko": "← 진구니 스튜디오 홈으로", "en": "← Back to Jinguni Studio", "ja": "← ジングニスタジオ ホームへ", "zh-TW": "← 返回 Jinguni Studio 首頁"}, "footer.tag": {"ko": "손끝에서 오래 남는 이야기를 만듭니다.", "en": "Stories that linger at your fingertips.", "ja": "指先に長く残る物語をつくります。", "zh-TW": "創作在指尖長久留存的故事。"}, "footer.home": {"ko": "홈", "en": "Home", "ja": "ホーム", "zh-TW": "首頁"}, "footer.privacy": {"ko": "개인정보처리방침", "en": "Privacy Policy", "ja": "プライバシーポリシー", "zh-TW": "隱私權政策"}, "footer.terms": {"ko": "이용약관", "en": "Terms of Service", "ja": "利用規約", "zh-TW": "服務條款"}, "footer.rates": {"ko": "확률 공개", "en": "Draw Rates", "ja": "提供割合", "zh-TW": "機率公開"}, "footer.jplegal": {"ko": "特定商取引法・資金決済法", "en": "Japan Legal Notices", "ja": "特定商取引法・資金決済法", "zh-TW": "日本法定揭露"}, "footer.note": {"ko": "법무 검토 전 초안 · 사업자등록 및 최종 법률 검토 후 사업자 정보가 갱신됩니다.", "en": "Pre-review draft · Business details will be updated after business registration and final legal review.", "ja": "法務レビュー前の草案 · 事業者登録および最終法務レビュー後に事業者情報を更新します。", "zh-TW": "法務審閱前草案 · 完成商業登記及最終法律審閱後更新營業資訊。"}};
+    var LANGS = ['ko', 'en', 'ja', 'zh-TW'];
+    var KEY = 'jinguni-terms-lang';
+    var doc = document;
+    var root = doc.documentElement;
+
+    function t(lang, key) {
+      var d = T[key];
+      if (!d) return undefined;
+      return d[lang] !== undefined ? d[lang] : d.ko;
+    }
+
+    function apply(lang) {
+      var cur = LANGS.indexOf(lang) !== -1 ? lang : 'en';
+      root.setAttribute('lang', cur);
+      var els = doc.querySelectorAll('[data-t]');
+      for (var i = 0; i < els.length; i++) {
+        var v = t(cur, els[i].getAttribute('data-t'));
+        if (v !== undefined) els[i].textContent = v;
+      }
+      var metas = doc.querySelectorAll('[data-t-meta]');
+      for (var m = 0; m < metas.length; m++) {
+        var mv = t(cur, metas[m].getAttribute('data-t-meta'));
+        if (mv !== undefined) metas[m].setAttribute('content', mv);
+      }
+      var arias = doc.querySelectorAll('[data-t-aria]');
+      for (var a = 0; a < arias.length; a++) {
+        var av = t(cur, arias[a].getAttribute('data-t-aria'));
+        if (av !== undefined) arias[a].setAttribute('aria-label', av);
+      }
+      var btns = doc.querySelectorAll('[data-lang-btn]');
+      for (var b = 0; b < btns.length; b++) {
+        btns[b].setAttribute('aria-pressed', btns[b].getAttribute('data-lang-btn') === cur ? 'true' : 'false');
+      }
+      try { localStorage.setItem(KEY, cur); } catch (e) {}
+    }
+
+    function detect() {
+      var list = [];
+      try {
+        if (navigator.languages && navigator.languages.length) list = [].slice.call(navigator.languages);
+        else if (navigator.language) list = [navigator.language];
+      } catch (e) {}
+      for (var i = 0; i < list.length; i++) {
+        var l = String(list[i] || '').toLowerCase();
+        if (l.indexOf('ja') === 0) return 'ja';
+        if (l.indexOf('zh') === 0) return 'zh-TW';
+        if (l.indexOf('ko') === 0) return 'ko';
+        if (l.indexOf('en') === 0) return 'en';
+      }
+      return 'en';
+    }
+
+    function init() {
+      var saved = null, shared = null;
+      try { saved = localStorage.getItem(KEY); shared = localStorage.getItem('jinguni-studio-lang'); } catch (e) {}
+      if (shared) shared = shared.indexOf('zh') === 0 ? 'zh-TW' : shared;
+      var initial = saved || shared || detect();
+      if (LANGS.indexOf(initial) === -1) initial = detect();
+      apply(initial);
+      var btns = doc.querySelectorAll('[data-lang-btn]');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].addEventListener('click', function () { apply(this.getAttribute('data-lang-btn')); });
+      }
+    }
+
+    if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', init);
+    else init();
+  })();
+  </script>
 </body>
 </html>

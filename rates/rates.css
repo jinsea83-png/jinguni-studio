@@ -203,3 +203,36 @@ html[lang="zh-Hant-TW"] .formula pre[data-f="ko"] { display: none; }
   .rt thead th { position: static; }
   body { background: #fff; }
 }
+
+/* --------------------------------------------------------------------------
+   확률 공개 허브 (게임 선택 카드) · 게임별 전용 페이지 (상단 이동 링크)
+   -------------------------------------------------------------------------- */
+.rts-hub { margin-top: 26px; }
+.rts-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.rts-cards li { display: flex; }
+.rts-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  padding: 20px 20px 18px;
+  border: 1px solid rgba(217, 178, 95, 0.28);
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(17, 28, 62, 0.55), rgba(10, 17, 38, 0.45));
+  text-decoration: none;
+  transition: border-color .18s ease, background .18s ease;
+}
+.rts-card:hover { border-color: var(--gold); background: rgba(217, 178, 95, 0.08); }
+.rts-card-tag { font-family: var(--font-display); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.22em; color: var(--gold); }
+.rts-card b { font-size: 1.08rem; line-height: 1.4; color: var(--cream); }
+.rts-card-sub { font-size: 0.84rem; line-height: 1.6; color: var(--cream-dim); }
+.rts-card-cta { margin-top: 8px; font-size: 0.86rem; font-weight: 700; color: var(--gold-bright); }
+.rts-crumb { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 6px; }
+.rts-crumb a { font-size: 0.86rem; color: var(--gold-bright); text-decoration: none; }
+.rts-crumb a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 720px) {
+  .rts-cards { grid-template-columns: 1fr; }
+}
+@media print {
+  .rts-crumb { display: none !important; }
+}

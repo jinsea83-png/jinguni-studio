@@ -1404,3 +1404,109 @@ html[lang="en"] figcaption {
   .doc-toc ol { display: flex; flex-wrap: wrap; gap: 0 16px; }
   .doc-main { max-width: none; }
 }
+
+/* --------------------------------------------------------------------------
+   이용약관 v2 (KO·EN·JA·ZH-TW 4탭 · terms.html) · 일본 법정표시 (jp-legal.html)
+   -------------------------------------------------------------------------- */
+html[lang="zh-TW"] {
+  --font-display: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+  --font-serif-ko: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", "PingFang TC", serif;
+  --font-sans: "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+html[lang="zh-TW"] body { word-break: normal; overflow-wrap: break-word; line-break: strict; letter-spacing: 0; }
+html[lang="zh-TW"] .lang-block:not([lang="zh-TW"]) { display: none !important; }
+html[lang="zh-TW"] h1,
+html[lang="zh-TW"] h2,
+html[lang="zh-TW"] h3 { text-wrap: balance; }
+html[lang="zh-TW"] p,
+html[lang="zh-TW"] li { text-wrap: pretty; }
+
+.terms-toc { max-height: calc(100vh - var(--header-h) - 40px); overflow-y: auto; }
+.terms-toc .toc-annex {
+  display: block;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(217, 178, 95, 0.14);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--gold-bright);
+  text-decoration: none;
+}
+.terms-toc .toc-annex:hover { color: #fff; }
+.doc-toc .toc-sub { margin: 2px 0 6px; padding: 0 0 0 12px; list-style: none; }
+.doc-toc .toc-sub li { counter-increment: none; }
+.doc-toc .toc-sub a { padding: 3px 0; font-size: 0.8rem; }
+.doc-toc .toc-sub a::before { content: "– "; color: rgba(217, 178, 95, 0.55); font-family: var(--font-sans); }
+
+.footer-note { margin: 10px 0 0; max-width: 720px; font-size: 0.74rem; line-height: 1.6; color: var(--muted); opacity: 0.85; }
+.footer-note:empty { display: none; }
+
+.terms-doc .terms-effective { margin: 0 0 14px; font-size: 0.95rem; color: var(--gold-bright); }
+.terms-doc .terms-effective strong { color: var(--gold-bright); }
+.terms-doc .doc-intro { margin-bottom: 4px; }
+
+.terms-doc .policy-sec h3,
+.jp-legal-page .policy-sec h3 { margin: 24px 0 8px; font-family: var(--font-sans); font-size: 0.98rem; font-weight: 700; color: var(--gold-bright); }
+.terms-doc .policy-sec h4 { margin: 16px 0 6px; font-size: 0.93rem; font-weight: 700; color: var(--gold-bright); }
+.terms-doc .policy-sec ol,
+.terms-doc .policy-sec ul,
+.jp-legal-page .policy-sec ol,
+.jp-legal-page .policy-sec ul { margin: 8px 0 0; padding-left: 22px; }
+.terms-doc .policy-sec li > ol,
+.terms-doc .policy-sec li > ul { margin-top: 6px; }
+.terms-doc .policy-sec li + li,
+.jp-legal-page .policy-sec li + li { margin-top: 5px; }
+.terms-doc .policy-sec li > p { margin-top: 6px; }
+
+.terms-doc code,
+.jp-legal-page code {
+  padding: 1px 6px;
+  border: 1px solid rgba(217, 178, 95, 0.26);
+  border-radius: 6px;
+  background: rgba(10, 17, 38, 0.55);
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.86em;
+  color: var(--gold-soft);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.terms-doc a code,
+.jp-legal-page a code { color: var(--gold-bright); }
+.terms-doc blockquote { margin: 10px 0 0; padding: 12px 16px; border-left: 2px solid var(--gold); border-radius: 0 10px 10px 0; background: rgba(217, 178, 95, 0.07); }
+.terms-doc blockquote p { margin: 0; color: var(--cream); font-weight: 700; }
+
+.terms-doc .table-wrap,
+.jp-legal-page .table-wrap { margin: 10px 0 0; overflow-x: auto; border: 1px solid rgba(217, 178, 95, 0.18); border-radius: 12px; -webkit-overflow-scrolling: touch; }
+.terms-doc table,
+.jp-legal-page table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.terms-doc th,
+.terms-doc td,
+.jp-legal-page th,
+.jp-legal-page td { padding: 10px 12px; border-bottom: 1px solid rgba(217, 178, 95, 0.12); text-align: left; vertical-align: top; line-height: 1.7; color: var(--cream-dim); }
+.terms-doc thead th,
+.jp-legal-page thead th { background: rgba(217, 178, 95, 0.08); color: var(--gold-bright); font-weight: 700; }
+.terms-doc tbody tr:last-child td,
+.jp-legal-page tbody tr:last-child td { border-bottom: 0; }
+.terms-doc tbody td:first-child strong,
+.jp-legal-page tbody td:first-child strong { color: var(--cream); }
+
+.terms-doc .annex {
+  margin-top: 44px;
+  padding: 22px 22px 18px;
+  border: 1px solid rgba(217, 178, 95, 0.24);
+  border-radius: 16px;
+  background: rgba(17, 28, 62, 0.35);
+}
+.terms-doc .annex h2 { margin-top: 0; }
+.terms-doc .annex-link { margin-top: 10px; font-size: 0.9rem; }
+
+.legal-notice p + p { margin-top: 10px; }
+.legal-notice .legal-lang { display: inline-block; margin-right: 6px; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.14em; color: rgba(217, 178, 95, 0.75); }
+.legal-notice p[lang="ko"] { font-family: var(--font-sans); }
+.legal-notice p[lang="en"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+@media (max-width: 900px) {
+  .terms-toc { max-height: none; overflow-y: visible; }
+  .doc-toc .toc-sub { display: flex; flex-wrap: wrap; gap: 0 14px; padding-left: 0; margin: 0 0 4px; }
+  .terms-toc .toc-annex { border-top: 0; margin-top: 0; padding-top: 4px; }
+}
